@@ -4,7 +4,7 @@ Tags: cookie, consent, gdpr, dsgvo, cookie banner
 Requires at least: 6.6
 Tested up to: 7.1
 Requires PHP: 8.1
-Stable tag: 0.2.3
+Stable tag: 0.2.4
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -24,6 +24,9 @@ Cookie Dialog reads your website as a visitor without consent, proposes the whol
 * With engenty.goose, the copilot for WordPress, you say on Start what should be different: it changes dialog, services and settings through Cookie Dialog's abilities, and every change can be taken back.
 
 == Changelog ==
+
+= 0.2.4 =
+* The dialog's buttons and its settings link are exposed as parts: a theme styles them with #cookie-dialog::part(button), ::part(button-filled), ::part(button-outlined) and ::part(link).
 
 = Unreleased =
 * The conversation moved to engenty.goose, the copilot for WordPress: Cookie Dialog brings a skill and three abilities (read the configuration, change it, take a change back); on its own pages Goose has the skill from the start. Without Goose, Start shows how to activate or get it. The jobs (translating, shortening, naming hosts, the privacy paragraph, texts in the site's tone) stay in Cookie Dialog.
