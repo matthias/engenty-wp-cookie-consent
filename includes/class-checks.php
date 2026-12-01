@@ -176,6 +176,59 @@ class Cookie_Dialog_Checks {
 			);
 		}
 
+		foreach ( Cookie_Dialog_Gtm::state( $config, $scan ) as $gtm ) {
+			$early  = $gtm['theirs'] && ! $gtm['held'];
+			$source = self::gtm_source( $gtm['source'] );
+			$names  = array_map( static fn( $p ) => Cookie_Dialog_Config::preset( $p )['name'] ?? $p, $gtm['missing'] );
+			$fixes  = array();
+			if ( $early && ! $gtm['ours'] ) {
+				$fixes[] = array(
+					'action'  => 'gtm_take',
+					'label'   => __( 'Übernehmen', 'cookie-dialog' ),
+					'args'    => array( 'id' => $gtm['id'] ),
+					'primary' => true,
+				);
+			}
+			if ( $names ) {
+				$fixes[] = array(
+					'action' => 'gtm_services',
+					/* translators: %d: number of services */
+					'label'  => sprintf( _n( '%d Dienst übernehmen', '%d Dienste übernehmen', count( $names ), 'cookie-dialog' ), count( $names ) ),
+					'args'   => array( 'id' => $gtm['id'] ),
+				);
+			}
+			$checks[] = array(
+				'id'    => 'gtm:' . $gtm['id'],
+				'ok'    => ! $early && ! $names,
+				'title' => $early
+					/* translators: %s: container ID */
+					? sprintf( __( 'Tag Manager %s lädt vor der Einwilligung', 'cookie-dialog' ), $gtm['id'] )
+					/* translators: %s: container ID */
+					: sprintf( __( 'Tag Manager %s', 'cookie-dialog' ), $gtm['id'] ),
+				'text'  => implode(
+					' ',
+					array_filter(
+						array(
+							$early && $gtm['ours']
+								/* translators: %s: plugin, theme or post */
+								? sprintf( __( 'Der Dialog lädt ihn schon – entferne die zweite Einbindung (%s), sonst lädt er zweimal und vor der Einwilligung.', 'cookie-dialog' ), $source ? $source : __( 'Theme oder Plugin', 'cookie-dialog' ) )
+								: '',
+							$early && ! $gtm['ours'] && $source
+								/* translators: %s: plugin, theme or post */
+								? sprintf( __( 'Eingebunden von: %s.', 'cookie-dialog' ), $source )
+								: '',
+							$names
+								/* translators: %s: services */
+								? sprintf( __( 'Im Container, aber nicht im Dialog: %s.', 'cookie-dialog' ), implode( ', ', $names ) )
+								: '',
+							! $early && ! $names ? Cookie_Dialog_Gtm::summary( $gtm['container'] ) : '',
+						)
+					)
+				),
+				'fixes' => $fixes,
+			);
+		}
+
 		// Read now: the services may have changed since the last scan.
 		$privacy  = Cookie_Dialog_Scanner::privacy_mentions( $config );
 		$pid      = (int) $config['pages']['privacy'];
@@ -580,6 +633,49 @@ class Cookie_Dialog_Checks {
 				/* translators: 1: service, 2: category */
 				return array( 'message' => sprintf( __( '%1$s → %2$s', 'cookie-dialog' ), $service['name'], self::category_name( $service['category'], Cookie_Dialog_Config::get() ) ) );
 
+			case 'gtm_take':
+				$id = Cookie_Dialog_Gtm::id( $args['id'] ?? '' );
+				if ( '' === $id ) {
+					return new WP_Error( 'cookie_dialog_gtm', __( 'Eine Container-ID sieht so aus: GTM-XXXXXXX.', 'cookie-dialog' ) );
+				}
+				Cookie_Dialog_Config::patch(
+					array(
+						'google' => array(
+							'gtm'         => $id,
+							'consentMode' => true,
+						),
+					),
+					$id
+				);
+				$added  = Cookie_Dialog_Gtm::add_services( $id );
+				$source = self::gtm_source( Cookie_Dialog_Scanner::result()['gtm'][ $id ]['source'] ?? null );
+				return array(
+					'message' => implode(
+						' ',
+						array_filter(
+							array(
+								/* translators: %s: container ID */
+								sprintf( __( 'Cookie Dialog lädt %s jetzt mit Consent Mode.', 'cookie-dialog' ), $id ),
+								/* translators: %s: services */
+								$added ? sprintf( __( 'Dazu: %s.', 'cookie-dialog' ), implode( ', ', $added ) ) : '',
+								$source
+									/* translators: %s: plugin, theme or post */
+									? sprintf( __( 'Entferne die bisherige Einbindung (%s), sonst lädt er zweimal.', 'cookie-dialog' ), $source )
+									: __( 'Entferne die bisherige Einbindung, sonst lädt er zweimal.', 'cookie-dialog' ),
+							)
+						)
+					),
+				);
+
+			case 'gtm_services':
+				$added = Cookie_Dialog_Gtm::add_services( (string) ( $args['id'] ?? '' ) );
+				return array(
+					'message' => $added
+						/* translators: %s: services */
+						? sprintf( __( 'Hinzugefügt: %s.', 'cookie-dialog' ), implode( ', ', $added ) )
+						: __( 'Alle Dienste des Containers sind schon im Dialog.', 'cookie-dialog' ),
+				);
+
 			case 'consent_mode':
 				Cookie_Dialog_Config::patch( array( 'google' => array( 'consentMode' => true ) ) );
 				return array( 'message' => __( 'Consent Mode v2 ist an.', 'cookie-dialog' ) );
@@ -609,6 +705,33 @@ class Cookie_Dialog_Checks {
 				return array( 'message' => __( 'Website neu gelesen.', 'cookie-dialog' ) );
 		}
 		return new WP_Error( 'cookie_dialog_fix', __( 'Diese Aktion gibt es nicht.', 'cookie-dialog' ) );
+	}
+
+	/**
+	 * Who loads a container besides Cookie Dialog, in words.
+	 *
+	 * @param array|null $source Cookie_Dialog_Gtm::source().
+	 * @return string
+	 */
+	public static function gtm_source( $source ) {
+		if ( ! $source ) {
+			return '';
+		}
+		switch ( $source['kind'] ) {
+			case 'plugin':
+				return $source['name']
+					/* translators: %s: plugin */
+					? sprintf( __( 'Plugin %s', 'cookie-dialog' ), $source['name'] )
+					/* translators: %s: option */
+					: sprintf( __( 'ein Plugin (Einstellung %s)', 'cookie-dialog' ), $source['where'] );
+			case 'theme':
+				/* translators: 1: theme, 2: file or Customizer */
+				return sprintf( __( 'Theme %1$s (%2$s)', 'cookie-dialog' ), $source['name'], $source['where'] );
+			case 'post':
+				/* translators: 1: post type, 2: title */
+				return sprintf( __( '%1$s „%2$s“', 'cookie-dialog' ), $source['name'], $source['where'] );
+		}
+		return __( 'Theme oder ein Plugin', 'cookie-dialog' );
 	}
 
 	/**

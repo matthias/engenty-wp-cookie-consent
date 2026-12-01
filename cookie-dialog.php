@@ -34,6 +34,7 @@ require_once COOKIE_DIALOG_DIR . 'includes/class-blocker.php';
 require_once COOKIE_DIALOG_DIR . 'includes/class-embeds.php';
 require_once COOKIE_DIALOG_DIR . 'includes/class-resources.php';
 require_once COOKIE_DIALOG_DIR . 'includes/class-scanner.php';
+require_once COOKIE_DIALOG_DIR . 'includes/class-gtm.php';
 require_once COOKIE_DIALOG_DIR . 'includes/class-checks.php';
 require_once COOKIE_DIALOG_DIR . 'includes/class-assistant.php';
 require_once COOKIE_DIALOG_DIR . 'includes/class-goose.php';

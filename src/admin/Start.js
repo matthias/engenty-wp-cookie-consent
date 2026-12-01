@@ -225,6 +225,306 @@ function PrivacyDrawer( { state, onState, onClose } ) {
 
 /* ------------------------------------------------------------------ before the dialog is on */
 
+/**
+ * Google Tag Manager: the containers Cookie Dialog or someone else (a plugin, the theme) loads,
+ * what each holds with its cookies, and a field for the ID when there is none yet.
+ * @param root0
+ * @param root0.state
+ * @param root0.onState
+ * @param root0.fixes   Whether to show the check's fixes here (the proposal; live, they are under „Zu tun“).
+ */
+function Gtm( { state, onState, fixes = true } ) {
+	const [ open, setOpen ] = useState( null );
+	const [ id, setId ] = useState( '' );
+	const [ busy, setBusy ] = useState( null );
+	const [ message, setMessage ] = useState( null );
+	const fix = useFix( state, onState );
+	const list = state.gtm || [];
+	const send = async ( key, body ) => {
+		setBusy( key );
+		setMessage( null );
+		try {
+			const res = await post( '/gtm', body );
+			onState( res );
+			setMessage( { tone: 'success', text: res.result?.message } );
+		} catch ( e ) {
+			setMessage( { tone: 'error', text: problem( e ).message } );
+		} finally {
+			setBusy( null );
+		}
+	};
+	const note =
+		message || fix.message ? (
+			<div className="cd-rowx">
+				<Notice tone={ ( message || fix.message ).tone }>
+					{ ( message || fix.message ).text }
+				</Notice>
+			</div>
+		) : null;
+
+	if ( ! list.length ) {
+		return (
+			<>
+				<Row
+					lead={ <Status ok /> }
+					title={ __( 'Google Tag Manager', 'cookie-dialog' ) }
+					sub={ __(
+						'Auf der Website nicht gefunden. Mit der Container-ID lädt ihn der Dialog mit Consent Mode – und liest, welche Dienste und Cookies er mitbringt.',
+						'cookie-dialog'
+					) }
+					right={
+						<>
+							<input
+								type="text"
+								className="cd-input-s"
+								value={ id }
+								placeholder="GTM-XXXXXXX"
+								aria-label={ __(
+									'Container-ID',
+									'cookie-dialog'
+								) }
+								onChange={ ( e ) =>
+									setId( e.target.value.toUpperCase().trim() )
+								}
+							/>
+							<Button
+								size="sm"
+								disabled={ ! /^GTM-[A-Z0-9]{4,12}$/.test( id ) }
+								busy={ busy === 'set' }
+								onClick={ () =>
+									send( 'set', { id, set: true } )
+								}
+							>
+								{ __( 'Einbinden', 'cookie-dialog' ) }
+							</Button>
+						</>
+					}
+				/>
+				{ note }
+			</>
+		);
+	}
+
+	return (
+		<>
+			{ list.map( ( g ) => {
+				const check = state.checks.find(
+					( c ) => c.id === `gtm:${ g.id }`
+				);
+				const c = g.container;
+				const early = g.theirs && ! g.held;
+				let who = __( 'Lädt der Dialog', 'cookie-dialog' );
+				if ( g.theirs ) {
+					const by =
+						g.by || __( 'Theme oder ein Plugin', 'cookie-dialog' );
+					who = g.ours
+						? sprintf(
+								/* translators: %s: plugin, theme or post */
+								__(
+									'Lädt der Dialog – und zusätzlich: %s',
+									'cookie-dialog'
+								),
+								by
+						  )
+						: sprintf(
+								/* translators: %s: plugin, theme or post */
+								__( 'Eingebunden von: %s', 'cookie-dialog' ),
+								by
+						  );
+				}
+				return (
+					<div key={ g.id }>
+						<Row
+							lead={ <Status ok={ check ? check.ok : true } /> }
+							title={ `${ __(
+								'Google Tag Manager',
+								'cookie-dialog'
+							) } ${ g.id }` }
+							sub={ [
+								who,
+								early
+									? __(
+											'lädt vor der Einwilligung',
+											'cookie-dialog'
+									  )
+									: __(
+											'wartet auf Einwilligung',
+											'cookie-dialog'
+									  ),
+								c && ! c.error
+									? c.services
+											.map( ( s ) => s.name )
+											.join( ', ' )
+									: c?.error,
+							]
+								.filter( Boolean )
+								.join( ' · ' ) }
+							right={
+								<>
+									{ fixes && check
+										? check.fixes.map( ( f ) => (
+												<Button
+													key={ f.action }
+													size="sm"
+													kind={
+														f.primary
+															? 'primary'
+															: 'secondary'
+													}
+													busy={
+														fix.busy ===
+														check.id + f.action
+													}
+													onClick={ ( e ) => {
+														e.stopPropagation();
+														fix.run( check, f );
+													} }
+												>
+													{ f.label }
+												</Button>
+										  ) )
+										: null }
+									<Icon
+										name={
+											open === g.id ? 'down' : 'chevron'
+										}
+										size={ 16 }
+									/>
+								</>
+							}
+							onClick={ () =>
+								setOpen( open === g.id ? null : g.id )
+							}
+						/>
+						{ open === g.id ? (
+							<div className="cd-rowx">
+								{ c && ! c.error ? (
+									<>
+										{ c.services.map( ( s ) => (
+											<div
+												key={ s.preset }
+												className="cd-cl"
+											>
+												<em>
+													{ s.name }
+													{ g.missing.includes(
+														s.preset
+													)
+														? ` · ${ __(
+																'nicht im Dialog',
+																'cookie-dialog'
+														  ) }`
+														: '' }
+												</em>
+												{ [
+													s.ids.join( ', ' ),
+													catName(
+														state.config,
+														s.category
+													),
+													s.cookies.length
+														? sprintf(
+																/* translators: %s: cookie names */
+																__(
+																	'Cookies: %s',
+																	'cookie-dialog'
+																),
+																s.cookies.join(
+																	', '
+																)
+														  )
+														: __(
+																'keine Cookies',
+																'cookie-dialog'
+														  ),
+												]
+													.filter( Boolean )
+													.join( ' · ' ) }
+											</div>
+										) ) }
+										{ c.other.map( ( o ) => (
+											<div
+												key={ o.name }
+												className="cd-cl"
+											>
+												<em>{ o.name }</em>
+												{ sprintf(
+													/* translators: %d: number of tags */
+													_n(
+														'%d Tag',
+														'%d Tags',
+														o.tags,
+														'cookie-dialog'
+													),
+													o.tags
+												) }{ ' ' }
+												· { o.note }
+											</div>
+										) ) }
+										{ c.custom ? (
+											<div className="cd-cl">
+												<em>
+													{ __(
+														'Eigene Tags',
+														'cookie-dialog'
+													) }
+												</em>
+												{ sprintf(
+													/* translators: %d: number of tags */
+													_n(
+														'%d Tag, das ich keinem Dienst zuordnen kann – prüfe es im Tag Manager.',
+														'%d Tags, die ich keinem Dienst zuordnen kann – prüfe sie im Tag Manager.',
+														c.custom,
+														'cookie-dialog'
+													),
+													c.custom
+												) }
+											</div>
+										) : null }
+									</>
+								) : null }
+								{ early ? (
+									<p className="cd-fine">
+										{ __(
+											'„Übernehmen“: der Dialog lädt den Container mit Consent Mode, die Tags warten auf die Einwilligung. Nimm ihn danach dort heraus, wo er bisher eingebunden ist.',
+											'cookie-dialog'
+										) }
+									</p>
+								) : null }
+								<p className="cd-fine">
+									{ c?.at
+										? sprintf(
+												/* translators: %s: time */
+												__(
+													'Gelesen %s aus dem veröffentlichten Container.',
+													'cookie-dialog'
+												),
+												when( c.at )
+										  )
+										: null }{ ' ' }
+									<Button
+										size="sm"
+										kind="ghost"
+										icon="refresh"
+										busy={ busy === g.id }
+										onClick={ () =>
+											send( g.id, { id: g.id } )
+										}
+									>
+										{ __( 'Neu lesen', 'cookie-dialog' ) }
+									</Button>
+								</p>
+							</div>
+						) : null }
+					</div>
+				);
+			} ) }
+			{ note }
+			{ fix.drawer }
+		</>
+	);
+}
+
 function Proposal( { state, onState } ) {
 	const { config, scan, unassigned } = state;
 	const [ open, setOpen ] = useState( null );
@@ -511,6 +811,7 @@ function Proposal( { state, onState } ) {
 				right={ <Icon name="chevron" size={ 16 } /> }
 				onClick={ () => ( window.location.href = pageUrl( 'dialog' ) ) }
 			/>
+			<Gtm state={ state } onState={ onState } />
 			{ google.length || config.google.gtm ? (
 				<Row
 					lead={ <Status ok /> }
@@ -1003,6 +1304,17 @@ function Live( { state, onState } ) {
 							</Notice>
 						</div>
 					) : null }
+				</Card>
+			</Section>
+			<Section
+				title={ __( 'Google Tag Manager', 'cookie-dialog' ) }
+				hint={ __(
+					'Welche Container die Website lädt, wer sie einbindet und was sie mitbringen.',
+					'cookie-dialog'
+				) }
+			>
+				<Card pad0>
+					<Gtm state={ state } onState={ onState } fixes={ false } />
 				</Card>
 			</Section>
 			<Section

@@ -45,6 +45,7 @@ class Cookie_Dialog_Scanner {
 				'plugins'     => array(),
 				'theme'       => array(),
 				'consentMode' => null,
+				'gtm'         => array(),
 				'reopen'      => false,
 				'comments'    => false,
 				'privacy'     => array(),
@@ -310,6 +311,16 @@ class Cookie_Dialog_Scanner {
 			}
 		}
 
+		// Tag Manager: the containers the pages load, who else puts them there, what they hold.
+		$gtm = Cookie_Dialog_Gtm::found( $pages );
+		foreach ( $gtm as $id => &$entry ) {
+			$entry['source'] = $entry['theirs'] ? Cookie_Dialog_Gtm::source( $id ) : null;
+		}
+		unset( $entry );
+		foreach ( array_unique( array_filter( array_merge( array_keys( $gtm ), array( (string) $config['google']['gtm'] ) ) ) ) as $id ) {
+			Cookie_Dialog_Gtm::read( $id, true );
+		}
+
 		$result = array(
 			'at'          => time(),
 			'pages'       => $found,
@@ -318,6 +329,7 @@ class Cookie_Dialog_Scanner {
 			'plugins'     => $plugins,
 			'theme'       => self::theme(),
 			'consentMode' => $cm,
+			'gtm'         => $gtm,
 			'reopen'      => $reopen,
 			'comments'    => $comment,
 			'privacy'     => self::privacy_mentions( $config ),

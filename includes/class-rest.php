@@ -45,6 +45,7 @@ class Cookie_Dialog_Rest {
 			'/log'                         => array( 'GET', 'log' ),
 			'/version/(?P<v>\d+)'          => array( 'GET', 'version' ),
 			'/job'                         => array( 'POST', 'job' ),
+			'/gtm'                         => array( 'POST', 'gtm' ),
 		);
 		foreach ( $routes as $path => [ $method, $callback ] ) {
 			register_rest_route(
@@ -119,6 +120,7 @@ class Cookie_Dialog_Rest {
 				'plugins' => $scan['plugins'],
 			),
 			'checks'        => $checks,
+			'gtm'           => Cookie_Dialog_Gtm::state( $config, $scan ),
 			'open'          => count( array_filter( $checks, static fn( $c ) => ! $c['ok'] && ! $c['ignored'] ) ),
 			'unassigned'    => $unassigned,
 			'library'       => $library,
@@ -271,6 +273,37 @@ class Cookie_Dialog_Rest {
 			return $result;
 		}
 		return array( 'result' => $result ) + self::state();
+	}
+
+	/**
+	 * Reads a Tag Manager container again; with `set`, Cookie Dialog loads it from now on.
+	 *
+	 * @param WP_REST_Request $request `id`, `set`.
+	 * @return array|WP_Error
+	 */
+	public static function gtm( WP_REST_Request $request ) {
+		$id = Cookie_Dialog_Gtm::id( $request->get_param( 'id' ) );
+		if ( '' === $id ) {
+			return new WP_Error( 'cookie_dialog_gtm', __( 'Eine Container-ID sieht so aus: GTM-XXXXXXX.', 'cookie-dialog' ), array( 'status' => 400 ) );
+		}
+		if ( $request->get_param( 'set' ) ) {
+			Cookie_Dialog_Config::patch(
+				array(
+					'google' => array(
+						'gtm'         => $id,
+						'consentMode' => true,
+					),
+				),
+				$id
+			);
+		}
+		$container = Cookie_Dialog_Gtm::read( $id, true );
+		return array(
+			'result' => array(
+				'message' => $container['error'] ? $container['error'] : Cookie_Dialog_Gtm::summary( $container ),
+				'errors'  => array(),
+			),
+		) + self::state();
 	}
 
 	/**
