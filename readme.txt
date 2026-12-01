@@ -4,7 +4,7 @@ Tags: cookie, consent, gdpr, dsgvo, cookie banner
 Requires at least: 6.6
 Tested up to: 7.1
 Requires PHP: 8.1
-Stable tag: 0.2.7
+Stable tag: 0.2.8
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -24,6 +24,9 @@ Cookie Dialog reads your website as a visitor without consent, proposes the whol
 * With engenty.goose, the copilot for WordPress, you say on Start what should be different: it changes dialog, services and settings through Cookie Dialog's abilities, and every change can be taken back.
 
 == Changelog ==
+
+= 0.2.8 =
+* Firefox: the backdrop no longer lies over the dialog, so its buttons can be clicked again.
 
 = 0.2.7 =
 * The scan reads only pages of the site itself: links to other hosts (a job portal on a subdomain) and files such as PDFs are left out, so their cookies no longer show up as cookies before consent.
