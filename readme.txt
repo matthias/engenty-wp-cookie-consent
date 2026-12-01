@@ -4,7 +4,7 @@ Tags: cookie, consent, gdpr, dsgvo, cookie banner
 Requires at least: 6.6
 Tested up to: 7.1
 Requires PHP: 8.1
-Stable tag: 0.2.5
+Stable tag: 0.2.6
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -24,6 +24,9 @@ Cookie Dialog reads your website as a visitor without consent, proposes the whol
 * With engenty.goose, the copilot for WordPress, you say on Start what should be different: it changes dialog, services and settings through Cookie Dialog's abilities, and every change can be taken back.
 
 == Changelog ==
+
+= 0.2.6 =
+* Translations of the Tag Manager texts in all 13 languages.
 
 = 0.2.5 =
 * Start shows Google Tag Manager: the containers the site loads, who puts them there (Cookie Dialog, a plugin, the theme, a post) and whether they wait for consent; what a container holds, read from its published gtm.js, as services with their cookies. Übernehmen loads it with Consent Mode and adds its services; a field takes the ID when there is none.
