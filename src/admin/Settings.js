@@ -252,7 +252,7 @@ export default function Settings( { state, onState, save } ) {
 					<Line
 						label={ __( 'Tag Manager', 'cookie-dialog' ) }
 						hint={ __(
-							'Vom Plugin geladen, nach dem Standard. Eigener Container im Theme? Leer lassen.',
+							'Vom Plugin geladen, nach dem Standard. Bindet ihn schon das Theme oder ein anderes Plugin ein, zeigt Start, wo – und was er enthält.',
 							'cookie-dialog'
 						) }
 					>
