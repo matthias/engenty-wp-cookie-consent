@@ -36,44 +36,44 @@ msgid "https://engenty.ai"
 msgstr "https://engenty.ai"
 
 #: includes/class-admin.php:65
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "Cookies"
 msgstr "Cookies"
 
 #: includes/class-admin.php:66
 #: includes/class-admin.php:145
-#: build/admin.js:26
-#: build/admin.js:28
+#: build/admin.js:32
+#: build/admin.js:34
 msgid "Start"
 msgstr "Start"
 
 #: includes/class-admin.php:67
-#: build/admin.js:27
-#: build/admin.js:29
+#: build/admin.js:33
+#: build/admin.js:35
 msgid "Dialog"
 msgstr "Dialog"
 
 #: includes/class-admin.php:68
-#: build/admin.js:31
+#: build/admin.js:37
 msgid "Dienste"
 msgstr "Tjenester"
 
 #: includes/class-admin.php:69
-#: build/admin.js:11
-#: build/admin.js:25
-#: build/admin.js:33
+#: build/admin.js:17
+#: build/admin.js:31
+#: build/admin.js:39
 msgid "Protokoll"
 msgstr "Log"
 
 #: includes/class-admin.php:70
-#: build/admin.js:25
-#: build/admin.js:38
+#: build/admin.js:31
+#: build/admin.js:44
 #: build/blocks.js:1
 msgid "Einstellungen"
 msgstr "Indstillinger"
 
 #: includes/class-admin.php:80
-#: build/admin.js:39
+#: build/admin.js:45
 msgid "Cookie Dialog lädt …"
 msgstr "Cookie Dialog indlæser …"
 
@@ -116,7 +116,7 @@ msgstr "Assistenten: %s"
 
 #. translators: %s: what the person asked
 #: includes/class-assistant.php:553
-#: build/admin.js:34
+#: build/admin.js:40
 msgid "Assistent"
 msgstr "Assistent"
 
@@ -182,7 +182,7 @@ msgid "Gekürzt."
 msgstr "Forkortet."
 
 #: includes/class-assistant.php:848
-#: includes/class-checks.php:555
+#: includes/class-checks.php:608
 msgid "Diesen Host kennt die letzte Prüfung nicht."
 msgstr "Det seneste tjek kender ikke denne host."
 
@@ -231,7 +231,7 @@ msgid "Kein Dritter sieht die IP-Adresse, bevor jemand zustimmt."
 msgstr "Ingen tredjepart ser IP-adressen, før nogen giver samtykke."
 
 #: includes/class-checks.php:67
-#: build/admin.js:30
+#: build/admin.js:36
 msgid "Lokal einbinden"
 msgstr "Indlæs lokalt"
 
@@ -243,14 +243,14 @@ msgstr "Nyt script siden %1$s: %2$s"
 
 #. translators: %s: host
 #: includes/class-checks.php:85
-#: build/admin.js:6
+#: build/admin.js:12
 #, php-format,js-format
 msgid "Skript unbekannt: %s"
 msgstr "Ukendt script: %s"
 
 #. translators: 1: service, 2: purpose, 3: category
 #: includes/class-checks.php:88
-#: build/admin.js:30
+#: build/admin.js:36
 #, php-format,js-format
 msgid "Vorschlag: %1$s, %2$s → %3$s"
 msgstr "Forslag: %1$s, %2$s → %3$s"
@@ -260,18 +260,19 @@ msgid "Lädt bis zur Zuordnung ohne Einwilligung. Ordne es einem Dienst zu."
 msgstr "Indlæses uden samtykke, indtil det er tildelt. Tildel det til en tjeneste."
 
 #: includes/class-checks.php:96
-#: build/admin.js:7
-#: build/admin.js:27
-#: build/admin.js:30
-#: build/admin.js:37
+#: includes/class-checks.php:187
+#: build/admin.js:13
+#: build/admin.js:33
+#: build/admin.js:36
+#: build/admin.js:43
 msgid "Übernehmen"
 msgstr "Anvend"
 
 #: includes/class-checks.php:101
-#: build/admin.js:7
-#: build/admin.js:26
-#: build/admin.js:27
-#: build/admin.js:30
+#: build/admin.js:13
+#: build/admin.js:32
+#: build/admin.js:33
+#: build/admin.js:36
 msgid "Ändern"
 msgstr "Ændr"
 
@@ -316,14 +317,14 @@ msgid "Gelesen ohne Einwilligung: keine anderen Cookies."
 msgstr "Læst uden samtykke: ingen andre cookies."
 
 #: includes/class-checks.php:152
-#: build/admin.js:7
-#: build/admin.js:27
-#: build/admin.js:30
+#: build/admin.js:13
+#: build/admin.js:33
+#: build/admin.js:36
 msgid "Zuordnen"
 msgstr "Tildel"
 
 #: includes/class-checks.php:165
-#: build/admin.js:10
+#: build/admin.js:16
 msgid "Google Consent Mode v2"
 msgstr "Google Consent Mode v2"
 
@@ -343,124 +344,124 @@ msgstr "Fra. Google kræver den til måling og annoncer i EØS."
 msgid "Einschalten"
 msgstr "Slå til"
 
-#: includes/class-checks.php:188
+#: includes/class-checks.php:241
 msgid "Keine Datenschutzerklärung gewählt"
 msgstr "Ingen privatlivspolitik valgt"
 
-#: includes/class-checks.php:190
+#: includes/class-checks.php:243
 msgid "Datenschutzerklärung nennt alle Dienste"
 msgstr "Privatlivspolitikken nævner alle tjenester"
 
 #. translators: %s: services
-#: includes/class-checks.php:192
+#: includes/class-checks.php:245
 #, php-format
 msgid "Die Datenschutzerklärung nennt %s nicht"
 msgstr "Privatlivspolitikken nævner ikke %s"
 
-#: includes/class-checks.php:194
+#: includes/class-checks.php:247
 msgid "Der Dialog verlinkt sie, und dort steht die Cookie-Tabelle."
 msgstr "Dialogen linker til den, og der står cookie-tabellen."
 
-#: includes/class-checks.php:195
+#: includes/class-checks.php:248
 msgid "Die Cookie-Tabelle hält sich selbst aktuell."
 msgstr "Cookie-tabellen holder sig selv opdateret."
 
-#: includes/class-checks.php:195
+#: includes/class-checks.php:248
 msgid "Die Cookie-Tabelle und ein Absatz werden eingefügt."
 msgstr "Cookie-tabellen og et afsnit indsættes."
 
-#: includes/class-checks.php:199
-#: includes/class-checks.php:222
+#: includes/class-checks.php:252
+#: includes/class-checks.php:275
 msgid "Seite wählen"
 msgstr "Vælg side"
 
-#: includes/class-checks.php:204
+#: includes/class-checks.php:257
 msgid "Einfügen"
 msgstr "Indsæt"
 
-#: includes/class-checks.php:209
+#: includes/class-checks.php:262
 msgid "Lesen"
 msgstr "Læs"
 
-#: includes/class-checks.php:217
+#: includes/class-checks.php:270
 msgid "Impressum verlinkt"
 msgstr "Kolofon linket"
 
-#: includes/class-checks.php:217
+#: includes/class-checks.php:270
 msgid "Kein Impressum gewählt"
 msgstr "Ingen kolofon valgt"
 
-#: includes/class-checks.php:218
+#: includes/class-checks.php:271
 msgid "Datenschutz und Impressum bleiben lesbar, der Dialog zeigt sich dort klein."
 msgstr "Privatlivspolitik og kolofon forbliver læsbare, dialogen vises lille der."
 
-#: includes/class-checks.php:231
+#: includes/class-checks.php:284
 msgid "Widerruf so einfach wie die Einwilligung"
 msgstr "Tilbagekaldelse lige så let som samtykke"
 
-#: includes/class-checks.php:231
+#: includes/class-checks.php:284
 msgid "Der Dialog lässt sich nicht wieder öffnen"
 msgstr "Dialogen kan ikke åbnes igen"
 
-#: includes/class-checks.php:232
+#: includes/class-checks.php:285
 msgid "Button, Link oder Block öffnen die Auswahl jederzeit."
 msgstr "Knap, link eller blok åbner valget når som helst."
 
-#: includes/class-checks.php:232
+#: includes/class-checks.php:285
 msgid "Kein Button und kein Link zu #cookie-settings gefunden."
 msgstr "Ingen knap og intet link til #cookie-settings fundet."
 
-#: includes/class-checks.php:236
+#: includes/class-checks.php:289
 msgid "Button einschalten"
 msgstr "Slå knappen til"
 
 #. translators: %s: contrast ratio, e.g. 7.2
-#: includes/class-checks.php:248
-#: build/admin.js:26
+#: includes/class-checks.php:301
+#: build/admin.js:32
 #, php-format,js-format
 msgid "Kontrast %s : 1"
 msgstr "Kontrastforhold %s : 1"
 
-#: includes/class-checks.php:249
+#: includes/class-checks.php:302
 msgid "Texte und Buttons gut lesbar."
 msgstr "Tekster og knapper er lette at læse."
 
-#: includes/class-checks.php:249
+#: includes/class-checks.php:302
 msgid "Unter 4,5 : 1 – schwer lesbar."
 msgstr "Under 4,5 : 1 – svært at læse."
 
-#: includes/class-checks.php:253
+#: includes/class-checks.php:306
 msgid "Farben anpassen"
 msgstr "Tilpas farver"
 
 #. translators: %s: language code
-#: includes/class-checks.php:267
+#: includes/class-checks.php:320
 #, php-format
 msgid "Sprache %s zeigt noch Englisch"
 msgstr "Sproget %s viser stadig engelsk"
 
-#: includes/class-checks.php:268
+#: includes/class-checks.php:321
 msgid "Der Assistent oder das Modell deines Browsers übersetzt die Texte."
 msgstr "Assistenten eller din browsers model oversætter teksterne."
 
-#: includes/class-checks.php:272
+#: includes/class-checks.php:325
 msgid "Übersetzen"
 msgstr "Oversæt"
 
-#: includes/class-checks.php:283
+#: includes/class-checks.php:336
 msgid "Ablehnen so leicht wie Zustimmen"
 msgstr "Lige så let at afvise som at acceptere"
 
-#: includes/class-checks.php:284
+#: includes/class-checks.php:337
 msgid "Zwei gleiche Buttons auf der ersten Ebene, nichts vorausgewählt."
 msgstr "To ens knapper på første lag, intet forvalgt."
 
-#: includes/class-checks.php:290
+#: includes/class-checks.php:343
 msgid "Protokoll mit Version"
 msgstr "Log med version"
 
 #. translators: %d: months
-#: includes/class-checks.php:292
+#: includes/class-checks.php:345
 #, php-format
 msgid "IP-Adressen nur gehasht, gelöscht nach %d Monat."
 msgid_plural "IP-Adressen nur gehasht, gelöscht nach %d Monaten."
@@ -468,79 +469,79 @@ msgstr[0] "IP-adresser kun hashet, slettet efter %d måned."
 msgstr[1] "IP-adresser kun hashet, slettet efter %d måneder."
 
 #. translators: %s: time since the last scan, e.g. "2 days"
-#: includes/class-checks.php:302
+#: includes/class-checks.php:355
 #, php-format
 msgid "Website gelesen vor %s"
 msgstr "Hjemmesiden læst for %s siden"
 
-#: includes/class-checks.php:303
+#: includes/class-checks.php:356
 msgid "Website noch nicht gelesen"
 msgstr "Hjemmesiden er ikke læst endnu"
 
-#: includes/class-checks.php:304
+#: includes/class-checks.php:357
 msgid "Jede Woche neu, damit neue Skripte auffallen."
 msgstr "Hver uge igen, så nye scripts opdages."
 
-#: includes/class-checks.php:308
-#: build/admin.js:35
+#: includes/class-checks.php:361
+#: build/admin.js:41
 msgid "Jetzt lesen"
 msgstr "Læs nu"
 
 #. translators: %d: number of files
-#: includes/class-checks.php:546
+#: includes/class-checks.php:599
 #, php-format
 msgid "%d Datei kommt jetzt von deinem Server."
 msgid_plural "%d Dateien kommen jetzt von deinem Server."
 msgstr[0] "%d fil kommer nu fra din server."
 msgstr[1] "%d filer kommer nu fra din server."
 
-#: includes/class-checks.php:577
+#: includes/class-checks.php:630
 msgid "Wähle einen Dienst oder gib ihm einen Namen."
 msgstr "Vælg en tjeneste, eller giv den et navn."
 
 #. translators: 1: service, 2: category
-#: includes/class-checks.php:581
+#: includes/class-checks.php:634
 #, php-format
 msgid "%1$s → %2$s"
 msgstr "%1$s → %2$s"
 
-#: includes/class-checks.php:585
+#: includes/class-checks.php:681
 msgid "Consent Mode v2 ist an."
 msgstr "Consent Mode v2 er slået til."
 
-#: includes/class-checks.php:589
+#: includes/class-checks.php:685
 msgid "Der Button zum Öffnen ist da."
 msgstr "Knappen til at åbne igen er på plads."
 
-#: includes/class-checks.php:602
+#: includes/class-checks.php:698
 msgid "Farben angepasst."
 msgstr "Farver tilpasset."
 
-#: includes/class-checks.php:609
+#: includes/class-checks.php:705
 msgid "Website neu gelesen."
 msgstr "Hjemmesiden læst igen."
 
-#: includes/class-checks.php:611
+#: includes/class-checks.php:707
 msgid "Diese Aktion gibt es nicht."
 msgstr "Denne handling findes ikke."
 
 #. translators: %s: service
-#: includes/class-checks.php:661
-#: includes/class-rest.php:296
-#: includes/class-rest.php:298
+#: includes/class-checks.php:784
+#: includes/class-rest.php:329
+#: includes/class-rest.php:331
 #, php-format
 msgid "%s hinzugefügt"
 msgstr "%s tilføjet"
 
-#: includes/class-checks.php:676
+#: includes/class-checks.php:799
 msgid "Wähle zuerst die Datenschutzerklärung."
 msgstr "Vælg først privatlivspolitikken."
 
-#: includes/class-checks.php:695
+#: includes/class-checks.php:818
 msgid "Cookie-Tabelle in die Datenschutzerklärung eingefügt"
 msgstr "Cookie-tabel indsat i privatlivspolitikken"
 
-#: includes/class-checks.php:696
+#: includes/class-checks.php:819
 msgid "Eingefügt. Die Tabelle hält sich selbst aktuell."
 msgstr "Indsat. Tabellen holder sig selv opdateret."
 
@@ -600,41 +601,41 @@ msgstr "%s kommer fra din server"
 msgid "%s lokal eingebunden"
 msgstr "%s indlæses lokalt"
 
-#: includes/class-rest.php:237
-#: includes/class-rest.php:238
+#: includes/class-rest.php:239
+#: includes/class-rest.php:240
 msgid "Dialog eingeschaltet"
 msgstr "Dialog slået til"
 
-#: includes/class-rest.php:243
+#: includes/class-rest.php:245
 msgid "Dialog ausgeschaltet"
 msgstr "Dialog slået fra"
 
-#: includes/class-rest.php:288
+#: includes/class-rest.php:321
 msgid "Diesen Dienst kennt die Bibliothek nicht."
 msgstr "Biblioteket kender ikke denne tjeneste."
 
-#: includes/class-rest.php:303
+#: includes/class-rest.php:336
 msgid "Ein Dienst braucht einen Namen."
 msgstr "En tjeneste skal have et navn."
 
 #. translators: %s: service
-#: includes/class-rest.php:328
+#: includes/class-rest.php:361
 #, php-format
 msgid "%s geändert"
 msgstr "%s ændret"
 
 #. translators: %s: service
-#: includes/class-rest.php:345
-#: includes/class-rest.php:347
+#: includes/class-rest.php:378
+#: includes/class-rest.php:380
 #, php-format
 msgid "%s entfernt"
 msgstr "%s fjernet"
 
-#: includes/class-rest.php:400
+#: includes/class-rest.php:433
 msgid "Diese Version gibt es nicht."
 msgstr "Denne version findes ikke."
 
-#: build/admin.js:22
+#: build/admin.js:28
 msgid "Was soll anders sein?"
 msgstr "Hvad skal være anderledes?"
 
@@ -677,12 +678,12 @@ msgid "Das Modell deines Browsers schreibt nicht auf %s. Mit einem KI-Anbieter (
 msgstr "Din browsers model skriver ikke på %s. Med en AI-udbyder (Indstillinger › Connectors) virker det."
 
 #. translators: %d: version
-#: build/admin.js:27
+#: build/admin.js:33
 #, js-format
 msgid "Version %d"
 msgstr "Version %d"
 
-#: build/admin.js:34
+#: build/admin.js:40
 msgid "kein KI-Anbieter"
 msgstr "ingen AI-udbyder"
 
@@ -691,13 +692,13 @@ msgid "Erste Ebene"
 msgstr "Første lag"
 
 #: build/admin.js:3
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "Auswahl"
 msgstr "Valg"
 
 #: build/admin.js:3
-#: build/admin.js:26
-#: build/admin.js:27
+#: build/admin.js:32
+#: build/admin.js:33
 msgid "Platzhalter"
 msgstr "Pladsholder"
 
@@ -706,12 +707,12 @@ msgid "Ebene"
 msgstr "Lag"
 
 #: build/admin.js:3
-#: build/admin.js:32
+#: build/admin.js:38
 msgid "Sprache"
 msgstr "Sprog"
 
 #: build/admin.js:3
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "Gerät"
 msgstr "Enhed"
 
@@ -751,37 +752,37 @@ msgstr "Nedenunder kommer cookie-tabellen: alle tjenester og cookies, og den hol
 msgid "Noch kein eigener Absatz: eingefügt wird die Vorlage der Bibliothek. Der Assistent oder das Modell deines Browsers schreibt ihn für deine Website."
 msgstr "Intet eget afsnit endnu: bibliotekets skabelon indsættes. Assistenten eller din browsers model skriver det til din hjemmeside."
 
-#: build/admin.js:3
+#: build/admin.js:9
 msgid "unten links"
 msgstr "nederst til venstre"
 
-#: build/admin.js:3
+#: build/admin.js:9
 msgid "unten rechts"
 msgstr "nederst til højre"
 
-#: build/admin.js:3
+#: build/admin.js:9
 msgid "unten in der Mitte"
 msgstr "nederst i midten"
 
-#: build/admin.js:3
-#: build/admin.js:25
+#: build/admin.js:9
+#: build/admin.js:31
 msgid "Box"
 msgstr "Boks"
 
-#: build/admin.js:3
-#: build/admin.js:25
+#: build/admin.js:9
+#: build/admin.js:31
 msgid "Leiste"
 msgstr "Bjælke"
 
-#: build/admin.js:3
-#: build/admin.js:25
+#: build/admin.js:9
+#: build/admin.js:31
 msgid "Fenster"
 msgstr "Vindue"
 
 #. translators: %d: services
 #. translators: %d: number of services
-#: build/admin.js:4
-#: build/admin.js:37
+#: build/admin.js:10
+#: build/admin.js:43
 #, js-format
 msgid "%d Dienst"
 msgid_plural "%d Dienste"
@@ -789,39 +790,39 @@ msgstr[0] "%d tjeneste"
 msgstr[1] "%d tjenester"
 
 #. translators: %d: categories
-#: build/admin.js:5
+#: build/admin.js:11
 #, js-format
 msgid "in %d Kategorie"
 msgid_plural "in %d Kategorien"
 msgstr[0] "i %d kategori"
 msgstr[1] "i %d kategorier"
 
-#: build/admin.js:5
+#: build/admin.js:11
 msgid "Dienste ansehen"
 msgstr "Vis tjenester"
 
 #. translators: 1: who suggests, 2: service, 3: purpose, 4: category
-#: build/admin.js:7
+#: build/admin.js:13
 #, js-format
 msgid "%1$s: %2$s, %3$s → %4$s"
 msgstr "%1$s: %2$s, %3$s → %4$s"
 
-#: build/admin.js:7
+#: build/admin.js:13
 msgid "Vorschlag deines Browsers"
 msgstr "Din browsers forslag"
 
-#: build/admin.js:7
-#: build/admin.js:14
-#: build/admin.js:27
+#: build/admin.js:13
+#: build/admin.js:20
+#: build/admin.js:33
 msgid "Vorschlag"
 msgstr "Forslag"
 
-#: build/admin.js:7
+#: build/admin.js:13
 msgid "Lädt bis zur Zuordnung ohne Einwilligung"
 msgstr "Indlæses uden samtykke, indtil det er tildelt"
 
 #. translators: %d: number of embeds
-#: build/admin.js:8
+#: build/admin.js:14
 #, js-format
 msgid "%d Einbettung wartet auf Einwilligung"
 msgid_plural "%d Einbettungen warten auf Einwilligung"
@@ -829,74 +830,74 @@ msgstr[0] "%d indlejring venter på samtykke"
 msgstr[1] "%d indlejringer venter på samtykke"
 
 #. translators: %s: services
-#: build/admin.js:9
+#: build/admin.js:15
 #, js-format
 msgid "%s – als Platzhalter mit Vorschaubild"
 msgstr "%s – som pladsholder med miniaturebillede"
 
-#: build/admin.js:9
+#: build/admin.js:15
 msgid "Bis zur Einwilligung steht dort ein Platzhalter in der Größe des Inhalts: „Laden“ lädt einmal, „Immer laden“ ist die Einwilligung für den Dienst. YouTube lädt danach über youtube-nocookie.com."
 msgstr "Indtil samtykke står der en pladsholder i indholdets størrelse: „Indlæs“ indlæser én gang, „Indlæs altid“ er samtykket til tjenesten. YouTube indlæses derefter via youtube-nocookie.com."
 
 #. translators: %d: number of things
-#: build/admin.js:10
+#: build/admin.js:16
 #, js-format
 msgid "%d Ding kommt von deinem Server statt von Dritten"
 msgid_plural "%d Dinge kommen von deinem Server statt von Dritten"
 msgstr[0] "%d ting kommer fra din server i stedet for fra tredjeparter"
 msgstr[1] "%d ting kommer fra din server i stedet for fra tredjeparter"
 
-#: build/admin.js:10
+#: build/admin.js:16
 msgid "WordPress-Emoji aus"
 msgstr "WordPress-emoji fra"
 
-#: build/admin.js:10
+#: build/admin.js:16
 msgid "Schriften, Styles und Bilder von Dritten werden beim Einschalten auf deinen Server kopiert und die Verweise umgeschrieben – dann sieht kein Dritter die IP-Adresse deiner Besucher, und es braucht keine Einwilligung."
 msgstr "Skrifttyper, styles og billeder fra tredjeparter kopieres til din server, når du slår det til, og henvisningerne skrives om – så ser ingen tredjepart dine besøgendes IP-adresse, og der kræves intet samtykke."
 
-#: build/admin.js:10
+#: build/admin.js:16
 msgid "Texte in deinem Ton"
 msgstr "Tekster i din tone"
 
-#: build/admin.js:10
+#: build/admin.js:16
 msgid "Standardtexte"
 msgstr "Standardtekster"
 
-#: build/admin.js:10
-#: build/admin.js:26
+#: build/admin.js:16
+#: build/admin.js:32
 msgid "per Sie"
 msgstr "formelt (Sie)"
 
-#: build/admin.js:10
-#: build/admin.js:26
+#: build/admin.js:16
+#: build/admin.js:32
 msgid "per du"
 msgstr "uformelt (du)"
 
-#: build/admin.js:10
+#: build/admin.js:16
 msgid "mit einem KI-Anbieter in deinem Ton"
 msgstr "med en AI-udbyder i din tone"
 
-#: build/admin.js:10
+#: build/admin.js:16
 msgid "Aussehen aus deinem Theme"
 msgstr "Udseende fra dit tema"
 
-#: build/admin.js:10
+#: build/admin.js:16
 msgid "dein Logo"
 msgstr "dit logo"
 
 #. translators: %s: Google services
-#: build/admin.js:11
+#: build/admin.js:17
 #, js-format
 msgid "Vor %s · Tags warten auf Einwilligung"
 msgstr "Før %s · tags venter på samtykke"
 
-#: build/admin.js:11
-#: build/admin.js:33
+#: build/admin.js:17
+#: build/admin.js:39
 msgid "Datenschutzerklärung"
 msgstr "Privatlivspolitik"
 
 #. translators: %d: months
-#: build/admin.js:12
+#: build/admin.js:18
 #, js-format
 msgid "%d Monat · IP-Adressen nur gehasht"
 msgid_plural "%d Monate · IP-Adressen nur gehasht"
@@ -904,1446 +905,1444 @@ msgstr[0] "%d måned · IP-adresser kun hashet"
 msgstr[1] "%d måneder · IP-adresser kun hashet"
 
 #. translators: %s: the site's host
-#: build/admin.js:13
+#: build/admin.js:19
 #, js-format
 msgid "Ich habe %s gelesen"
 msgstr "Jeg har læst %s"
 
 #. translators: 1: pages, 2: scripts, 3: embeds, 4: plugins
-#: build/admin.js:14
+#: build/admin.js:20
 #, js-format
 msgid "%1$d Seiten, %2$d Skripte, %3$d Einbettungen, %4$d Plugins. Unten steht mein Vorschlag, rechts siehst du ihn auf deiner Startseite."
 msgstr "%1$d sider, %2$d scripts, %3$d indlejringer, %4$d plugins. Nedenfor står mit forslag, til højre ser du det på din forside."
 
-#: build/admin.js:14
+#: build/admin.js:20
 msgid "Sag mir, was anders sein soll – z. B. „Schreib per Sie“"
 msgstr "Sig mig, hvad der skal være anderledes – f.eks. „Skriv mere formelt“"
 
-#: build/admin.js:21
+#: build/admin.js:27
 msgid "Schreib per Sie"
 msgstr "Skriv mere formelt"
 
-#: build/admin.js:22
+#: build/admin.js:28
 msgid "Dunkler Dialog"
 msgstr "Mørk dialog"
 
-#: build/admin.js:22
+#: build/admin.js:28
 msgid "Wir nutzen keine Statistik mehr"
 msgstr "Vi bruger ikke statistik længere"
 
-#: build/admin.js:14
+#: build/admin.js:20
 msgid "Alles ist voreingestellt. Öffne eine Zeile, um sie zu prüfen."
 msgstr "Alt er forudindstillet. Åbn en række for at tjekke den."
 
-#: build/admin.js:14
+#: build/admin.js:9
+#: build/admin.js:20
 msgid "Neu lesen"
 msgstr "Læs igen"
 
-#: build/admin.js:14
+#: build/admin.js:20
 msgid "So sieht es aus"
 msgstr "Sådan ser det ud"
 
-#: build/admin.js:14
+#: build/admin.js:20
 msgid "Deine Startseite mit dem Dialog."
 msgstr "Din forside med dialogen."
 
 #. translators: %d: open points
-#: build/admin.js:15
+#: build/admin.js:21
 #, js-format
 msgid "Bereit – %d Skript noch ohne Zuordnung."
 msgid_plural "Bereit – %d Skripte noch ohne Zuordnung."
 msgstr[0] "Klar – %d script endnu uden tildeling."
 msgstr[1] "Klar – %d scripts endnu uden tildeling."
 
-#: build/admin.js:15
+#: build/admin.js:21
 msgid "Alles bereit."
 msgstr "Alt er klar."
 
-#: build/admin.js:15
+#: build/admin.js:21
 msgid "Schalte ein …"
 msgstr "Slår til …"
 
-#: build/admin.js:15
+#: build/admin.js:21
 msgid "Dialog einschalten"
 msgstr "Slå dialogen til"
 
-#: build/admin.js:15
+#: build/admin.js:21
 msgid "Bis dahin ändert sich nichts an deiner Website. Ausschalten geht jederzeit."
 msgstr "Indtil da ændres intet på din hjemmeside. Du kan slå den fra når som helst."
 
-#: build/admin.js:22
+#: build/admin.js:28
 msgid "Ich ändere Dialog, Dienste und Einstellungen – z. B. „Füge Hotjar hinzu“"
 msgstr "Jeg ændrer dialog, tjenester og indstillinger – f.eks. „Tilføj Hotjar“"
 
-#: build/admin.js:21
+#: build/admin.js:27
 msgid "Mach den Dialog kleiner"
 msgstr "Gør dialogen mindre"
 
-#: build/admin.js:22
+#: build/admin.js:28
 msgid "Zu tun"
 msgstr "At gøre"
 
 #. translators: %s: time of the last scan
-#: build/admin.js:23
+#: build/admin.js:29
 #, js-format
 msgid "Aus der Prüfung %s. Ein Klick erledigt es."
 msgstr "Fra tjekket %s. Et klik klarer det."
 
-#: build/admin.js:23
+#: build/admin.js:29
 msgid "Jetzt prüfen"
 msgstr "Tjek nu"
 
-#: build/admin.js:23
+#: build/admin.js:29
 msgid "Alles in Ordnung"
 msgstr "Alt er i orden"
 
-#: build/admin.js:23
+#: build/admin.js:29
 msgid "Jede Woche liest der Dialog deine Website neu und meldet sich hier."
 msgstr "Hver uge læser dialogen din hjemmeside igen og melder tilbage her."
 
 #. translators: %d: passed checks
-#: build/admin.js:25
+#: build/admin.js:31
 #, js-format
 msgid "%d Prüfung bestanden"
 msgid_plural "%d Prüfungen bestanden"
 msgstr[0] "%d tjek bestået"
 msgstr[1] "%d tjek bestået"
 
-#: build/admin.js:25
+#: build/admin.js:31
 msgid "Letzte 30 Tage"
 msgstr "Seneste 30 dage"
 
-#: build/admin.js:25
+#: build/admin.js:31
 msgid "Entscheidungen"
 msgstr "Beslutninger"
 
-#: build/admin.js:25
+#: build/admin.js:31
 msgid "Zuletzt"
 msgstr "Seneste"
 
-#: build/admin.js:25
+#: build/admin.js:31
 msgid "Alle akzeptiert"
 msgstr "Accepterede alle"
 
-#: build/admin.js:25
+#: build/admin.js:31
 msgid "Eigene Auswahl"
 msgstr "Eget valg"
 
-#: build/admin.js:25
-#: build/admin.js:27
+#: build/admin.js:31
+#: build/admin.js:33
 msgid "Nur notwendige"
 msgstr "Kun nødvendige"
 
-#: build/admin.js:25
+#: build/admin.js:31
 msgid "Noch keine Entscheidungen. Sie erscheinen, sobald Besucher wählen."
 msgstr "Ingen beslutninger endnu. De vises, så snart besøgende vælger."
 
-#: build/admin.js:25
+#: build/admin.js:31
 msgid "Hintergrund"
 msgstr "Baggrund"
 
-#: build/admin.js:25
+#: build/admin.js:31
 msgid "Text"
 msgstr "Tekst"
 
-#: build/admin.js:25
+#: build/admin.js:31
 #: build/blocks.js:1
 msgid "Button"
 msgstr "Knap"
 
-#: build/admin.js:25
+#: build/admin.js:31
 msgid "Button-Text"
 msgstr "Knaptekst"
 
-#: build/admin.js:25
-#: build/admin.js:26
+#: build/admin.js:31
+#: build/admin.js:32
 msgid "Links"
 msgstr "Links"
 
-#: build/admin.js:25
+#: build/admin.js:31
 msgid "Titel"
 msgstr "Titel"
 
-#: build/admin.js:25
+#: build/admin.js:31
 msgid "Alle akzeptieren"
 msgstr "Accepter alle"
 
-#: build/admin.js:25
+#: build/admin.js:31
 msgid "Titel der Auswahl"
 msgstr "Valgets titel"
 
-#: build/admin.js:25
+#: build/admin.js:31
 msgid "Text der Auswahl"
 msgstr "Valgets tekst"
 
-#: build/admin.js:25
+#: build/admin.js:31
 msgid "Auswahl speichern"
 msgstr "Gem valg"
 
-#: build/admin.js:25
+#: build/admin.js:31
 msgid "Link Datenschutz"
 msgstr "Link til privatlivspolitik"
 
-#: build/admin.js:25
+#: build/admin.js:31
 msgid "Link Impressum"
 msgstr "Link til kolofon"
 
-#: build/admin.js:25
-#: build/admin.js:33
+#: build/admin.js:31
+#: build/admin.js:39
 msgid "Button zum Öffnen"
 msgstr "Knap til at åbne igen"
 
-#: build/admin.js:25
+#: build/admin.js:31
 msgid "Platzhalter: Laden"
 msgstr "Pladsholder: Indlæs"
 
-#: build/admin.js:25
+#: build/admin.js:31
 msgid "Platzhalter: Immer laden"
 msgstr "Pladsholder: Indlæs altid"
 
-#: build/admin.js:25
-#: build/admin.js:33
+#: build/admin.js:31
+#: build/admin.js:39
 msgid "Position"
 msgstr "Placering"
 
-#: build/admin.js:25
-#: build/admin.js:33
+#: build/admin.js:31
+#: build/admin.js:39
 msgctxt "position"
 msgid "Links"
 msgstr "Venstre"
 
-#: build/admin.js:25
+#: build/admin.js:31
 msgid "Mitte"
 msgstr "Midten"
 
-#: build/admin.js:25
-#: build/admin.js:33
+#: build/admin.js:31
+#: build/admin.js:39
 msgid "Rechts"
 msgstr "Højre"
 
-#: build/admin.js:25
+#: build/admin.js:31
 msgid "Größe"
 msgstr "Størrelse"
 
-#: build/admin.js:25
+#: build/admin.js:31
 msgid "Farben"
 msgstr "Farver"
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "Vom Theme"
 msgstr "Fra temaet"
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "Dunkel"
 msgstr "Mørk"
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "Ecken"
 msgstr "Hjørner"
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "Hell / dunkel"
 msgstr "Lys / mørk"
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "Hell"
 msgstr "Lys"
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "Buttons"
 msgstr "Knapper"
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "Gleich"
 msgstr "Ens"
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "Akzeptieren betont"
 msgstr "Accepter fremhævet"
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "Umrandet"
 msgstr "Med kant"
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "Titel zeigen"
 msgstr "Vis titel"
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "Links zu Datenschutz und Impressum zeigen"
 msgstr "Vis links til privatlivspolitik og kolofon"
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "Sprachauswahl zeigen"
 msgstr "Vis sprogvalg"
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "Erst mit mehr als einer Sprache (Texte › Sprachen)."
 msgstr "Først med mere end ét sprog (Tekster › Sprog)."
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "Schrift, Logo, Abdunkeln, Seite sperren"
 msgstr "Skrift, logo, nedtoning, lås siden"
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "Schrift"
 msgstr "Skrift"
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "Theme"
 msgstr "Tema"
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "System"
 msgstr "System"
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "Eigene"
 msgstr "Egen"
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "Schriftart (CSS)"
 msgstr "Skrifttype (CSS)"
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "Schrift der Überschrift"
 msgstr "Overskriftens skrift"
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "Leer: wie der Text."
 msgstr "Tom: som teksten."
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "Logo"
 msgstr "Logo"
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "Logo im Dialog"
 msgstr "Logo i dialogen"
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "Wählen"
 msgstr "Vælg"
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "Entfernen"
 msgstr "Fjern"
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "Seite abdunkeln"
 msgstr "Nedton siden"
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "Seite sperren"
 msgstr "Lås siden"
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "Scrollen erst nach der Wahl – nur wenn es sein muss."
 msgstr "Scroll først efter valget – kun hvis det er nødvendigt."
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "Ton"
 msgstr "Tone"
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "Anrede (Deutsch)"
 msgstr "Tiltaleform (tysk)"
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "Anrede geändert"
 msgstr "Tiltaleform ændret"
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "Kürzer"
 msgstr "Kortere"
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "Im Ton meiner Website"
 msgstr "I min hjemmesides tone"
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "„Kürzer“ macht dein Browser. Für den Ton deiner Website braucht WordPress einen KI-Anbieter."
 msgstr "„Kortere“ klarer din browser. Til din hjemmesides tone kræver WordPress en AI-udbyder."
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "Dafür braucht WordPress einen KI-Anbieter – oder Chrome mit eingebautem Modell für „Kürzer“."
 msgstr "Det kræver, at WordPress har en AI-udbyder – eller Chrome med indbygget model til „Kortere“."
 
-#: build/admin.js:26
-#: build/admin.js:34
+#: build/admin.js:32
+#: build/admin.js:40
 msgid "Sprachen"
 msgstr "Sprog"
 
 #. translators: %s: language
-#: build/admin.js:26
+#: build/admin.js:32
 #, js-format
 msgid "%s entfernen"
 msgstr "Fjern %s"
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "Sprache hinzufügen"
 msgstr "Tilføj sprog"
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "– Sprache wählen –"
 msgstr "– vælg sprog –"
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "auf deiner Website"
 msgstr "på din hjemmeside"
 
 #. translators: %s: language
-#: build/admin.js:26
+#: build/admin.js:32
 #, js-format
 msgid "Auf %s übersetzen"
 msgstr "Oversæt til %s"
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "Seiten wählen"
 msgstr "Vælg sider"
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "Alle Texte als Liste"
 msgstr "Alle tekster som liste"
 
-#: build/admin.js:26
-#: build/admin.js:28
+#: build/admin.js:32
+#: build/admin.js:34
 msgid "Texte geändert"
 msgstr "Tekster ændret"
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "Sitzung"
 msgstr "Session"
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "dauerhaft"
 msgstr "permanent"
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "Min."
 msgstr "min."
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "Std."
 msgstr "t."
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "Tage"
 msgstr "dage"
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "Wochen"
 msgstr "uger"
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "Monate"
 msgstr "måneder"
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "Jahre"
 msgstr "år"
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "immer aktiv"
 msgstr "altid aktiv"
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "nie geladen"
 msgstr "indlæses aldrig"
 
-#: build/admin.js:26
+#: build/admin.js:5
+#: build/admin.js:32
 msgid "wartet auf Einwilligung"
 msgstr "venter på samtykke"
 
-#: build/admin.js:26
-#: build/admin.js:27
-#: build/admin.js:31
+#: build/admin.js:32
+#: build/admin.js:33
+#: build/admin.js:37
 msgid "Eigener Dienst"
 msgstr "Egen tjeneste"
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "Wirklich entfernen"
 msgstr "Ja, fjern"
 
-#: build/admin.js:26
-#: build/admin.js:29
-#: build/admin.js:37
-#: build/admin.js:38
+#: build/admin.js:32
+#: build/admin.js:35
+#: build/admin.js:43
+#: build/admin.js:44
 msgid "Abbrechen"
 msgstr "Annuller"
 
 #. translators: %d: version
-#: build/admin.js:27
+#: build/admin.js:33
 #, js-format
 msgid "Gespeichert · gilt ab Version %d"
 msgstr "Gemt · gælder fra version %d"
 
-#: build/admin.js:27
-#: build/admin.js:38
+#: build/admin.js:33
+#: build/admin.js:44
 msgid "Gespeichert"
 msgstr "Gemt"
 
-#: build/admin.js:27
-#: build/admin.js:30
+#: build/admin.js:33
+#: build/admin.js:36
 msgid "Fertig"
 msgstr "Færdig"
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "aus der Bibliothek"
 msgstr "fra biblioteket"
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "eigener Dienst"
 msgstr "egen tjeneste"
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "Im Dialog"
 msgstr "I dialogen"
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "So sehen Besucher den Dienst in der Auswahl."
 msgstr "Sådan ser besøgende tjenesten i valget."
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "Zusammenfassung"
 msgstr "Sammendrag"
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "Name"
 msgstr "Navn"
 
-#: build/admin.js:27
-#: build/admin.js:29
+#: build/admin.js:33
+#: build/admin.js:35
 msgid "Kategorie"
 msgstr "Kategori"
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "Anbieter"
 msgstr "Udbyder"
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "Adresse des Anbieters"
 msgstr "Udbyderens adresse"
 
 #. translators: %s: language
-#: build/admin.js:27
+#: build/admin.js:33
 #, js-format
 msgid "Zweck (%s)"
 msgstr "Formål (%s)"
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "Datenschutzerklärung des Anbieters"
 msgstr "Udbyderens privatlivspolitik"
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "Dauer"
 msgstr "Varighed"
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "Art"
 msgstr "Type"
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "Cookie entfernen"
 msgstr "Fjern cookie"
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "Cookie"
 msgstr "Cookie"
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "Zweck"
 msgstr "Formål"
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "Datenschutz"
 msgstr "Privatliv"
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "Setzt keine Cookies."
 msgstr "Sætter ingen cookies."
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "Auf deiner Website"
 msgstr "På din hjemmeside"
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "Erkannt an"
 msgstr "Genkendt på"
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "Hosts"
 msgstr "Hosts"
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "nur über Snippet oder data-cookie-service"
 msgstr "kun via snippet eller data-cookie-service"
 
-#: build/admin.js:27
-#: build/admin.js:32
+#: build/admin.js:33
+#: build/admin.js:38
 msgid "Wo"
 msgstr "Hvor"
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "bei der letzten Prüfung nicht gefunden"
 msgstr "ikke fundet ved seneste tjek"
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "noch nicht gelesen"
 msgstr "ikke læst endnu"
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "Bis zur Einwilligung"
 msgstr "Indtil samtykke"
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "Die Schalter gelten für alle Einbettungen."
 msgstr "Disse valg gælder for alle indlejringer."
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "Diese Karte kommt von"
 msgstr "Dette kort kommer fra"
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "Dieser Inhalt kommt von"
 msgstr "Dette indhold kommer fra"
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "Laden"
 msgstr "Indlæs"
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "Immer laden"
 msgstr "Indlæs altid"
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "Vorschaubild und Titel über deinen Server"
 msgstr "Miniaturebillede og titel via din server"
 
-#: build/admin.js:27
 #: build/admin.js:33
+#: build/admin.js:39
 msgid "„Immer laden“ anbieten"
 msgstr "Tilbyd „Indlæs altid“"
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "Danach über youtube-nocookie.com"
 msgstr "Derefter via youtube-nocookie.com"
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "Adresse im Platzhalter"
 msgstr "Adresse i pladsholderen"
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "Leer: aus der Karte gelesen."
 msgstr "Tom: læst fra kortet."
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "Google-Signale"
 msgstr "Google-signaler"
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "keine eigenen – die Kategorie gibt sie"
 msgstr "ingen egne – kategorien giver dem"
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "Mit der Einwilligung für diesen Dienst gehen diese Signale an Google. Eine ganze Kategorie gibt ihre eigenen dazu (Statistik: analytics_storage, Marketing: die drei ad_*)."
 msgstr "Med samtykke til denne tjeneste sendes disse signaler til Google. En hel kategori lægger sine egne til (Statistik: analytics_storage, Marketing: de tre ad_*)."
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "Anders einbinden"
 msgstr "Andre måder at indlejre"
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "Snippet, eigenes Skript-Tag, data-cookie-service"
 msgstr "Snippet, eget script-tag, data-cookie-service"
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "Snippet"
 msgstr "Snippet"
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "Der Code des Anbieters. Das Plugin druckt ihn zurückgehalten und lädt ihn bei Einwilligung – ohne Neuladen. <noscript> fällt weg."
 msgstr "Udbyderens kode. Pluginnet udskriver den tilbageholdt og indlæser den ved samtykke – uden genindlæsning. <noscript> udelades."
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "Im Theme oder in einem Plugin"
 msgstr "I temaet eller i et plugin"
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "Skript-Handles in WordPress"
 msgstr "Script-handles i WordPress"
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "Durch Komma getrennt. Diese Skripte warten auf die Einwilligung."
 msgstr "Adskilt med komma. Disse scripts venter på samtykke."
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "Muster"
 msgstr "Mønstre"
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "Teile von Adressen oder Code, an denen der Dienst erkannt wird."
 msgstr "Dele af adresser eller kode, som tjenesten genkendes på."
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "Seit"
 msgstr "Siden"
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "Aus der Bibliothek"
 msgstr "Fra biblioteket"
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "Dienst suchen"
 msgstr "Søg tjeneste"
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "Als eigenen Dienst anlegen"
 msgstr "Opret som egen tjeneste"
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "Beschreibung im Dialog"
 msgstr "Beskrivelse i dialogen"
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "Nach oben"
 msgstr "Flyt op"
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "Nach unten"
 msgstr "Flyt ned"
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "Kategorie löschen"
 msgstr "Slet kategori"
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "Alle"
 msgstr "Alle"
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "Widerruf"
 msgstr "Tilbagekaldelse"
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "Widerruf · Nur notwendige"
 msgstr "Tilbagekaldelse · Kun nødvendige"
 
 #. translators: 1: date, 2: note
-#: build/admin.js:28
+#: build/admin.js:34
 #, js-format
 msgid "Seit %1$s · %2$s"
 msgstr "Siden %1$s · %2$s"
 
-#: build/admin.js:28
+#: build/admin.js:34
 msgid "Das hat jede Person gesehen, die bei dieser Version entschieden hat – in allen Sprachen gespeichert."
 msgstr "Det her så alle, der tog deres beslutning under denne version – gemt på alle sprog."
 
-#: build/admin.js:28
+#: build/admin.js:34
 msgid "Kopiert"
 msgstr "Kopieret"
 
-#: build/admin.js:28
+#: build/admin.js:34
 msgid "Kopieren"
 msgstr "Kopiér"
 
-#: build/admin.js:28
+#: build/admin.js:34
 msgid "– keine –"
 msgstr "– ingen –"
 
-#: build/admin.js:28
+#: build/admin.js:34
 msgid "Ich lese deine Website …"
 msgstr "Jeg læser din hjemmeside …"
 
-#: build/admin.js:28
+#: build/admin.js:34
 msgid "Startseite und bis zu 20 Seiten, als Besucher ohne Einwilligung: jedes Skript, jede Einbettung, jede Schrift von Dritten. Das dauert ein paar Sekunden."
 msgstr "Forsiden og op til 20 sider, som besøgende uden samtykke: hvert script, hver indlejring, hver skrifttype fra tredjeparter. Det tager et par sekunder."
 
-#: build/admin.js:28
+#: build/admin.js:34
 msgid "Aussehen"
 msgstr "Udseende"
 
-#: build/admin.js:28
+#: build/admin.js:34
 msgid "Aus deinem Theme. Ändere nur, was nicht passt."
 msgstr "Fra dit tema. Ændr kun det, der ikke passer."
 
-#: build/admin.js:28
+#: build/admin.js:34
 msgid "Texte"
 msgstr "Tekster"
 
-#: build/admin.js:28
+#: build/admin.js:34
 msgid "Klick auf einen Text in der Vorschau, um ihn zu ändern – oder sag dem Assistenten, wie er klingen soll."
 msgstr "Klik på en tekst i forhåndsvisningen for at ændre den – eller sig til assistenten, hvordan den skal lyde."
 
 #. translators: %d: next version
-#: build/admin.js:29
+#: build/admin.js:35
 #, js-format
 msgid "Gespeichert, sobald du etwas änderst. Neue Texte werden Version %d – Besucher werden einmal neu gefragt."
 msgstr "Gemmes, så snart du ændrer noget. Nye tekster bliver version %d – besøgende bliver spurgt igen én gang."
 
-#: build/admin.js:29
+#: build/admin.js:35
 msgid "Gespeichert, sobald du etwas änderst. Auf der Website erscheint es, wenn du den Dialog einschaltest."
 msgstr "Gemmes, så snart du ændrer noget. Det vises på hjemmesiden, når du slår dialogen til."
 
-#: build/admin.js:29
+#: build/admin.js:35
 msgid "Dienst oder Host suchen"
 msgstr "Søg tjeneste eller host"
 
-#: build/admin.js:29
+#: build/admin.js:35
 #: build/blocks.js:1
 msgid "Dienst"
 msgstr "Tjeneste"
 
-#: build/admin.js:29
+#: build/admin.js:35
 msgid "Name der Kategorie"
 msgstr "Kategoriens navn"
 
-#: build/admin.js:29
+#: build/admin.js:35
 msgid "Beschreibung"
 msgstr "Beskrivelse"
 
-#: build/admin.js:29
+#: build/admin.js:35
 msgid "Anlegen"
 msgstr "Opret"
 
-#: build/admin.js:29
+#: build/admin.js:35
 msgid "Zu prüfen"
 msgstr "Til gennemsyn"
 
-#: build/admin.js:29
+#: build/admin.js:35
 msgid "Neu auf deiner Website und noch nicht im Dialog – lädt bis dahin ohne Einwilligung."
 msgstr "Nyt på din hjemmeside og endnu ikke i dialogen – indlæses uden samtykke indtil da."
 
 #. translators: %s: date
-#: build/admin.js:29
+#: build/admin.js:35
 #, js-format
 msgid "seit %s"
 msgstr "siden %s"
 
-#: build/admin.js:30
+#: build/admin.js:36
 msgid "Ohne sie funktioniert die Seite nicht. Immer aktiv."
 msgstr "Uden dem virker siden ikke. Altid aktive."
 
-#: build/admin.js:30
+#: build/admin.js:36
 msgid "Bearbeiten"
 msgstr "Rediger"
 
 #. translators: %s: category
-#: build/admin.js:30
+#: build/admin.js:36
 #, js-format
 msgid "%s im Dialog anbieten"
 msgstr "Tilbyd %s i dialogen"
 
-#: build/admin.js:30
+#: build/admin.js:36
 msgid "Nicht im Dialog: Diese Dienste laden nie."
 msgstr "Ikke i dialogen: Disse tjenester indlæses aldrig."
 
 #. translators: %d: cookies
-#: build/admin.js:30
+#: build/admin.js:36
 #, js-format
 msgid "%d Cookie"
 msgid_plural "%d Cookies"
 msgstr[0] "%d cookie"
 msgstr[1] "%d cookies"
 
-#: build/admin.js:30
+#: build/admin.js:36
 msgid "kein Cookie"
 msgstr "ingen cookies"
 
-#: build/admin.js:30
+#: build/admin.js:36
 msgid "Noch kein Dienst"
 msgstr "Ingen tjenester endnu"
 
-#: build/admin.js:30
+#: build/admin.js:36
 msgid "Unten aus der Bibliothek hinzufügen."
 msgstr "Tilføj fra biblioteket nedenfor."
 
-#: build/admin.js:30
+#: build/admin.js:36
 msgid "Von deinem Server statt von Dritten"
 msgstr "Fra din server i stedet for fra tredjeparter"
 
-#: build/admin.js:30
+#: build/admin.js:36
 msgid "Keine Einwilligung nötig – die Dateien liegen bei dir und werden wöchentlich geprüft."
 msgstr "Intet samtykke nødvendigt – filerne ligger hos dig og tjekkes ugentligt."
 
-#: build/admin.js:30
+#: build/admin.js:36
 msgid "über den Server"
 msgstr "via serveren"
 
-#: build/admin.js:30
+#: build/admin.js:36
 msgid "lokal"
 msgstr "lokalt"
 
-#: build/admin.js:30
+#: build/admin.js:36
 msgid "aus"
 msgstr "fra"
 
-#: build/admin.js:30
-#: build/admin.js:33
+#: build/admin.js:36
+#: build/admin.js:39
 msgid "Über den Server"
 msgstr "Via serveren"
 
-#: build/admin.js:30
+#: build/admin.js:36
 msgid "Ausschalten"
 msgstr "Slå fra"
 
-#: build/admin.js:30
+#: build/admin.js:36
 msgid "Die letzte Prüfung hat keine Datei dieses Dienstes gefunden."
 msgstr "Det seneste tjek fandt ingen fil fra denne tjeneste."
 
-#: build/admin.js:30
+#: build/admin.js:36
 msgid "Schriften"
 msgstr "Skrifttyper"
 
-#: build/admin.js:30
+#: build/admin.js:36
 msgid "Stylesheets"
 msgstr "Stylesheets"
 
-#: build/admin.js:30
+#: build/admin.js:36
 msgid "Skript-Bibliothek – jetzt notwendig, Host in der Tabelle genannt"
 msgstr "Scriptbibliotek – nu nødvendigt, host nævnt i tabellen"
 
-#: build/admin.js:30
+#: build/admin.js:36
 msgid "Emoji-Skript von WordPress"
 msgstr "Emoji-script fra WordPress"
 
-#: build/admin.js:30
+#: build/admin.js:36
 msgid "Bilder"
 msgstr "Billeder"
 
-#: build/admin.js:30
+#: build/admin.js:36
 msgid "Avatare in Kommentaren"
 msgstr "Avatarer i kommentarer"
 
-#: build/admin.js:30
+#: build/admin.js:36
 msgid "vorher"
 msgstr "før"
 
-#: build/admin.js:30
+#: build/admin.js:36
 msgid "Deine eigene Domain – etwa ein CDN. Als Auftragsverarbeiter notwendig."
 msgstr "Dit eget domæne – f.eks. et CDN. Nødvendigt som databehandler."
 
-#: build/admin.js:30
+#: build/admin.js:36
 msgid "eigene Domain"
 msgstr "eget domæne"
 
-#: build/admin.js:30
+#: build/admin.js:36
 msgid "Hinzufügen"
 msgstr "Tilføj"
 
-#: build/admin.js:30
+#: build/admin.js:36
 msgid "Aus der Bibliothek: Anbieter, Zweck, Cookies und Texte sind schon da."
 msgstr "Fra biblioteket: udbyder, formål, cookies og tekster er allerede udfyldt."
 
 #. translators: %d: more services
-#: build/admin.js:31
+#: build/admin.js:37
 #, js-format
 msgid "%d weiterer"
 msgid_plural "%d weitere"
 msgstr[0] "%d mere"
 msgstr[1] "%d flere"
 
-#: build/admin.js:31
+#: build/admin.js:37
 msgid "Zeitraum"
 msgstr "Periode"
 
-#: build/admin.js:31
+#: build/admin.js:37
 msgid "30 Tage"
 msgstr "30 dage"
 
-#: build/admin.js:31
+#: build/admin.js:37
 msgid "12 Monate"
 msgstr "12 måneder"
 
-#: build/admin.js:31
+#: build/admin.js:37
 msgid "Alles"
 msgstr "Alt"
 
 #. translators: %d: withdrawals
-#: build/admin.js:32
+#: build/admin.js:38
 #, js-format
 msgid "Entscheidungen · %d Widerrufe"
 msgstr "Beslutninger · %d tilbagekaldelser"
 
-#: build/admin.js:32
+#: build/admin.js:38
 msgid "Consent-ID suchen"
 msgstr "Søg samtykke-ID"
 
-#: build/admin.js:32
+#: build/admin.js:38
 msgid "Zeit"
 msgstr "Tid"
 
-#: build/admin.js:32
+#: build/admin.js:38
 msgid "Consent-ID"
 msgstr "Samtykke-ID"
 
-#: build/admin.js:32
+#: build/admin.js:38
 msgid "Entscheidung"
 msgstr "Beslutning"
 
-#: build/admin.js:32
+#: build/admin.js:38
 msgid "Version"
 msgstr "Version"
 
-#: build/admin.js:32
+#: build/admin.js:38
 msgid "Keine Entscheidung mit dieser Consent-ID."
 msgstr "Ingen beslutning med dette samtykke-ID."
 
-#: build/admin.js:32
+#: build/admin.js:38
 msgid "Noch keine Entscheidungen in diesem Zeitraum."
 msgstr "Ingen beslutninger i denne periode endnu."
 
 #. translators: %d: months
-#: build/admin.js:33
+#: build/admin.js:39
 #, js-format
 msgid "Jede Zeile hält die Version des Dialogs, die die Person gesehen hat – der Nachweis nach Art. 7 DSGVO. IP-Adressen nur gehasht, gelöscht nach %d Monat."
 msgid_plural "Jede Zeile hält die Version des Dialogs, die die Person gesehen hat – der Nachweis nach Art. 7 DSGVO. IP-Adressen nur gehasht, gelöscht nach %d Monaten."
 msgstr[0] "Hver række gemmer den version af dialogen, som personen så – dokumentationen efter artikel 7 i GDPR. IP-adresser kun hashet, slettet efter %d måned."
 msgstr[1] "Hver række gemmer den version af dialogen, som personen så – dokumentationen efter artikel 7 i GDPR. IP-adresser kun hashet, slettet efter %d måneder."
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "überall"
 msgstr "overalt"
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "EWR"
 msgstr "EØS"
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "Schweiz"
 msgstr "Schweiz"
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "Gravatar über den Server"
 msgstr "Gravatar via serveren"
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "Avatare aus"
 msgstr "Avatarer fra"
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "Gravatar direkt"
 msgstr "Gravatar direkte"
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "Google"
 msgstr "Google"
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "Consent Mode v2"
 msgstr "Consent Mode v2"
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "Consent Mode aus"
 msgstr "Consent Mode fra"
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "„Abgelehnt“ steht vor jedem Google-Tag; die Wahl geht als Update hinterher."
 msgstr "„Afvist“ sættes før hvert Google-tag; valget følger som en opdatering."
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "Modus"
 msgstr "Tilstand"
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "Basic: Tags laden erst nach Einwilligung – empfohlen in DE und AT. Advanced: Tags laden und senden cookielose Pings."
 msgstr "Basic: tags indlæses først efter samtykke – anbefalet i Tyskland og Østrig. Advanced: tags indlæses og sender cookiefri pings."
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "Tag Manager"
 msgstr "Tag Manager"
 
-#: build/admin.js:33
-msgid "Vom Plugin geladen, nach dem Standard. Eigener Container im Theme? Leer lassen."
-msgstr "Indlæst af pluginnet, efter standarden. Egen container i temaet? Lad stå tomt."
-
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "Regionen mit „abgelehnt“"
 msgstr "Regioner med „afvist“"
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "Außerhalb darf Google ohne Wahl messen – der Dialog hält Tags trotzdem zurück."
 msgstr "Udenfor må Google måle uden valg – dialogen holder alligevel tags tilbage."
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "Überall"
 msgstr "Overalt"
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "URL-Passthrough"
 msgstr "URL-passthrough"
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "Klick-IDs in Links weitergeben, solange Cookies abgelehnt sind."
 msgstr "Videregiv klik-ID'er i links, så længe cookies er afvist."
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "Ads-Daten kürzen"
 msgstr "Beskær Ads-data"
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "IAB TCF 2.2 braucht nur, wer AdSense, Ad Manager oder AdMob nutzt."
 msgstr "IAB TCF 2.2 er kun nødvendigt for dem, der bruger AdSense, Ad Manager eller AdMob."
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "Von Dritten"
 msgstr "Fra tredjeparter"
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "Einbettungen als Platzhalter"
 msgstr "Indlejringer som pladsholdere"
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "nur bekannte Einbettungen"
 msgstr "kun kendte indlejringer"
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "Schriften lokal"
 msgstr "Skrifttyper lokalt"
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "Emoji aus"
 msgstr "Emoji fra"
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "Unbekannte iframes als Platzhalter"
 msgstr "Ukendte iframes som pladsholdere"
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "Auch Einbettungen, die die Bibliothek nicht kennt, laden erst auf Klick."
 msgstr "Også indlejringer, som biblioteket ikke kender, indlæses først ved klik."
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "Vorschaubilder über deinen Server"
 msgstr "Miniaturebilleder via din server"
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "YouTube, Vimeo, Spotify: Bild und Titel in der Mediathek, keine Verbindung zum Anbieter."
 msgstr "YouTube, Vimeo, Spotify: billede og titel i mediebiblioteket, ingen forbindelse til udbyderen."
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "YouTube über youtube-nocookie.com"
 msgstr "YouTube via youtube-nocookie.com"
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "Avatare"
 msgstr "Avatarer"
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "Aus"
 msgstr "Fra"
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "Direkt"
 msgstr "Direkte"
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "WordPress-Emoji-Skript laden"
 msgstr "Indlæs WordPress' emoji-script"
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "Lädt Bilder von s.w.org. Browser zeigen Emoji längst selbst."
 msgstr "Indlæser billeder fra s.w.org. Browsere har længe vist emoji selv."
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "Hinweise an Dritte entfernen"
 msgstr "Fjern henvisninger til tredjeparter"
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "Was von deinem Server kommt, steht unter Dienste"
 msgstr "Det, der kommer fra din server, står under Tjenester"
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "Gültigkeit"
 msgstr "Gyldighed"
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "neu fragen, wenn Dienste sich ändern"
 msgstr "spørg igen, når tjenester ændrer sig"
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "Global Privacy Control beachtet"
 msgstr "Global Privacy Control respekteres"
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "Wahl gilt"
 msgstr "Valget gælder"
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "6 Monate empfiehlt die CNIL, bis 12 die DSK."
 msgstr "CNIL anbefaler 6 måneder, DSK op til 12."
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "Neu fragen, wenn sich Texte oder Dienste ändern"
 msgstr "Spørg igen, når tekster eller tjenester ændrer sig"
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "Neu fragen"
 msgstr "Spørg igen"
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "Global Privacy Control beachten"
 msgstr "Respekter Global Privacy Control"
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "Sendet der Browser das Signal, bleibt Marketing bei „Alle akzeptieren“ aus."
 msgstr "Sender browseren signalet, forbliver marketing slået fra ved „Accepter alle“."
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "Erneut öffnen"
 msgstr "Åbn igen"
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "Button unten links"
 msgstr "Knap nederst til venstre"
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "Button unten rechts"
 msgstr "Knap nederst til højre"
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "kein Button"
 msgstr "ingen knap"
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "Shortcode, Block und #cookie-settings"
 msgstr "Shortcode, blok og #cookie-settings"
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "Erscheint nach der ersten Wahl. Widerrufen muss so leicht sein wie Zustimmen."
 msgstr "Vises efter det første valg. Det skal være lige så let at tilbagekalde som at give samtykke."
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "Oder selbst platzieren – im Footer, im Menü, in der Datenschutzerklärung:"
 msgstr "Eller placer den selv – i footeren, i menuen, i privatlivspolitikken:"
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "Block: „Cookie-Einstellungen“. Im Menü: ein eigener Link auf #cookie-settings."
 msgstr "Blok: „Cookie-indstillinger“. I menuen: et brugerdefineret link til #cookie-settings."
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "Seiten"
 msgstr "Sider"
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "keine Datenschutzerklärung"
 msgstr "ingen privatlivspolitik"
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "kein Impressum"
 msgstr "ingen kolofon"
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "dort nur klein"
 msgstr "kun lille der"
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "Impressum"
 msgstr "Kolofon"
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "Dort nur klein zeigen"
 msgstr "Vis kun lille der"
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "Damit man lesen kann, bevor man entscheidet."
 msgstr "Så man kan læse, før man beslutter sig."
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "Die Cookie-Tabelle für die Datenschutzerklärung: Block „Cookie-Tabelle“ oder"
 msgstr "Cookie-tabellen til privatlivspolitikken: blokken „Cookie-tabel“ eller"
 
 #. translators: %d: months
-#: build/admin.js:34
+#: build/admin.js:40
 #, js-format
 msgid "%d Monat · IP gehasht · CSV"
 msgid_plural "%d Monate · IP gehasht · CSV"
 msgstr[0] "%d måned · IP hashet · CSV"
 msgstr[1] "%d måneder · IP hashet · CSV"
 
-#: build/admin.js:34
+#: build/admin.js:40
 msgid "Aufbewahren"
 msgstr "Opbevar"
 
-#: build/admin.js:34
+#: build/admin.js:40
 msgid "Danach löscht ein täglicher Job die Einträge."
 msgstr "Derefter sletter et dagligt job posterne."
 
-#: build/admin.js:34
+#: build/admin.js:40
 msgid "Gespeichert werden Consent-ID, Zeit, Wahl, Version, Sprache, Ort der Entscheidung, Browser-Familie und die IP-Adresse als SHA-256 mit täglich neuem Salz – nie die IP selbst."
 msgstr "Der gemmes samtykke-ID, tid, valg, version, sprog, hvor beslutningen blev taget, browserfamilie og IP-adressen som SHA-256 med et salt, der skifter dagligt – aldrig selve IP-adressen."
 
-#: build/admin.js:34
+#: build/admin.js:40
 msgid "Alles als CSV"
 msgstr "Alt som CSV"
 
-#: build/admin.js:34
+#: build/admin.js:40
 msgid "günstig"
 msgstr "billig"
 
-#: build/admin.js:34
+#: build/admin.js:40
 msgid "stark"
 msgstr "stærk"
 
-#: build/admin.js:34
+#: build/admin.js:40
 msgid "Einfaches im Browser"
 msgstr "Enkle opgaver i browseren"
 
-#: build/admin.js:34
+#: build/admin.js:40
 msgid "KI-Anbieter"
 msgstr "AI-udbyder"
 
-#: build/admin.js:34
+#: build/admin.js:40
 msgid "WordPress verwaltet ihn unter Einstellungen › Konnektoren – ein API Key für alle Plugins."
 msgstr "WordPress administrerer den under Indstillinger › Connectors – én API-nøgle til alle plugins."
 
-#: build/admin.js:34
+#: build/admin.js:40
 msgid "Ab WordPress 7.0."
 msgstr "Fra WordPress 7.0."
 
-#: build/admin.js:34
+#: build/admin.js:40
 msgid "keiner"
 msgstr "ingen"
 
-#: build/admin.js:34
+#: build/admin.js:40
 msgid "Konnektoren"
 msgstr "Connectors"
 
-#: build/admin.js:34
+#: build/admin.js:40
 msgid "Empfohlen: Vercel AI Gateway – 5 $ im Monat gratis, ein API Key für die Modelle aller Anbieter."
 msgstr "Anbefalet: Vercel AI Gateway – 5 $ om måneden gratis, én API-nøgle til alle udbyderes modeller."
 
-#: build/admin.js:34
+#: build/admin.js:40
 msgid "Plugin installieren"
 msgstr "Installer plugin"
 
-#: build/admin.js:34
+#: build/admin.js:40
 msgid "Modell"
 msgstr "Model"
 
-#: build/admin.js:34
+#: build/admin.js:40
 msgid "Günstig reicht für alles hier: eine Einrichtung kostet etwa 4 Cent."
 msgstr "Billig er nok til alt her: en opsætning koster cirka 4 cent."
 
-#: build/admin.js:34
+#: build/admin.js:40
 msgid "Günstig"
 msgstr "Billig"
 
-#: build/admin.js:34
+#: build/admin.js:40
 msgid "Stark"
 msgstr "Stærk"
 
-#: build/admin.js:34
+#: build/admin.js:40
 msgid "Eigenes"
 msgstr "Egen"
 
-#: build/admin.js:34
+#: build/admin.js:40
 msgid "Modell-ID"
 msgstr "Model-ID"
 
-#: build/admin.js:34
+#: build/admin.js:40
 msgid "Einfache Aufgaben im Browser"
 msgstr "Enkle opgaver i browseren"
 
-#: build/admin.js:34
+#: build/admin.js:40
 msgid "Dein Browser hat ein eingebautes Modell: Übersetzen, Kürzen, Zuordnen und der Datenschutz-Absatz laufen dort, nichts verlässt den Rechner."
 msgstr "Din browser har en indbygget model: oversættelse, forkortelse, tildeling og privatlivsafsnittet kører der, intet forlader computeren."
 
-#: build/admin.js:34
+#: build/admin.js:40
 msgid "Dieser Browser hat kein eingebautes Modell (Chrome ab 148, Edge)."
 msgstr "Denne browser har ingen indbygget model (Chrome fra 148, Edge)."
 
 #. translators: 1: tokens, 2: last model
-#: build/admin.js:34
+#: build/admin.js:40
 #, js-format
 msgid "Diesen Monat: %1$s Tokens · zuletzt %2$s"
 msgstr "Denne måned: %1$s tokens · senest %2$s"
 
-#: build/admin.js:34
+#: build/admin.js:40
 msgid "wie deine Website"
 msgstr "som din hjemmeside"
 
-#: build/admin.js:34
+#: build/admin.js:40
 msgid "Der Dialog spricht die Sprache der Seite: mit Polylang oder WPML jede Sprache der Website, sonst die von WordPress. Texte und Übersetzungen bearbeitest du unter Dialog."
 msgstr "Dialogen taler sidens sprog: med Polylang eller WPML hvert af hjemmesidens sprog, ellers WordPress' sprog. Tekster og oversættelser redigerer du under Dialog."
 
-#: build/admin.js:34
+#: build/admin.js:40
 msgid "Sprachen deiner Website"
 msgstr "Din hjemmesides sprog"
 
-#: build/admin.js:34
+#: build/admin.js:40
 msgid "Texte und Sprachen"
 msgstr "Tekster og sprog"
 
-#: build/admin.js:34
+#: build/admin.js:40
 msgid "Website lesen"
 msgstr "Læs hjemmesiden"
 
-#: build/admin.js:34
+#: build/admin.js:40
 msgid "jede Woche"
 msgstr "hver uge"
 
-#: build/admin.js:34
+#: build/admin.js:40
 msgid "nur von Hand"
 msgstr "kun manuelt"
 
 #. translators: %s: time
-#: build/admin.js:34
+#: build/admin.js:40
 #, js-format
 msgid "zuletzt %s"
 msgstr "senest %s"
 
 #. translators: %d: pages
-#: build/admin.js:35
+#: build/admin.js:41
 #, js-format
 msgid "%d Seite"
 msgid_plural "%d Seiten"
 msgstr[0] "%d side"
 msgstr[1] "%d sider"
 
-#: build/admin.js:35
+#: build/admin.js:41
 msgid "Jede Woche neu lesen"
 msgstr "Læs igen hver uge"
 
-#: build/admin.js:35
+#: build/admin.js:41
 msgid "Neue Skripte erscheinen unter Dienste › Zu prüfen."
 msgstr "Nye scripts vises under Tjenester › Til gennemsyn."
 
-#: build/admin.js:38
+#: build/admin.js:44
 msgid "Ausschalten? Skripte laufen dann wieder ohne Einwilligung. Das Protokoll bleibt."
 msgstr "Slå fra? Scripts kører så igen uden samtykke. Loggen bliver."
 
-#: build/admin.js:38
+#: build/admin.js:44
 msgid "Dialog ausschalten"
 msgstr "Slå dialogen fra"
 
-#: build/admin.js:38
+#: build/admin.js:44
 msgid "Skripte laufen dann wieder ohne Einwilligung. Das Protokoll bleibt."
 msgstr "Scripts kører så igen uden samtykke. Loggen bliver."
 
-#: build/admin.js:38
+#: build/admin.js:44
 msgid "Zum Einschalten"
 msgstr "Sådan slår du den til"
 
-#: build/admin.js:38
+#: build/admin.js:44
 msgid "Der Dialog ist noch aus."
 msgstr "Dialogen er stadig slået fra."
 
-#: build/admin.js:38
+#: build/admin.js:44
 msgid "Speichert …"
 msgstr "Gemmer …"
 
 #. translators: %d: version
-#: build/admin.js:39
+#: build/admin.js:45
 #, js-format
 msgid "Live · Version %d"
 msgstr "Live · version %d"
 
-#: build/admin.js:39
+#: build/admin.js:45
 msgid "Auf der Website ansehen"
 msgstr "Se på hjemmesiden"
 
-#: build/admin.js:39
+#: build/admin.js:45
 msgid "Noch nicht live"
 msgstr "Ikke live endnu"
 
@@ -2471,68 +2470,68 @@ msgid "widerruf"
 msgstr "tilbagekaldelse"
 
 #: includes/class-config.php:776
-#: build/admin.js:35
+#: build/admin.js:41
 msgid "In dieser Datei sind keine Einstellungen von Cookie Dialog."
 msgstr "Denne fil indeholder ingen indstillinger fra Cookie Dialog."
 
-#: includes/class-rest.php:186
+#: includes/class-rest.php:188
 msgid "Importiert"
 msgstr "Importeret"
 
 #. translators: %s: the host the file comes from, e.g. staging.example.com
-#: includes/class-rest.php:194
+#: includes/class-rest.php:196
 #, php-format
 msgid "Einstellungen von %s importiert"
 msgstr "Indstillinger importeret fra %s"
 
-#: includes/class-rest.php:195
+#: includes/class-rest.php:197
 msgid "Einstellungen importiert"
 msgstr "Indstillinger importeret"
 
-#: build/admin.js:35
+#: build/admin.js:41
 msgid "Export und Import"
 msgstr "Eksport og import"
 
-#: build/admin.js:35
+#: build/admin.js:41
 msgid "Die Einstellungen als Datei, etwa von Staging auf Live"
 msgstr "Indstillingerne som fil, f.eks. fra staging til live"
 
-#: build/admin.js:35
+#: build/admin.js:41
 msgid "Exportieren"
 msgstr "Eksportér"
 
-#: build/admin.js:35
+#: build/admin.js:41
 msgid "Dialog, Texte, Dienste und Einstellungen als JSON-Datei – ohne Protokoll."
 msgstr "Dialog, tekster, tjenester og indstillinger som JSON-fil – uden loggen."
 
-#: build/admin.js:35
+#: build/admin.js:41
 msgid "Datei laden"
 msgstr "Hent fil"
 
-#: build/admin.js:35
+#: build/admin.js:41
 msgid "Importieren"
 msgstr "Importér"
 
-#: build/admin.js:35
+#: build/admin.js:41
 msgid "Ersetzt Dialog, Texte, Dienste und Einstellungen. Ob der Dialog an ist und das Protokoll bleiben; Datenschutzerklärung und Impressum werden über ihre Adresse zugeordnet."
 msgstr "Erstatter dialog, tekster, tjenester og indstillinger. Om dialogen er slået til, og loggen bliver; privatlivspolitik og kolofon findes ud fra deres adresse."
 
-#: build/admin.js:35
+#: build/admin.js:41
 msgid "Datei wählen …"
 msgstr "Vælg fil …"
 
 #. translators: %s: host, e.g. staging.example.com
-#: build/admin.js:36
+#: build/admin.js:42
 #, js-format
 msgid "von %s"
 msgstr "fra %s"
 
-#: build/admin.js:37
+#: build/admin.js:43
 msgid "Der Dialog ist an: Ändert sich, was Besucher lesen, gilt eine neue Version."
 msgstr "Dialogen er slået til: ændres det, de besøgende læser, gælder en ny version."
 
 #. translators: %s: file name
-#: build/admin.js:38
+#: build/admin.js:44
 #, js-format
 msgid "%s übernommen."
 msgstr "%s importeret."
@@ -2554,76 +2553,76 @@ msgstr "som en ny besøgende – intet gemmes"
 msgid "https://engenty.ai/wordpress-plugins/cookie-dialog"
 msgstr "https://engenty.ai/wordpress-plugins/cookie-dialog"
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "„engenty Cookie Dialog“ im Dialog nennen"
 msgstr "Nævn „engenty Cookie Dialog“ i dialogen"
 
-#: includes/class-rest.php:169
+#: includes/class-rest.php:171
 msgid "Diese Prüfung gibt es gerade nicht."
 msgstr "Denne kontrol findes ikke lige nu."
 
 #. translators: %s: host
-#: build/admin.js:16
+#: build/admin.js:22
 #, js-format
 msgid "Warum bekommt %s die IP-Adresse?"
 msgstr "Hvorfor får %s IP-adressen?"
 
-#: build/admin.js:16
+#: build/admin.js:22
 msgid "Was ist noch zu tun?"
 msgstr "Hvad mangler der?"
 
 #. translators: %s: host
-#: build/admin.js:19
+#: build/admin.js:25
 #, js-format
 msgid "Was ist %s?"
 msgstr "Hvad er %s?"
 
 #. translators: %s: service name
-#: build/admin.js:20
-#: build/admin.js:22
+#: build/admin.js:26
+#: build/admin.js:28
 #, js-format
 msgid "Wofür nutzen wir %s?"
 msgstr "Hvad bruger vi %s til?"
 
-#: build/admin.js:20
+#: build/admin.js:26
 msgid "Wie viele haben diese Woche abgelehnt?"
 msgstr "Hvor mange afviste i denne uge?"
 
 #. translators: %s: language
-#: build/admin.js:21
+#: build/admin.js:27
 #, js-format
 msgid "Übersetze auf %s"
 msgstr "Oversæt til %s"
 
-#: build/admin.js:21
+#: build/admin.js:27
 msgid "Schreib den Cookie-Absatz für die Datenschutzerklärung"
 msgstr "Skriv cookie-afsnittet til privatlivspolitikken"
 
-#: build/admin.js:21
+#: build/admin.js:27
 msgid "Schreib per du"
 msgstr "Skriv med du"
 
-#: build/admin.js:22
+#: build/admin.js:28
 msgid "Heller Dialog"
 msgstr "Lys dialog"
 
-#: build/admin.js:23
+#: build/admin.js:29
 msgid "Ignorieren"
 msgstr "Ignorer"
 
 #. translators: %d: ignored checks
-#: build/admin.js:24
+#: build/admin.js:30
 #, js-format
 msgid "%d Prüfung ignoriert"
 msgid_plural "%d Prüfungen ignoriert"
 msgstr[0] "%d kontrol ignoreret"
 msgstr[1] "%d kontroller ignoreret"
 
-#: build/admin.js:24
+#: build/admin.js:30
 msgid "Sie meldet sich wieder, sobald sie etwas anderes findet."
 msgstr "Den melder sig igen, så snart den finder noget andet."
 
-#: build/admin.js:24
+#: build/admin.js:30
 msgid "Wieder zeigen"
 msgstr "Vis igen"
 
@@ -2682,3 +2681,246 @@ msgstr "Hent engenty.goose"
 #: build/admin.js:3
 msgid "Wer Plugins verwalten darf, kann engenty.goose dazuholen."
 msgstr "Den, der må administrere plugins, kan tilføje engenty.goose."
+
+#. translators: %d: number of services
+#: includes/class-checks.php:196
+#, php-format
+msgid "%d Dienst übernehmen"
+msgid_plural "%d Dienste übernehmen"
+msgstr[0] "Overtag %d tjeneste"
+msgstr[1] "Overtag %d tjenester"
+
+#. translators: %s: container ID
+#: includes/class-checks.php:205
+#, php-format
+msgid "Tag Manager %s lädt vor der Einwilligung"
+msgstr "Tag Manager %s indlæses før samtykket"
+
+#. translators: %s: container ID
+#: includes/class-checks.php:207
+#, php-format
+msgid "Tag Manager %s"
+msgstr "Tag Manager %s"
+
+#. translators: %s: plugin, theme or post
+#: includes/class-checks.php:214
+#, php-format
+msgid "Der Dialog lädt ihn schon – entferne die zweite Einbindung (%s), sonst lädt er zweimal und vor der Einwilligung."
+msgstr "Dialogen indlæser den allerede – fjern den anden indlejring (%s), ellers indlæses den to gange og før samtykket."
+
+#. translators: %s: plugin, theme or post
+#: includes/class-checks.php:214
+msgid "Theme oder Plugin"
+msgstr "tema eller plugin"
+
+#. translators: %s: plugin, theme or post
+#: includes/class-checks.php:218
+#, php-format
+msgid "Eingebunden von: %s."
+msgstr "Indlejret af: %s."
+
+#. translators: %s: services
+#: includes/class-checks.php:222
+#, php-format
+msgid "Im Container, aber nicht im Dialog: %s."
+msgstr "I containeren, men ikke i dialogen: %s."
+
+#: includes/class-checks.php:639
+#: includes/class-rest.php:287
+msgid "Eine Container-ID sieht so aus: GTM-XXXXXXX."
+msgstr "Et container-ID ser sådan ud: GTM-XXXXXXX."
+
+#. translators: %s: container ID
+#: includes/class-checks.php:658
+#, php-format
+msgid "Cookie Dialog lädt %s jetzt mit Consent Mode."
+msgstr "Cookie Dialog indlæser nu %s med Consent Mode."
+
+#. translators: %s: services
+#: includes/class-checks.php:660
+#, php-format
+msgid "Dazu: %s."
+msgstr "Desuden: %s."
+
+#. translators: %s: plugin, theme or post
+#: includes/class-checks.php:663
+#, php-format
+msgid "Entferne die bisherige Einbindung (%s), sonst lädt er zweimal."
+msgstr "Fjern den hidtidige indlejring (%s), ellers indlæses den to gange."
+
+#: includes/class-checks.php:664
+msgid "Entferne die bisherige Einbindung, sonst lädt er zweimal."
+msgstr "Fjern den hidtidige indlejring, ellers indlæses den to gange."
+
+#. translators: %s: services
+#: includes/class-checks.php:675
+#, php-format
+msgid "Hinzugefügt: %s."
+msgstr "Tilføjet: %s."
+
+#: includes/class-checks.php:676
+msgid "Alle Dienste des Containers sind schon im Dialog."
+msgstr "Alle containerens tjenester er allerede i dialogen."
+
+#. translators: %s: plugin
+#: includes/class-checks.php:724
+#, php-format
+msgid "Plugin %s"
+msgstr "pluginet %s"
+
+#. translators: %s: option
+#: includes/class-checks.php:726
+#, php-format
+msgid "ein Plugin (Einstellung %s)"
+msgstr "et plugin (indstilling %s)"
+
+#. translators: 1: theme, 2: file or Customizer
+#: includes/class-checks.php:729
+#, php-format
+msgid "Theme %1$s (%2$s)"
+msgstr "temaet %1$s (%2$s)"
+
+#. translators: 1: post type, 2: title
+#: includes/class-checks.php:732
+#, php-format
+msgid "%1$s „%2$s“"
+msgstr "%1$s »%2$s«"
+
+#: includes/class-checks.php:734
+#: build/admin.js:3
+msgid "Theme oder ein Plugin"
+msgstr "temaet eller et plugin"
+
+#: includes/class-gtm.php:81
+msgid "Tag Manager kennt diesen Container nicht – oder er ist noch nicht veröffentlicht."
+msgstr "Tag Manager kender ikke denne container – eller den er ikke udgivet endnu."
+
+#: includes/class-gtm.php:129
+msgid "Den Container konnte ich nicht lesen."
+msgstr "Jeg kunne ikke læse containeren."
+
+#: includes/class-gtm.php:226
+msgid "Google hat Universal Analytics eingestellt – die Tags messen nichts mehr und können weg."
+msgstr "Google har lukket Universal Analytics – disse tags måler ikke længere noget og kan fjernes."
+
+#: includes/class-gtm.php:240
+msgid "Noch nicht gelesen."
+msgstr "Ikke læst endnu."
+
+#. translators: %d: number of tags
+#: includes/class-gtm.php:254
+#, php-format
+msgid "%d eigenes Tag"
+msgid_plural "%d eigene Tags"
+msgstr[0] "%d eget tag"
+msgstr[1] "%d egne tags"
+
+#. translators: %s: what the container holds
+#: includes/class-gtm.php:258
+#, php-format
+msgid "Im Container: %s."
+msgstr "I containeren: %s."
+
+#: includes/class-gtm.php:259
+msgid "Der Container hat keine aktiven Tags."
+msgstr "Containeren har ingen aktive tags."
+
+#: includes/class-gtm.php:365
+msgid "Customizer"
+msgstr "Tilpasning"
+
+#. translators: 1: container, 2: services
+#: includes/class-gtm.php:556
+#, php-format
+msgid "Aus %1$s: %2$s"
+msgstr "Fra %1$s: %2$s"
+
+#: build/admin.js:3
+msgid "Lädt der Dialog"
+msgstr "Indlæses af dialogen"
+
+#. translators: %s: plugin, theme or post
+#: build/admin.js:4
+#, js-format
+msgid "Lädt der Dialog – und zusätzlich: %s"
+msgstr "Indlæses af dialogen – og desuden af: %s"
+
+#. translators: %s: plugin, theme or post
+#: build/admin.js:5
+#, js-format
+msgid "Eingebunden von: %s"
+msgstr "Indlejret af: %s"
+
+#: build/admin.js:5
+#: build/admin.js:9
+#: build/admin.js:31
+msgid "Google Tag Manager"
+msgstr "Google Tag Manager"
+
+#: build/admin.js:5
+msgid "lädt vor der Einwilligung"
+msgstr "indlæses før samtykket"
+
+#: build/admin.js:5
+msgid "nicht im Dialog"
+msgstr "ikke i dialogen"
+
+#. translators: %s: cookie names
+#: build/admin.js:6
+#, js-format
+msgid "Cookies: %s"
+msgstr "Cookies: %s"
+
+#: build/admin.js:6
+msgid "keine Cookies"
+msgstr "ingen cookies"
+
+#. translators: %d: number of tags
+#: build/admin.js:7
+#, js-format
+msgid "%d Tag"
+msgid_plural "%d Tags"
+msgstr[0] "%d tag"
+msgstr[1] "%d tags"
+
+#: build/admin.js:7
+msgid "Eigene Tags"
+msgstr "Egne tags"
+
+#. translators: %d: number of tags
+#: build/admin.js:8
+#, js-format
+msgid "%d Tag, das ich keinem Dienst zuordnen kann – prüfe es im Tag Manager."
+msgid_plural "%d Tags, die ich keinem Dienst zuordnen kann – prüfe sie im Tag Manager."
+msgstr[0] "%d tag, som jeg ikke kan knytte til en tjeneste – tjek det i Tag Manager."
+msgstr[1] "%d tags, som jeg ikke kan knytte til en tjeneste – tjek dem i Tag Manager."
+
+#: build/admin.js:8
+msgid "„Übernehmen“: der Dialog lädt den Container mit Consent Mode, die Tags warten auf die Einwilligung. Nimm ihn danach dort heraus, wo er bisher eingebunden ist."
+msgstr "»Overtag«: dialogen indlæser containeren med Consent Mode, og tags venter på samtykket. Fjern den derefter, hvor den hidtil var indlejret."
+
+#. translators: %s: time
+#: build/admin.js:9
+#, js-format
+msgid "Gelesen %s aus dem veröffentlichten Container."
+msgstr "Læst %s fra den udgivne container."
+
+#: build/admin.js:9
+msgid "Auf der Website nicht gefunden. Mit der Container-ID lädt ihn der Dialog mit Consent Mode – und liest, welche Dienste und Cookies er mitbringt."
+msgstr "Ikke fundet på websitet. Med container-ID’et indlæser dialogen den med Consent Mode – og læser, hvilke tjenester og cookies den medbringer."
+
+#: build/admin.js:9
+msgid "Container-ID"
+msgstr "Container-ID"
+
+#: build/admin.js:9
+msgid "Einbinden"
+msgstr "Indlejr"
+
+#: build/admin.js:31
+msgid "Welche Container die Website lädt, wer sie einbindet und was sie mitbringen."
+msgstr "Hvilke containere websitet indlæser, hvem der indlejrer dem, og hvad de medbringer."
+
+#: build/admin.js:39
+msgid "Vom Plugin geladen, nach dem Standard. Bindet ihn schon das Theme oder ein anderes Plugin ein, zeigt Start, wo – und was er enthält."
+msgstr "Indlæses af pluginet, efter standarden. Indlejrer temaet eller et andet plugin den allerede, viser Start hvor – og hvad den indeholder."

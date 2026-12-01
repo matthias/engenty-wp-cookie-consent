@@ -36,44 +36,44 @@ msgid "https://engenty.ai"
 msgstr "https://engenty.ai"
 
 #: includes/class-admin.php:65
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "Cookies"
 msgstr "Evästeet"
 
 #: includes/class-admin.php:66
 #: includes/class-admin.php:145
-#: build/admin.js:26
-#: build/admin.js:28
+#: build/admin.js:32
+#: build/admin.js:34
 msgid "Start"
 msgstr "Aloitus"
 
 #: includes/class-admin.php:67
-#: build/admin.js:27
-#: build/admin.js:29
+#: build/admin.js:33
+#: build/admin.js:35
 msgid "Dialog"
 msgstr "Dialogi"
 
 #: includes/class-admin.php:68
-#: build/admin.js:31
+#: build/admin.js:37
 msgid "Dienste"
 msgstr "Palvelut"
 
 #: includes/class-admin.php:69
-#: build/admin.js:11
-#: build/admin.js:25
-#: build/admin.js:33
+#: build/admin.js:17
+#: build/admin.js:31
+#: build/admin.js:39
 msgid "Protokoll"
 msgstr "Loki"
 
 #: includes/class-admin.php:70
-#: build/admin.js:25
-#: build/admin.js:38
+#: build/admin.js:31
+#: build/admin.js:44
 #: build/blocks.js:1
 msgid "Einstellungen"
 msgstr "Asetukset"
 
 #: includes/class-admin.php:80
-#: build/admin.js:39
+#: build/admin.js:45
 msgid "Cookie Dialog lädt …"
 msgstr "Cookie Dialog latautuu …"
 
@@ -116,7 +116,7 @@ msgstr "Avustaja: %s"
 
 #. translators: %s: what the person asked
 #: includes/class-assistant.php:553
-#: build/admin.js:34
+#: build/admin.js:40
 msgid "Assistent"
 msgstr "Avustaja"
 
@@ -182,7 +182,7 @@ msgid "Gekürzt."
 msgstr "Lyhennetty."
 
 #: includes/class-assistant.php:848
-#: includes/class-checks.php:555
+#: includes/class-checks.php:608
 msgid "Diesen Host kennt die letzte Prüfung nicht."
 msgstr "Viimeisin tarkistus ei tunne tätä palvelinta."
 
@@ -231,7 +231,7 @@ msgid "Kein Dritter sieht die IP-Adresse, bevor jemand zustimmt."
 msgstr "Kukaan kolmas osapuoli ei näe IP-osoitetta, ennen kuin joku antaa suostumuksen."
 
 #: includes/class-checks.php:67
-#: build/admin.js:30
+#: build/admin.js:36
 msgid "Lokal einbinden"
 msgstr "Tarjoa paikallisesti"
 
@@ -243,14 +243,14 @@ msgstr "Uusi skripti %1$s alkaen: %2$s"
 
 #. translators: %s: host
 #: includes/class-checks.php:85
-#: build/admin.js:6
+#: build/admin.js:12
 #, php-format,js-format
 msgid "Skript unbekannt: %s"
 msgstr "Tuntematon skripti: %s"
 
 #. translators: 1: service, 2: purpose, 3: category
 #: includes/class-checks.php:88
-#: build/admin.js:30
+#: build/admin.js:36
 #, php-format,js-format
 msgid "Vorschlag: %1$s, %2$s → %3$s"
 msgstr "Ehdotus: %1$s – %2$s → %3$s"
@@ -260,18 +260,19 @@ msgid "Lädt bis zur Zuordnung ohne Einwilligung. Ordne es einem Dienst zu."
 msgstr "Latautuu ilman suostumusta, kunnes se on liitetty. Liitä se johonkin palveluun."
 
 #: includes/class-checks.php:96
-#: build/admin.js:7
-#: build/admin.js:27
-#: build/admin.js:30
-#: build/admin.js:37
+#: includes/class-checks.php:187
+#: build/admin.js:13
+#: build/admin.js:33
+#: build/admin.js:36
+#: build/admin.js:43
 msgid "Übernehmen"
 msgstr "Hyväksy"
 
 #: includes/class-checks.php:101
-#: build/admin.js:7
-#: build/admin.js:26
-#: build/admin.js:27
-#: build/admin.js:30
+#: build/admin.js:13
+#: build/admin.js:32
+#: build/admin.js:33
+#: build/admin.js:36
 msgid "Ändern"
 msgstr "Muuta"
 
@@ -316,14 +317,14 @@ msgid "Gelesen ohne Einwilligung: keine anderen Cookies."
 msgstr "Luettu ilman suostumusta: ei muita evästeitä."
 
 #: includes/class-checks.php:152
-#: build/admin.js:7
-#: build/admin.js:27
-#: build/admin.js:30
+#: build/admin.js:13
+#: build/admin.js:33
+#: build/admin.js:36
 msgid "Zuordnen"
 msgstr "Liitä"
 
 #: includes/class-checks.php:165
-#: build/admin.js:10
+#: build/admin.js:16
 msgid "Google Consent Mode v2"
 msgstr "Google Consent Mode v2"
 
@@ -343,124 +344,124 @@ msgstr "Pois päältä. Google vaatii sen mittaukseen ja mainontaan ETA-alueella
 msgid "Einschalten"
 msgstr "Ota käyttöön"
 
-#: includes/class-checks.php:188
+#: includes/class-checks.php:241
 msgid "Keine Datenschutzerklärung gewählt"
 msgstr "Tietosuojaselostetta ei ole valittu"
 
-#: includes/class-checks.php:190
+#: includes/class-checks.php:243
 msgid "Datenschutzerklärung nennt alle Dienste"
 msgstr "Tietosuojaseloste mainitsee kaikki palvelut"
 
 #. translators: %s: services
-#: includes/class-checks.php:192
+#: includes/class-checks.php:245
 #, php-format
 msgid "Die Datenschutzerklärung nennt %s nicht"
 msgstr "Tietosuojaseloste ei mainitse: %s"
 
-#: includes/class-checks.php:194
+#: includes/class-checks.php:247
 msgid "Der Dialog verlinkt sie, und dort steht die Cookie-Tabelle."
 msgstr "Dialogi linkittää siihen, ja siellä on evästetaulukko."
 
-#: includes/class-checks.php:195
+#: includes/class-checks.php:248
 msgid "Die Cookie-Tabelle hält sich selbst aktuell."
 msgstr "Evästetaulukko pysyy itsestään ajan tasalla."
 
-#: includes/class-checks.php:195
+#: includes/class-checks.php:248
 msgid "Die Cookie-Tabelle und ein Absatz werden eingefügt."
 msgstr "Evästetaulukko ja kappale lisätään."
 
-#: includes/class-checks.php:199
-#: includes/class-checks.php:222
+#: includes/class-checks.php:252
+#: includes/class-checks.php:275
 msgid "Seite wählen"
 msgstr "Valitse sivu"
 
-#: includes/class-checks.php:204
+#: includes/class-checks.php:257
 msgid "Einfügen"
 msgstr "Lisää"
 
-#: includes/class-checks.php:209
+#: includes/class-checks.php:262
 msgid "Lesen"
 msgstr "Lue"
 
-#: includes/class-checks.php:217
+#: includes/class-checks.php:270
 msgid "Impressum verlinkt"
 msgstr "Julkaisutiedot linkitetty"
 
-#: includes/class-checks.php:217
+#: includes/class-checks.php:270
 msgid "Kein Impressum gewählt"
 msgstr "Julkaisutietoja ei ole valittu"
 
-#: includes/class-checks.php:218
+#: includes/class-checks.php:271
 msgid "Datenschutz und Impressum bleiben lesbar, der Dialog zeigt sich dort klein."
 msgstr "Tietosuojaseloste ja julkaisutiedot pysyvät luettavina, dialogi näkyy siellä pienenä."
 
-#: includes/class-checks.php:231
+#: includes/class-checks.php:284
 msgid "Widerruf so einfach wie die Einwilligung"
 msgstr "Peruuttaminen yhtä helppoa kuin suostuminen"
 
-#: includes/class-checks.php:231
+#: includes/class-checks.php:284
 msgid "Der Dialog lässt sich nicht wieder öffnen"
 msgstr "Dialogia ei voi avata uudelleen"
 
-#: includes/class-checks.php:232
+#: includes/class-checks.php:285
 msgid "Button, Link oder Block öffnen die Auswahl jederzeit."
 msgstr "Painike, linkki tai lohko avaa valinnat milloin tahansa."
 
-#: includes/class-checks.php:232
+#: includes/class-checks.php:285
 msgid "Kein Button und kein Link zu #cookie-settings gefunden."
 msgstr "Painiketta tai linkkiä kohteeseen #cookie-settings ei löytynyt."
 
-#: includes/class-checks.php:236
+#: includes/class-checks.php:289
 msgid "Button einschalten"
 msgstr "Ota painike käyttöön"
 
 #. translators: %s: contrast ratio, e.g. 7.2
-#: includes/class-checks.php:248
-#: build/admin.js:26
+#: includes/class-checks.php:301
+#: build/admin.js:32
 #, php-format,js-format
 msgid "Kontrast %s : 1"
 msgstr "Kontrasti %s : 1"
 
-#: includes/class-checks.php:249
+#: includes/class-checks.php:302
 msgid "Texte und Buttons gut lesbar."
 msgstr "Tekstit ja painikkeet helposti luettavia."
 
-#: includes/class-checks.php:249
+#: includes/class-checks.php:302
 msgid "Unter 4,5 : 1 – schwer lesbar."
 msgstr "Alle 4,5 : 1 – vaikeasti luettava."
 
-#: includes/class-checks.php:253
+#: includes/class-checks.php:306
 msgid "Farben anpassen"
 msgstr "Säädä värejä"
 
 #. translators: %s: language code
-#: includes/class-checks.php:267
+#: includes/class-checks.php:320
 #, php-format
 msgid "Sprache %s zeigt noch Englisch"
 msgstr "Kieli %s näyttää vielä englantia"
 
-#: includes/class-checks.php:268
+#: includes/class-checks.php:321
 msgid "Der Assistent oder das Modell deines Browsers übersetzt die Texte."
 msgstr "Avustaja tai selaimesi malli kääntää tekstit."
 
-#: includes/class-checks.php:272
+#: includes/class-checks.php:325
 msgid "Übersetzen"
 msgstr "Käännä"
 
-#: includes/class-checks.php:283
+#: includes/class-checks.php:336
 msgid "Ablehnen so leicht wie Zustimmen"
 msgstr "Hylkääminen yhtä helppoa kuin hyväksyminen"
 
-#: includes/class-checks.php:284
+#: includes/class-checks.php:337
 msgid "Zwei gleiche Buttons auf der ersten Ebene, nichts vorausgewählt."
 msgstr "Kaksi samanlaista painiketta ensimmäisellä tasolla, mitään ei esivalittu."
 
-#: includes/class-checks.php:290
+#: includes/class-checks.php:343
 msgid "Protokoll mit Version"
 msgstr "Loki versioineen"
 
 #. translators: %d: months
-#: includes/class-checks.php:292
+#: includes/class-checks.php:345
 #, php-format
 msgid "IP-Adressen nur gehasht, gelöscht nach %d Monat."
 msgid_plural "IP-Adressen nur gehasht, gelöscht nach %d Monaten."
@@ -468,79 +469,79 @@ msgstr[0] "IP-osoitteet vain tiivisteinä, poistetaan %d kuukauden kuluttua."
 msgstr[1] "IP-osoitteet vain tiivisteinä, poistetaan %d kuukauden kuluttua."
 
 #. translators: %s: time since the last scan, e.g. "2 days"
-#: includes/class-checks.php:302
+#: includes/class-checks.php:355
 #, php-format
 msgid "Website gelesen vor %s"
 msgstr "Sivusto luettu %s sitten"
 
-#: includes/class-checks.php:303
+#: includes/class-checks.php:356
 msgid "Website noch nicht gelesen"
 msgstr "Sivustoa ei ole vielä luettu"
 
-#: includes/class-checks.php:304
+#: includes/class-checks.php:357
 msgid "Jede Woche neu, damit neue Skripte auffallen."
 msgstr "Joka viikko uudelleen, jotta uudet skriptit huomataan."
 
-#: includes/class-checks.php:308
-#: build/admin.js:35
+#: includes/class-checks.php:361
+#: build/admin.js:41
 msgid "Jetzt lesen"
 msgstr "Lue nyt"
 
 #. translators: %d: number of files
-#: includes/class-checks.php:546
+#: includes/class-checks.php:599
 #, php-format
 msgid "%d Datei kommt jetzt von deinem Server."
 msgid_plural "%d Dateien kommen jetzt von deinem Server."
 msgstr[0] "%d tiedosto tulee nyt omalta palvelimeltasi."
 msgstr[1] "%d tiedostoa tulee nyt omalta palvelimeltasi."
 
-#: includes/class-checks.php:577
+#: includes/class-checks.php:630
 msgid "Wähle einen Dienst oder gib ihm einen Namen."
 msgstr "Valitse palvelu tai anna sille nimi."
 
 #. translators: 1: service, 2: category
-#: includes/class-checks.php:581
+#: includes/class-checks.php:634
 #, php-format
 msgid "%1$s → %2$s"
 msgstr "%1$s → %2$s"
 
-#: includes/class-checks.php:585
+#: includes/class-checks.php:681
 msgid "Consent Mode v2 ist an."
 msgstr "Consent Mode v2 on käytössä."
 
-#: includes/class-checks.php:589
+#: includes/class-checks.php:685
 msgid "Der Button zum Öffnen ist da."
 msgstr "Avauspainike on paikallaan."
 
-#: includes/class-checks.php:602
+#: includes/class-checks.php:698
 msgid "Farben angepasst."
 msgstr "Värit säädetty."
 
-#: includes/class-checks.php:609
+#: includes/class-checks.php:705
 msgid "Website neu gelesen."
 msgstr "Sivusto luettu uudelleen."
 
-#: includes/class-checks.php:611
+#: includes/class-checks.php:707
 msgid "Diese Aktion gibt es nicht."
 msgstr "Tätä toimintoa ei ole olemassa."
 
 #. translators: %s: service
-#: includes/class-checks.php:661
-#: includes/class-rest.php:296
-#: includes/class-rest.php:298
+#: includes/class-checks.php:784
+#: includes/class-rest.php:329
+#: includes/class-rest.php:331
 #, php-format
 msgid "%s hinzugefügt"
 msgstr "%s lisätty"
 
-#: includes/class-checks.php:676
+#: includes/class-checks.php:799
 msgid "Wähle zuerst die Datenschutzerklärung."
 msgstr "Valitse ensin tietosuojaseloste."
 
-#: includes/class-checks.php:695
+#: includes/class-checks.php:818
 msgid "Cookie-Tabelle in die Datenschutzerklärung eingefügt"
 msgstr "Evästetaulukko lisätty tietosuojaselosteeseen"
 
-#: includes/class-checks.php:696
+#: includes/class-checks.php:819
 msgid "Eingefügt. Die Tabelle hält sich selbst aktuell."
 msgstr "Lisätty. Taulukko pysyy itsestään ajan tasalla."
 
@@ -600,41 +601,41 @@ msgstr "%s tulee omalta palvelimeltasi"
 msgid "%s lokal eingebunden"
 msgstr "%s tarjotaan paikallisesti"
 
-#: includes/class-rest.php:237
-#: includes/class-rest.php:238
+#: includes/class-rest.php:239
+#: includes/class-rest.php:240
 msgid "Dialog eingeschaltet"
 msgstr "Dialogi otettu käyttöön"
 
-#: includes/class-rest.php:243
+#: includes/class-rest.php:245
 msgid "Dialog ausgeschaltet"
 msgstr "Dialogi poistettu käytöstä"
 
-#: includes/class-rest.php:288
+#: includes/class-rest.php:321
 msgid "Diesen Dienst kennt die Bibliothek nicht."
 msgstr "Kirjasto ei tunne tätä palvelua."
 
-#: includes/class-rest.php:303
+#: includes/class-rest.php:336
 msgid "Ein Dienst braucht einen Namen."
 msgstr "Palvelu tarvitsee nimen."
 
 #. translators: %s: service
-#: includes/class-rest.php:328
+#: includes/class-rest.php:361
 #, php-format
 msgid "%s geändert"
 msgstr "%s muutettu"
 
 #. translators: %s: service
-#: includes/class-rest.php:345
-#: includes/class-rest.php:347
+#: includes/class-rest.php:378
+#: includes/class-rest.php:380
 #, php-format
 msgid "%s entfernt"
 msgstr "%s poistettu"
 
-#: includes/class-rest.php:400
+#: includes/class-rest.php:433
 msgid "Diese Version gibt es nicht."
 msgstr "Tätä versiota ei ole olemassa."
 
-#: build/admin.js:22
+#: build/admin.js:28
 msgid "Was soll anders sein?"
 msgstr "Mitä pitäisi muuttaa?"
 
@@ -677,12 +678,12 @@ msgid "Das Modell deines Browsers schreibt nicht auf %s. Mit einem KI-Anbieter (
 msgstr "Selaimesi malli ei kirjoita kielellä %s. Tekoälypalvelulla (Asetukset › Connectors) se onnistuu."
 
 #. translators: %d: version
-#: build/admin.js:27
+#: build/admin.js:33
 #, js-format
 msgid "Version %d"
 msgstr "Versio %d"
 
-#: build/admin.js:34
+#: build/admin.js:40
 msgid "kein KI-Anbieter"
 msgstr "ei tekoälypalvelua"
 
@@ -691,13 +692,13 @@ msgid "Erste Ebene"
 msgstr "Ensimmäinen taso"
 
 #: build/admin.js:3
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "Auswahl"
 msgstr "Valinnat"
 
 #: build/admin.js:3
-#: build/admin.js:26
-#: build/admin.js:27
+#: build/admin.js:32
+#: build/admin.js:33
 msgid "Platzhalter"
 msgstr "Paikkamerkki"
 
@@ -706,12 +707,12 @@ msgid "Ebene"
 msgstr "Taso"
 
 #: build/admin.js:3
-#: build/admin.js:32
+#: build/admin.js:38
 msgid "Sprache"
 msgstr "Kieli"
 
 #: build/admin.js:3
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "Gerät"
 msgstr "Laite"
 
@@ -751,37 +752,37 @@ msgstr "Sen alle tulee evästetaulukko: kaikki palvelut ja evästeet, ja se pysy
 msgid "Noch kein eigener Absatz: eingefügt wird die Vorlage der Bibliothek. Der Assistent oder das Modell deines Browsers schreibt ihn für deine Website."
 msgstr "Ei vielä omaa kappaletta: lisätään kirjaston malli. Avustaja tai selaimesi malli kirjoittaa sen sivustollesi."
 
-#: build/admin.js:3
+#: build/admin.js:9
 msgid "unten links"
 msgstr "alhaalla vasemmalla"
 
-#: build/admin.js:3
+#: build/admin.js:9
 msgid "unten rechts"
 msgstr "alhaalla oikealla"
 
-#: build/admin.js:3
+#: build/admin.js:9
 msgid "unten in der Mitte"
 msgstr "alhaalla keskellä"
 
-#: build/admin.js:3
-#: build/admin.js:25
+#: build/admin.js:9
+#: build/admin.js:31
 msgid "Box"
 msgstr "Laatikko"
 
-#: build/admin.js:3
-#: build/admin.js:25
+#: build/admin.js:9
+#: build/admin.js:31
 msgid "Leiste"
 msgstr "Palkki"
 
-#: build/admin.js:3
-#: build/admin.js:25
+#: build/admin.js:9
+#: build/admin.js:31
 msgid "Fenster"
 msgstr "Ikkuna"
 
 #. translators: %d: services
 #. translators: %d: number of services
-#: build/admin.js:4
-#: build/admin.js:37
+#: build/admin.js:10
+#: build/admin.js:43
 #, js-format
 msgid "%d Dienst"
 msgid_plural "%d Dienste"
@@ -789,39 +790,39 @@ msgstr[0] "%d palvelu"
 msgstr[1] "%d palvelua"
 
 #. translators: %d: categories
-#: build/admin.js:5
+#: build/admin.js:11
 #, js-format
 msgid "in %d Kategorie"
 msgid_plural "in %d Kategorien"
 msgstr[0] "%d kategoriassa"
 msgstr[1] "%d kategoriassa"
 
-#: build/admin.js:5
+#: build/admin.js:11
 msgid "Dienste ansehen"
 msgstr "Näytä palvelut"
 
 #. translators: 1: who suggests, 2: service, 3: purpose, 4: category
-#: build/admin.js:7
+#: build/admin.js:13
 #, js-format
 msgid "%1$s: %2$s, %3$s → %4$s"
 msgstr "%1$s: %2$s – %3$s → %4$s"
 
-#: build/admin.js:7
+#: build/admin.js:13
 msgid "Vorschlag deines Browsers"
 msgstr "Selaimesi ehdotus"
 
-#: build/admin.js:7
-#: build/admin.js:14
-#: build/admin.js:27
+#: build/admin.js:13
+#: build/admin.js:20
+#: build/admin.js:33
 msgid "Vorschlag"
 msgstr "Ehdotus"
 
-#: build/admin.js:7
+#: build/admin.js:13
 msgid "Lädt bis zur Zuordnung ohne Einwilligung"
 msgstr "Latautuu ilman suostumusta, kunnes se on liitetty"
 
 #. translators: %d: number of embeds
-#: build/admin.js:8
+#: build/admin.js:14
 #, js-format
 msgid "%d Einbettung wartet auf Einwilligung"
 msgid_plural "%d Einbettungen warten auf Einwilligung"
@@ -829,74 +830,74 @@ msgstr[0] "%d upotus odottaa suostumusta"
 msgstr[1] "%d upotusta odottaa suostumusta"
 
 #. translators: %s: services
-#: build/admin.js:9
+#: build/admin.js:15
 #, js-format
 msgid "%s – als Platzhalter mit Vorschaubild"
 msgstr "%s – paikkamerkkinä esikatselukuvan kanssa"
 
-#: build/admin.js:9
+#: build/admin.js:15
 msgid "Bis zur Einwilligung steht dort ein Platzhalter in der Größe des Inhalts: „Laden“ lädt einmal, „Immer laden“ ist die Einwilligung für den Dienst. YouTube lädt danach über youtube-nocookie.com."
 msgstr "Suostumukseen asti paikalla on sisällön kokoinen paikkamerkki: ”Lataa” lataa kerran, ”Lataa aina” on suostumus palvelulle. YouTube latautuu sen jälkeen osoitteesta youtube-nocookie.com."
 
 #. translators: %d: number of things
-#: build/admin.js:10
+#: build/admin.js:16
 #, js-format
 msgid "%d Ding kommt von deinem Server statt von Dritten"
 msgid_plural "%d Dinge kommen von deinem Server statt von Dritten"
 msgstr[0] "%d asia tulee omalta palvelimeltasi kolmansien osapuolten sijaan"
 msgstr[1] "%d asiaa tulee omalta palvelimeltasi kolmansien osapuolten sijaan"
 
-#: build/admin.js:10
+#: build/admin.js:16
 msgid "WordPress-Emoji aus"
 msgstr "WordPress-emojit pois"
 
-#: build/admin.js:10
+#: build/admin.js:16
 msgid "Schriften, Styles und Bilder von Dritten werden beim Einschalten auf deinen Server kopiert und die Verweise umgeschrieben – dann sieht kein Dritter die IP-Adresse deiner Besucher, und es braucht keine Einwilligung."
 msgstr "Kun otat tämän käyttöön, kolmansien osapuolten fontit, tyylit ja kuvat kopioidaan palvelimellesi ja viittaukset kirjoitetaan uusiksi – silloin kukaan kolmas osapuoli ei näe kävijöidesi IP-osoitetta, eikä suostumusta tarvita."
 
-#: build/admin.js:10
+#: build/admin.js:16
 msgid "Texte in deinem Ton"
 msgstr "Tekstit sinun sävyysi"
 
-#: build/admin.js:10
+#: build/admin.js:16
 msgid "Standardtexte"
 msgstr "Oletustekstit"
 
-#: build/admin.js:10
-#: build/admin.js:26
+#: build/admin.js:16
+#: build/admin.js:32
 msgid "per Sie"
 msgstr "teititellen (Sie)"
 
-#: build/admin.js:10
-#: build/admin.js:26
+#: build/admin.js:16
+#: build/admin.js:32
 msgid "per du"
 msgstr "sinutellen (du)"
 
-#: build/admin.js:10
+#: build/admin.js:16
 msgid "mit einem KI-Anbieter in deinem Ton"
 msgstr "tekoälypalvelulla sinun sävyysi"
 
-#: build/admin.js:10
+#: build/admin.js:16
 msgid "Aussehen aus deinem Theme"
 msgstr "Ulkoasu teemastasi"
 
-#: build/admin.js:10
+#: build/admin.js:16
 msgid "dein Logo"
 msgstr "logosi"
 
 #. translators: %s: Google services
-#: build/admin.js:11
+#: build/admin.js:17
 #, js-format
 msgid "Vor %s · Tags warten auf Einwilligung"
 msgstr "Ennen: %s · tagit odottavat suostumusta"
 
-#: build/admin.js:11
-#: build/admin.js:33
+#: build/admin.js:17
+#: build/admin.js:39
 msgid "Datenschutzerklärung"
 msgstr "Tietosuojaseloste"
 
 #. translators: %d: months
-#: build/admin.js:12
+#: build/admin.js:18
 #, js-format
 msgid "%d Monat · IP-Adressen nur gehasht"
 msgid_plural "%d Monate · IP-Adressen nur gehasht"
@@ -904,1446 +905,1444 @@ msgstr[0] "%d kuukausi · IP-osoitteet vain tiivisteinä"
 msgstr[1] "%d kuukautta · IP-osoitteet vain tiivisteinä"
 
 #. translators: %s: the site's host
-#: build/admin.js:13
+#: build/admin.js:19
 #, js-format
 msgid "Ich habe %s gelesen"
 msgstr "Olen lukenut sivuston %s"
 
 #. translators: 1: pages, 2: scripts, 3: embeds, 4: plugins
-#: build/admin.js:14
+#: build/admin.js:20
 #, js-format
 msgid "%1$d Seiten, %2$d Skripte, %3$d Einbettungen, %4$d Plugins. Unten steht mein Vorschlag, rechts siehst du ihn auf deiner Startseite."
 msgstr "%1$d sivua, %2$d skriptiä, %3$d upotusta, %4$d lisäosaa. Alla on ehdotukseni, oikealla näet sen etusivullasi."
 
-#: build/admin.js:14
+#: build/admin.js:20
 msgid "Sag mir, was anders sein soll – z. B. „Schreib per Sie“"
 msgstr "Kerro, mitä pitäisi muuttaa – esim. ”Kirjoita teititellen”"
 
-#: build/admin.js:21
+#: build/admin.js:27
 msgid "Schreib per Sie"
 msgstr "Kirjoita teititellen"
 
-#: build/admin.js:22
+#: build/admin.js:28
 msgid "Dunkler Dialog"
 msgstr "Tumma dialogi"
 
-#: build/admin.js:22
+#: build/admin.js:28
 msgid "Wir nutzen keine Statistik mehr"
 msgstr "Emme käytä enää tilastointia"
 
-#: build/admin.js:14
+#: build/admin.js:20
 msgid "Alles ist voreingestellt. Öffne eine Zeile, um sie zu prüfen."
 msgstr "Kaikki on esiasetettu. Avaa rivi tarkistaaksesi sen."
 
-#: build/admin.js:14
+#: build/admin.js:9
+#: build/admin.js:20
 msgid "Neu lesen"
 msgstr "Lue uudelleen"
 
-#: build/admin.js:14
+#: build/admin.js:20
 msgid "So sieht es aus"
 msgstr "Tältä se näyttää"
 
-#: build/admin.js:14
+#: build/admin.js:20
 msgid "Deine Startseite mit dem Dialog."
 msgstr "Etusivusi dialogin kanssa."
 
 #. translators: %d: open points
-#: build/admin.js:15
+#: build/admin.js:21
 #, js-format
 msgid "Bereit – %d Skript noch ohne Zuordnung."
 msgid_plural "Bereit – %d Skripte noch ohne Zuordnung."
 msgstr[0] "Valmis – %d skripti vielä liittämättä."
 msgstr[1] "Valmis – %d skriptiä vielä liittämättä."
 
-#: build/admin.js:15
+#: build/admin.js:21
 msgid "Alles bereit."
 msgstr "Kaikki valmista."
 
-#: build/admin.js:15
+#: build/admin.js:21
 msgid "Schalte ein …"
 msgstr "Otetaan käyttöön …"
 
-#: build/admin.js:15
+#: build/admin.js:21
 msgid "Dialog einschalten"
 msgstr "Ota dialogi käyttöön"
 
-#: build/admin.js:15
+#: build/admin.js:21
 msgid "Bis dahin ändert sich nichts an deiner Website. Ausschalten geht jederzeit."
 msgstr "Siihen asti sivustollasi ei muutu mikään. Voit poistaa sen käytöstä milloin tahansa."
 
-#: build/admin.js:22
+#: build/admin.js:28
 msgid "Ich ändere Dialog, Dienste und Einstellungen – z. B. „Füge Hotjar hinzu“"
 msgstr "Muutan dialogia, palveluja ja asetuksia – esim. ”Lisää Hotjar”"
 
-#: build/admin.js:21
+#: build/admin.js:27
 msgid "Mach den Dialog kleiner"
 msgstr "Pienennä dialogia"
 
-#: build/admin.js:22
+#: build/admin.js:28
 msgid "Zu tun"
 msgstr "Tehtävää"
 
 #. translators: %s: time of the last scan
-#: build/admin.js:23
+#: build/admin.js:29
 #, js-format
 msgid "Aus der Prüfung %s. Ein Klick erledigt es."
 msgstr "Tarkistuksesta %s. Yksi napsautus hoitaa sen."
 
-#: build/admin.js:23
+#: build/admin.js:29
 msgid "Jetzt prüfen"
 msgstr "Tarkista nyt"
 
-#: build/admin.js:23
+#: build/admin.js:29
 msgid "Alles in Ordnung"
 msgstr "Kaikki kunnossa"
 
-#: build/admin.js:23
+#: build/admin.js:29
 msgid "Jede Woche liest der Dialog deine Website neu und meldet sich hier."
 msgstr "Joka viikko dialogi lukee sivustosi uudelleen ja ilmoittaa täällä."
 
 #. translators: %d: passed checks
-#: build/admin.js:25
+#: build/admin.js:31
 #, js-format
 msgid "%d Prüfung bestanden"
 msgid_plural "%d Prüfungen bestanden"
 msgstr[0] "%d tarkistus läpäisty"
 msgstr[1] "%d tarkistusta läpäisty"
 
-#: build/admin.js:25
+#: build/admin.js:31
 msgid "Letzte 30 Tage"
 msgstr "Viimeiset 30 päivää"
 
-#: build/admin.js:25
+#: build/admin.js:31
 msgid "Entscheidungen"
 msgstr "Päätökset"
 
-#: build/admin.js:25
+#: build/admin.js:31
 msgid "Zuletzt"
 msgstr "Viimeisimmät"
 
-#: build/admin.js:25
+#: build/admin.js:31
 msgid "Alle akzeptiert"
 msgstr "Hyväksyi kaikki"
 
-#: build/admin.js:25
+#: build/admin.js:31
 msgid "Eigene Auswahl"
 msgstr "Oma valinta"
 
-#: build/admin.js:25
-#: build/admin.js:27
+#: build/admin.js:31
+#: build/admin.js:33
 msgid "Nur notwendige"
 msgstr "Vain välttämättömät"
 
-#: build/admin.js:25
+#: build/admin.js:31
 msgid "Noch keine Entscheidungen. Sie erscheinen, sobald Besucher wählen."
 msgstr "Ei vielä päätöksiä. Ne ilmestyvät, kun kävijät tekevät valintoja."
 
-#: build/admin.js:25
+#: build/admin.js:31
 msgid "Hintergrund"
 msgstr "Tausta"
 
-#: build/admin.js:25
+#: build/admin.js:31
 msgid "Text"
 msgstr "Teksti"
 
-#: build/admin.js:25
+#: build/admin.js:31
 #: build/blocks.js:1
 msgid "Button"
 msgstr "Painike"
 
-#: build/admin.js:25
+#: build/admin.js:31
 msgid "Button-Text"
 msgstr "Painikkeen teksti"
 
-#: build/admin.js:25
-#: build/admin.js:26
+#: build/admin.js:31
+#: build/admin.js:32
 msgid "Links"
 msgstr "Linkit"
 
-#: build/admin.js:25
+#: build/admin.js:31
 msgid "Titel"
 msgstr "Otsikko"
 
-#: build/admin.js:25
+#: build/admin.js:31
 msgid "Alle akzeptieren"
 msgstr "Hyväksy kaikki"
 
-#: build/admin.js:25
+#: build/admin.js:31
 msgid "Titel der Auswahl"
 msgstr "Valintojen otsikko"
 
-#: build/admin.js:25
+#: build/admin.js:31
 msgid "Text der Auswahl"
 msgstr "Valintojen teksti"
 
-#: build/admin.js:25
+#: build/admin.js:31
 msgid "Auswahl speichern"
 msgstr "Tallenna valinta"
 
-#: build/admin.js:25
+#: build/admin.js:31
 msgid "Link Datenschutz"
 msgstr "Tietosuojalinkki"
 
-#: build/admin.js:25
+#: build/admin.js:31
 msgid "Link Impressum"
 msgstr "Julkaisutietolinkki"
 
-#: build/admin.js:25
-#: build/admin.js:33
+#: build/admin.js:31
+#: build/admin.js:39
 msgid "Button zum Öffnen"
 msgstr "Avauspainike"
 
-#: build/admin.js:25
+#: build/admin.js:31
 msgid "Platzhalter: Laden"
 msgstr "Paikkamerkki: Lataa"
 
-#: build/admin.js:25
+#: build/admin.js:31
 msgid "Platzhalter: Immer laden"
 msgstr "Paikkamerkki: Lataa aina"
 
-#: build/admin.js:25
-#: build/admin.js:33
+#: build/admin.js:31
+#: build/admin.js:39
 msgid "Position"
 msgstr "Sijainti"
 
-#: build/admin.js:25
-#: build/admin.js:33
+#: build/admin.js:31
+#: build/admin.js:39
 msgctxt "position"
 msgid "Links"
 msgstr "Vasen"
 
-#: build/admin.js:25
+#: build/admin.js:31
 msgid "Mitte"
 msgstr "Keskellä"
 
-#: build/admin.js:25
-#: build/admin.js:33
+#: build/admin.js:31
+#: build/admin.js:39
 msgid "Rechts"
 msgstr "Oikea"
 
-#: build/admin.js:25
+#: build/admin.js:31
 msgid "Größe"
 msgstr "Koko"
 
-#: build/admin.js:25
+#: build/admin.js:31
 msgid "Farben"
 msgstr "Värit"
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "Vom Theme"
 msgstr "Teemasta"
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "Dunkel"
 msgstr "Tumma"
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "Ecken"
 msgstr "Kulmat"
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "Hell / dunkel"
 msgstr "Vaalea / tumma"
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "Hell"
 msgstr "Vaalea"
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "Buttons"
 msgstr "Painikkeet"
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "Gleich"
 msgstr "Samanlaiset"
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "Akzeptieren betont"
 msgstr "Hyväksy korostettu"
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "Umrandet"
 msgstr "Reunustettu"
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "Titel zeigen"
 msgstr "Näytä otsikko"
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "Links zu Datenschutz und Impressum zeigen"
 msgstr "Näytä linkit tietosuojaan ja julkaisutietoihin"
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "Sprachauswahl zeigen"
 msgstr "Näytä kielivalinta"
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "Erst mit mehr als einer Sprache (Texte › Sprachen)."
 msgstr "Vasta kun kieliä on enemmän kuin yksi (Tekstit › Kielet)."
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "Schrift, Logo, Abdunkeln, Seite sperren"
 msgstr "Fontti, logo, himmennys, sivun lukitus"
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "Schrift"
 msgstr "Fontti"
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "Theme"
 msgstr "Teema"
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "System"
 msgstr "Järjestelmä"
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "Eigene"
 msgstr "Oma"
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "Schriftart (CSS)"
 msgstr "Fonttiperhe (CSS)"
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "Schrift der Überschrift"
 msgstr "Otsikon fontti"
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "Leer: wie der Text."
 msgstr "Tyhjä: sama kuin teksti."
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "Logo"
 msgstr "Logo"
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "Logo im Dialog"
 msgstr "Logo dialogissa"
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "Wählen"
 msgstr "Valitse"
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "Entfernen"
 msgstr "Poista"
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "Seite abdunkeln"
 msgstr "Himmennä sivu"
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "Seite sperren"
 msgstr "Lukitse sivu"
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "Scrollen erst nach der Wahl – nur wenn es sein muss."
 msgstr "Vieritys vasta valinnan jälkeen – vain jos on pakko."
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "Ton"
 msgstr "Sävy"
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "Anrede (Deutsch)"
 msgstr "Puhuttelu (saksa)"
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "Anrede geändert"
 msgstr "Puhuttelu muutettu"
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "Kürzer"
 msgstr "Lyhyemmin"
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "Im Ton meiner Website"
 msgstr "Sivustoni sävyyn"
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "„Kürzer“ macht dein Browser. Für den Ton deiner Website braucht WordPress einen KI-Anbieter."
 msgstr "”Lyhyemmin” hoitaa selaimesi. Sivustosi sävyyn WordPress tarvitsee tekoälypalvelun."
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "Dafür braucht WordPress einen KI-Anbieter – oder Chrome mit eingebautem Modell für „Kürzer“."
 msgstr "Tähän WordPress tarvitsee tekoälypalvelun – tai Chromen sisäänrakennetun mallin ”Lyhyemmin”-toimintoon."
 
-#: build/admin.js:26
-#: build/admin.js:34
+#: build/admin.js:32
+#: build/admin.js:40
 msgid "Sprachen"
 msgstr "Kielet"
 
 #. translators: %s: language
-#: build/admin.js:26
+#: build/admin.js:32
 #, js-format
 msgid "%s entfernen"
 msgstr "Poista %s"
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "Sprache hinzufügen"
 msgstr "Lisää kieli"
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "– Sprache wählen –"
 msgstr "– valitse kieli –"
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "auf deiner Website"
 msgstr "sivustollasi"
 
 #. translators: %s: language
-#: build/admin.js:26
+#: build/admin.js:32
 #, js-format
 msgid "Auf %s übersetzen"
 msgstr "Käännä kielelle %s"
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "Seiten wählen"
 msgstr "Valitse sivut"
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "Alle Texte als Liste"
 msgstr "Kaikki tekstit luettelona"
 
-#: build/admin.js:26
-#: build/admin.js:28
+#: build/admin.js:32
+#: build/admin.js:34
 msgid "Texte geändert"
 msgstr "Tekstit muutettu"
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "Sitzung"
 msgstr "Istunto"
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "dauerhaft"
 msgstr "pysyvä"
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "Min."
 msgstr "min"
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "Std."
 msgstr "t"
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "Tage"
 msgstr "päivää"
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "Wochen"
 msgstr "viikkoa"
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "Monate"
 msgstr "kuukautta"
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "Jahre"
 msgstr "vuotta"
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "immer aktiv"
 msgstr "aina käytössä"
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "nie geladen"
 msgstr "ei koskaan ladata"
 
-#: build/admin.js:26
+#: build/admin.js:5
+#: build/admin.js:32
 msgid "wartet auf Einwilligung"
 msgstr "odottaa suostumusta"
 
-#: build/admin.js:26
-#: build/admin.js:27
-#: build/admin.js:31
+#: build/admin.js:32
+#: build/admin.js:33
+#: build/admin.js:37
 msgid "Eigener Dienst"
 msgstr "Oma palvelu"
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "Wirklich entfernen"
 msgstr "Poista varmasti"
 
-#: build/admin.js:26
-#: build/admin.js:29
-#: build/admin.js:37
-#: build/admin.js:38
+#: build/admin.js:32
+#: build/admin.js:35
+#: build/admin.js:43
+#: build/admin.js:44
 msgid "Abbrechen"
 msgstr "Peruuta"
 
 #. translators: %d: version
-#: build/admin.js:27
+#: build/admin.js:33
 #, js-format
 msgid "Gespeichert · gilt ab Version %d"
 msgstr "Tallennettu · voimassa versiosta %d"
 
-#: build/admin.js:27
-#: build/admin.js:38
+#: build/admin.js:33
+#: build/admin.js:44
 msgid "Gespeichert"
 msgstr "Tallennettu"
 
-#: build/admin.js:27
-#: build/admin.js:30
+#: build/admin.js:33
+#: build/admin.js:36
 msgid "Fertig"
 msgstr "Valmis"
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "aus der Bibliothek"
 msgstr "kirjastosta"
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "eigener Dienst"
 msgstr "oma palvelu"
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "Im Dialog"
 msgstr "Dialogissa"
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "So sehen Besucher den Dienst in der Auswahl."
 msgstr "Näin kävijät näkevät palvelun valinnoissa."
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "Zusammenfassung"
 msgstr "Yhteenveto"
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "Name"
 msgstr "Nimi"
 
-#: build/admin.js:27
-#: build/admin.js:29
+#: build/admin.js:33
+#: build/admin.js:35
 msgid "Kategorie"
 msgstr "Kategoria"
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "Anbieter"
 msgstr "Palveluntarjoaja"
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "Adresse des Anbieters"
 msgstr "Palveluntarjoajan osoite"
 
 #. translators: %s: language
-#: build/admin.js:27
+#: build/admin.js:33
 #, js-format
 msgid "Zweck (%s)"
 msgstr "Tarkoitus (%s)"
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "Datenschutzerklärung des Anbieters"
 msgstr "Palveluntarjoajan tietosuojaseloste"
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "Dauer"
 msgstr "Kesto"
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "Art"
 msgstr "Tyyppi"
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "Cookie entfernen"
 msgstr "Poista eväste"
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "Cookie"
 msgstr "Eväste"
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "Zweck"
 msgstr "Tarkoitus"
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "Datenschutz"
 msgstr "Tietosuoja"
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "Setzt keine Cookies."
 msgstr "Ei aseta evästeitä."
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "Auf deiner Website"
 msgstr "Sivustollasi"
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "Erkannt an"
 msgstr "Tunnistusperuste"
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "Hosts"
 msgstr "Palvelimet"
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "nur über Snippet oder data-cookie-service"
 msgstr "vain koodinpätkän tai data-cookie-service-attribuutin kautta"
 
-#: build/admin.js:27
-#: build/admin.js:32
+#: build/admin.js:33
+#: build/admin.js:38
 msgid "Wo"
 msgstr "Missä"
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "bei der letzten Prüfung nicht gefunden"
 msgstr "ei löytynyt viimeisimmässä tarkistuksessa"
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "noch nicht gelesen"
 msgstr "ei vielä luettu"
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "Bis zur Einwilligung"
 msgstr "Suostumukseen asti"
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "Die Schalter gelten für alle Einbettungen."
 msgstr "Kytkimet koskevat kaikkia upotuksia."
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "Diese Karte kommt von"
 msgstr "Tämä kartta tulee palvelusta"
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "Dieser Inhalt kommt von"
 msgstr "Tämä sisältö tulee palvelusta"
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "Laden"
 msgstr "Lataa"
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "Immer laden"
 msgstr "Lataa aina"
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "Vorschaubild und Titel über deinen Server"
 msgstr "Esikatselukuva ja otsikko oman palvelimesi kautta"
 
-#: build/admin.js:27
 #: build/admin.js:33
+#: build/admin.js:39
 msgid "„Immer laden“ anbieten"
 msgstr "Tarjoa ”Lataa aina”"
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "Danach über youtube-nocookie.com"
 msgstr "Sen jälkeen osoitteesta youtube-nocookie.com"
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "Adresse im Platzhalter"
 msgstr "Osoite paikkamerkissä"
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "Leer: aus der Karte gelesen."
 msgstr "Tyhjä: luetaan kartasta."
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "Google-Signale"
 msgstr "Google-signaalit"
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "keine eigenen – die Kategorie gibt sie"
 msgstr "ei omia – kategoria antaa ne"
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "Mit der Einwilligung für diesen Dienst gehen diese Signale an Google. Eine ganze Kategorie gibt ihre eigenen dazu (Statistik: analytics_storage, Marketing: die drei ad_*)."
 msgstr "Kun tälle palvelulle annetaan suostumus, nämä signaalit lähtevät Googlelle. Koko kategoria lisää omansa (Tilastot: analytics_storage, Markkinointi: kolme ad_*-signaalia)."
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "Anders einbinden"
 msgstr "Muut tavat upottaa"
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "Snippet, eigenes Skript-Tag, data-cookie-service"
 msgstr "Koodinpätkä, oma script-tagi, data-cookie-service"
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "Snippet"
 msgstr "Koodinpätkä"
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "Der Code des Anbieters. Das Plugin druckt ihn zurückgehalten und lädt ihn bei Einwilligung – ohne Neuladen. <noscript> fällt weg."
 msgstr "Palveluntarjoajan koodi. Lisäosa tulostaa sen pidätettynä ja suorittaa sen suostumuksen jälkeen – ilman uudelleenlatausta. <noscript> jätetään pois."
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "Im Theme oder in einem Plugin"
 msgstr "Teemassa tai lisäosassa"
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "Skript-Handles in WordPress"
 msgstr "Skriptien handle-tunnukset WordPressissä"
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "Durch Komma getrennt. Diese Skripte warten auf die Einwilligung."
 msgstr "Pilkuilla eroteltuina. Nämä skriptit odottavat suostumusta."
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "Muster"
 msgstr "Kuviot"
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "Teile von Adressen oder Code, an denen der Dienst erkannt wird."
 msgstr "Osoitteiden tai koodin osia, joista palvelu tunnistetaan."
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "Seit"
 msgstr "Alkaen"
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "Aus der Bibliothek"
 msgstr "Kirjastosta"
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "Dienst suchen"
 msgstr "Etsi palvelua"
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "Als eigenen Dienst anlegen"
 msgstr "Luo omana palveluna"
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "Beschreibung im Dialog"
 msgstr "Kuvaus dialogissa"
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "Nach oben"
 msgstr "Siirrä ylös"
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "Nach unten"
 msgstr "Siirrä alas"
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "Kategorie löschen"
 msgstr "Poista kategoria"
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "Alle"
 msgstr "Kaikki"
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "Widerruf"
 msgstr "Peruutus"
 
-#: build/admin.js:27
+#: build/admin.js:33
 msgid "Widerruf · Nur notwendige"
 msgstr "Peruutus · Vain välttämättömät"
 
 #. translators: 1: date, 2: note
-#: build/admin.js:28
+#: build/admin.js:34
 #, js-format
 msgid "Seit %1$s · %2$s"
 msgstr "Alkaen %1$s · %2$s"
 
-#: build/admin.js:28
+#: build/admin.js:34
 msgid "Das hat jede Person gesehen, die bei dieser Version entschieden hat – in allen Sprachen gespeichert."
 msgstr "Tämän näki jokainen, joka teki päätöksen tällä versiolla – tallennettu kaikilla kielillä."
 
-#: build/admin.js:28
+#: build/admin.js:34
 msgid "Kopiert"
 msgstr "Kopioitu"
 
-#: build/admin.js:28
+#: build/admin.js:34
 msgid "Kopieren"
 msgstr "Kopioi"
 
-#: build/admin.js:28
+#: build/admin.js:34
 msgid "– keine –"
 msgstr "– ei mitään –"
 
-#: build/admin.js:28
+#: build/admin.js:34
 msgid "Ich lese deine Website …"
 msgstr "Luen sivustoasi …"
 
-#: build/admin.js:28
+#: build/admin.js:34
 msgid "Startseite und bis zu 20 Seiten, als Besucher ohne Einwilligung: jedes Skript, jede Einbettung, jede Schrift von Dritten. Das dauert ein paar Sekunden."
 msgstr "Etusivu ja enintään 20 sivua, kävijänä ilman suostumusta: jokainen skripti, jokainen upotus, jokainen kolmannen osapuolen fontti. Tämä kestää muutaman sekunnin."
 
-#: build/admin.js:28
+#: build/admin.js:34
 msgid "Aussehen"
 msgstr "Ulkoasu"
 
-#: build/admin.js:28
+#: build/admin.js:34
 msgid "Aus deinem Theme. Ändere nur, was nicht passt."
 msgstr "Teemastasi. Muuta vain se, mikä ei sovi."
 
-#: build/admin.js:28
+#: build/admin.js:34
 msgid "Texte"
 msgstr "Tekstit"
 
-#: build/admin.js:28
+#: build/admin.js:34
 msgid "Klick auf einen Text in der Vorschau, um ihn zu ändern – oder sag dem Assistenten, wie er klingen soll."
 msgstr "Napsauta tekstiä esikatselussa muuttaaksesi sitä – tai kerro avustajalle, miltä sen pitäisi kuulostaa."
 
 #. translators: %d: next version
-#: build/admin.js:29
+#: build/admin.js:35
 #, js-format
 msgid "Gespeichert, sobald du etwas änderst. Neue Texte werden Version %d – Besucher werden einmal neu gefragt."
 msgstr "Tallennetaan heti, kun muutat jotain. Uusista teksteistä tulee versio %d – kävijöiltä kysytään kerran uudelleen."
 
-#: build/admin.js:29
+#: build/admin.js:35
 msgid "Gespeichert, sobald du etwas änderst. Auf der Website erscheint es, wenn du den Dialog einschaltest."
 msgstr "Tallennetaan heti, kun muutat jotain. Sivustolla se näkyy, kun otat dialogin käyttöön."
 
-#: build/admin.js:29
+#: build/admin.js:35
 msgid "Dienst oder Host suchen"
 msgstr "Etsi palvelua tai palvelinta"
 
-#: build/admin.js:29
+#: build/admin.js:35
 #: build/blocks.js:1
 msgid "Dienst"
 msgstr "Palvelu"
 
-#: build/admin.js:29
+#: build/admin.js:35
 msgid "Name der Kategorie"
 msgstr "Kategorian nimi"
 
-#: build/admin.js:29
+#: build/admin.js:35
 msgid "Beschreibung"
 msgstr "Kuvaus"
 
-#: build/admin.js:29
+#: build/admin.js:35
 msgid "Anlegen"
 msgstr "Luo"
 
-#: build/admin.js:29
+#: build/admin.js:35
 msgid "Zu prüfen"
 msgstr "Tarkistettavaa"
 
-#: build/admin.js:29
+#: build/admin.js:35
 msgid "Neu auf deiner Website und noch nicht im Dialog – lädt bis dahin ohne Einwilligung."
 msgstr "Uutta sivustollasi eikä vielä dialogissa – latautuu siihen asti ilman suostumusta."
 
 #. translators: %s: date
-#: build/admin.js:29
+#: build/admin.js:35
 #, js-format
 msgid "seit %s"
 msgstr "alkaen %s"
 
-#: build/admin.js:30
+#: build/admin.js:36
 msgid "Ohne sie funktioniert die Seite nicht. Immer aktiv."
 msgstr "Ilman niitä sivusto ei toimi. Aina käytössä."
 
-#: build/admin.js:30
+#: build/admin.js:36
 msgid "Bearbeiten"
 msgstr "Muokkaa"
 
 #. translators: %s: category
-#: build/admin.js:30
+#: build/admin.js:36
 #, js-format
 msgid "%s im Dialog anbieten"
 msgstr "Tarjoa %s dialogissa"
 
-#: build/admin.js:30
+#: build/admin.js:36
 msgid "Nicht im Dialog: Diese Dienste laden nie."
 msgstr "Ei dialogissa: nämä palvelut eivät lataudu koskaan."
 
 #. translators: %d: cookies
-#: build/admin.js:30
+#: build/admin.js:36
 #, js-format
 msgid "%d Cookie"
 msgid_plural "%d Cookies"
 msgstr[0] "%d eväste"
 msgstr[1] "%d evästettä"
 
-#: build/admin.js:30
+#: build/admin.js:36
 msgid "kein Cookie"
 msgstr "ei evästeitä"
 
-#: build/admin.js:30
+#: build/admin.js:36
 msgid "Noch kein Dienst"
 msgstr "Ei vielä palveluja"
 
-#: build/admin.js:30
+#: build/admin.js:36
 msgid "Unten aus der Bibliothek hinzufügen."
 msgstr "Lisää alta kirjastosta."
 
-#: build/admin.js:30
+#: build/admin.js:36
 msgid "Von deinem Server statt von Dritten"
 msgstr "Omalta palvelimeltasi kolmansien osapuolten sijaan"
 
-#: build/admin.js:30
+#: build/admin.js:36
 msgid "Keine Einwilligung nötig – die Dateien liegen bei dir und werden wöchentlich geprüft."
 msgstr "Suostumusta ei tarvita – tiedostot ovat sinulla ja ne tarkistetaan viikoittain."
 
-#: build/admin.js:30
+#: build/admin.js:36
 msgid "über den Server"
 msgstr "palvelimen kautta"
 
-#: build/admin.js:30
+#: build/admin.js:36
 msgid "lokal"
 msgstr "paikallinen"
 
-#: build/admin.js:30
+#: build/admin.js:36
 msgid "aus"
 msgstr "pois"
 
-#: build/admin.js:30
-#: build/admin.js:33
+#: build/admin.js:36
+#: build/admin.js:39
 msgid "Über den Server"
 msgstr "Palvelimen kautta"
 
-#: build/admin.js:30
+#: build/admin.js:36
 msgid "Ausschalten"
 msgstr "Poista käytöstä"
 
-#: build/admin.js:30
+#: build/admin.js:36
 msgid "Die letzte Prüfung hat keine Datei dieses Dienstes gefunden."
 msgstr "Viimeisin tarkistus ei löytänyt tämän palvelun tiedostoja."
 
-#: build/admin.js:30
+#: build/admin.js:36
 msgid "Schriften"
 msgstr "Fontit"
 
-#: build/admin.js:30
+#: build/admin.js:36
 msgid "Stylesheets"
 msgstr "Tyylitiedostot"
 
-#: build/admin.js:30
+#: build/admin.js:36
 msgid "Skript-Bibliothek – jetzt notwendig, Host in der Tabelle genannt"
 msgstr "Skriptikirjasto – nyt välttämätön, palvelin mainittu taulukossa"
 
-#: build/admin.js:30
+#: build/admin.js:36
 msgid "Emoji-Skript von WordPress"
 msgstr "WordPressin emojiskripti"
 
-#: build/admin.js:30
+#: build/admin.js:36
 msgid "Bilder"
 msgstr "Kuvat"
 
-#: build/admin.js:30
+#: build/admin.js:36
 msgid "Avatare in Kommentaren"
 msgstr "Avatarit kommenteissa"
 
-#: build/admin.js:30
+#: build/admin.js:36
 msgid "vorher"
 msgstr "aiemmin"
 
-#: build/admin.js:30
+#: build/admin.js:36
 msgid "Deine eigene Domain – etwa ein CDN. Als Auftragsverarbeiter notwendig."
 msgstr "Oma verkkotunnuksesi – esimerkiksi CDN. Välttämätön henkilötietojen käsittelijänä."
 
-#: build/admin.js:30
+#: build/admin.js:36
 msgid "eigene Domain"
 msgstr "oma verkkotunnus"
 
-#: build/admin.js:30
+#: build/admin.js:36
 msgid "Hinzufügen"
 msgstr "Lisää"
 
-#: build/admin.js:30
+#: build/admin.js:36
 msgid "Aus der Bibliothek: Anbieter, Zweck, Cookies und Texte sind schon da."
 msgstr "Kirjastosta: palveluntarjoaja, tarkoitus, evästeet ja tekstit ovat jo valmiina."
 
 #. translators: %d: more services
-#: build/admin.js:31
+#: build/admin.js:37
 #, js-format
 msgid "%d weiterer"
 msgid_plural "%d weitere"
 msgstr[0] "%d muu"
 msgstr[1] "%d muuta"
 
-#: build/admin.js:31
+#: build/admin.js:37
 msgid "Zeitraum"
 msgstr "Ajanjakso"
 
-#: build/admin.js:31
+#: build/admin.js:37
 msgid "30 Tage"
 msgstr "30 päivää"
 
-#: build/admin.js:31
+#: build/admin.js:37
 msgid "12 Monate"
 msgstr "12 kuukautta"
 
-#: build/admin.js:31
+#: build/admin.js:37
 msgid "Alles"
 msgstr "Kaikki"
 
 #. translators: %d: withdrawals
-#: build/admin.js:32
+#: build/admin.js:38
 #, js-format
 msgid "Entscheidungen · %d Widerrufe"
 msgstr "Päätökset · %d peruutusta"
 
-#: build/admin.js:32
+#: build/admin.js:38
 msgid "Consent-ID suchen"
 msgstr "Etsi suostumustunnusta"
 
-#: build/admin.js:32
+#: build/admin.js:38
 msgid "Zeit"
 msgstr "Aika"
 
-#: build/admin.js:32
+#: build/admin.js:38
 msgid "Consent-ID"
 msgstr "Suostumustunnus"
 
-#: build/admin.js:32
+#: build/admin.js:38
 msgid "Entscheidung"
 msgstr "Päätös"
 
-#: build/admin.js:32
+#: build/admin.js:38
 msgid "Version"
 msgstr "Versio"
 
-#: build/admin.js:32
+#: build/admin.js:38
 msgid "Keine Entscheidung mit dieser Consent-ID."
 msgstr "Ei päätöstä tällä suostumustunnuksella."
 
-#: build/admin.js:32
+#: build/admin.js:38
 msgid "Noch keine Entscheidungen in diesem Zeitraum."
 msgstr "Ei vielä päätöksiä tällä ajanjaksolla."
 
 #. translators: %d: months
-#: build/admin.js:33
+#: build/admin.js:39
 #, js-format
 msgid "Jede Zeile hält die Version des Dialogs, die die Person gesehen hat – der Nachweis nach Art. 7 DSGVO. IP-Adressen nur gehasht, gelöscht nach %d Monat."
 msgid_plural "Jede Zeile hält die Version des Dialogs, die die Person gesehen hat – der Nachweis nach Art. 7 DSGVO. IP-Adressen nur gehasht, gelöscht nach %d Monaten."
 msgstr[0] "Jokainen rivi sisältää dialogin version, jonka henkilö näki – näyttö GDPR:n 7 artiklan mukaan. IP-osoitteet vain tiivisteinä, poistetaan %d kuukauden kuluttua."
 msgstr[1] "Jokainen rivi sisältää dialogin version, jonka henkilö näki – näyttö GDPR:n 7 artiklan mukaan. IP-osoitteet vain tiivisteinä, poistetaan %d kuukauden kuluttua."
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "überall"
 msgstr "kaikkialla"
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "EWR"
 msgstr "ETA"
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "Schweiz"
 msgstr "Sveitsi"
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "Gravatar über den Server"
 msgstr "Gravatar palvelimen kautta"
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "Avatare aus"
 msgstr "Avatarit pois"
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "Gravatar direkt"
 msgstr "Gravatar suoraan"
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "Google"
 msgstr "Google"
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "Consent Mode v2"
 msgstr "Consent Mode v2"
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "Consent Mode aus"
 msgstr "Consent Mode pois"
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "„Abgelehnt“ steht vor jedem Google-Tag; die Wahl geht als Update hinterher."
 msgstr "”Hylätty” asetetaan ennen jokaista Google-tagia; valinta seuraa päivityksenä."
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "Modus"
 msgstr "Tila"
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "Basic: Tags laden erst nach Einwilligung – empfohlen in DE und AT. Advanced: Tags laden und senden cookielose Pings."
 msgstr "Basic: tagit latautuvat vasta suostumuksen jälkeen – suositeltu Saksassa ja Itävallassa. Advanced: tagit latautuvat ja lähettävät evästeettömiä pingejä."
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "Tag Manager"
 msgstr "Tag Manager"
 
-#: build/admin.js:33
-msgid "Vom Plugin geladen, nach dem Standard. Eigener Container im Theme? Leer lassen."
-msgstr "Lisäosan lataama, oletuksen jälkeen. Oma säiliö teemassa? Jätä tyhjäksi."
-
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "Regionen mit „abgelehnt“"
 msgstr "Alueet, joilla ”hylätty”"
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "Außerhalb darf Google ohne Wahl messen – der Dialog hält Tags trotzdem zurück."
 msgstr "Niiden ulkopuolella Google saa mitata ilman valintaa – dialogi pidättää tagit silti."
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "Überall"
 msgstr "Kaikkialla"
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "URL-Passthrough"
 msgstr "URL-läpivienti"
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "Klick-IDs in Links weitergeben, solange Cookies abgelehnt sind."
 msgstr "Välitä klikkaustunnukset linkeissä, kun evästeet on hylätty."
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "Ads-Daten kürzen"
 msgstr "Peitä mainosdata"
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "IAB TCF 2.2 braucht nur, wer AdSense, Ad Manager oder AdMob nutzt."
 msgstr "IAB TCF 2.2:ta tarvitsevat vain AdSensen, Ad Managerin tai AdMobin käyttäjät."
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "Von Dritten"
 msgstr "Kolmansilta osapuolilta"
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "Einbettungen als Platzhalter"
 msgstr "Upotukset paikkamerkkeinä"
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "nur bekannte Einbettungen"
 msgstr "vain tunnetut upotukset"
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "Schriften lokal"
 msgstr "Fontit paikallisesti"
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "Emoji aus"
 msgstr "Emojit pois"
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "Unbekannte iframes als Platzhalter"
 msgstr "Tuntemattomat iframet paikkamerkkeinä"
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "Auch Einbettungen, die die Bibliothek nicht kennt, laden erst auf Klick."
 msgstr "Myös upotukset, joita kirjasto ei tunne, latautuvat vasta napsautuksesta."
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "Vorschaubilder über deinen Server"
 msgstr "Esikatselukuvat oman palvelimesi kautta"
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "YouTube, Vimeo, Spotify: Bild und Titel in der Mediathek, keine Verbindung zum Anbieter."
 msgstr "YouTube, Vimeo, Spotify: kuva ja otsikko mediakirjastossa, ei yhteyttä palveluntarjoajaan."
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "YouTube über youtube-nocookie.com"
 msgstr "YouTube osoitteesta youtube-nocookie.com"
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "Avatare"
 msgstr "Avatarit"
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "Aus"
 msgstr "Pois"
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "Direkt"
 msgstr "Suoraan"
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "WordPress-Emoji-Skript laden"
 msgstr "Lataa WordPressin emojiskripti"
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "Lädt Bilder von s.w.org. Browser zeigen Emoji längst selbst."
 msgstr "Lataa kuvia osoitteesta s.w.org. Selaimet ovat jo pitkään näyttäneet emojit itse."
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "Hinweise an Dritte entfernen"
 msgstr "Poista resurssivihjeet kolmansille osapuolille"
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "Was von deinem Server kommt, steht unter Dienste"
 msgstr "Se, mikä tulee omalta palvelimeltasi, on kohdassa Palvelut"
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "Gültigkeit"
 msgstr "Voimassaolo"
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "neu fragen, wenn Dienste sich ändern"
 msgstr "kysy uudelleen, kun palvelut muuttuvat"
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "Global Privacy Control beachtet"
 msgstr "Global Privacy Control huomioidaan"
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "Wahl gilt"
 msgstr "Valinta voimassa"
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "6 Monate empfiehlt die CNIL, bis 12 die DSK."
 msgstr "CNIL suosittelee 6 kuukautta, DSK enintään 12."
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "Neu fragen, wenn sich Texte oder Dienste ändern"
 msgstr "Kysy uudelleen, kun tekstit tai palvelut muuttuvat"
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "Neu fragen"
 msgstr "Kysy uudelleen"
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "Global Privacy Control beachten"
 msgstr "Huomioi Global Privacy Control"
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "Sendet der Browser das Signal, bleibt Marketing bei „Alle akzeptieren“ aus."
 msgstr "Jos selain lähettää signaalin, markkinointi pysyy pois päältä myös valinnalla ”Hyväksy kaikki”."
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "Erneut öffnen"
 msgstr "Avaa uudelleen"
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "Button unten links"
 msgstr "Painike alhaalla vasemmalla"
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "Button unten rechts"
 msgstr "Painike alhaalla oikealla"
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "kein Button"
 msgstr "ei painiketta"
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "Shortcode, Block und #cookie-settings"
 msgstr "Lyhytkoodi, lohko ja #cookie-settings"
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "Erscheint nach der ersten Wahl. Widerrufen muss so leicht sein wie Zustimmen."
 msgstr "Ilmestyy ensimmäisen valinnan jälkeen. Peruuttamisen on oltava yhtä helppoa kuin suostumisen."
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "Oder selbst platzieren – im Footer, im Menü, in der Datenschutzerklärung:"
 msgstr "Tai sijoita itse – alatunnisteeseen, valikkoon, tietosuojaselosteeseen:"
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "Block: „Cookie-Einstellungen“. Im Menü: ein eigener Link auf #cookie-settings."
 msgstr "Lohko: ”Evästeasetukset”. Valikossa: mukautettu linkki kohteeseen #cookie-settings."
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "Seiten"
 msgstr "Sivut"
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "keine Datenschutzerklärung"
 msgstr "ei tietosuojaselostetta"
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "kein Impressum"
 msgstr "ei julkaisutietoja"
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "dort nur klein"
 msgstr "siellä vain pienenä"
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "Impressum"
 msgstr "Julkaisutiedot"
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "Dort nur klein zeigen"
 msgstr "Näytä siellä vain pienenä"
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "Damit man lesen kann, bevor man entscheidet."
 msgstr "Jotta voi lukea ennen päätöstä."
 
-#: build/admin.js:33
+#: build/admin.js:39
 msgid "Die Cookie-Tabelle für die Datenschutzerklärung: Block „Cookie-Tabelle“ oder"
 msgstr "Evästetaulukko tietosuojaselosteeseen: lohko ”Evästetaulukko” tai"
 
 #. translators: %d: months
-#: build/admin.js:34
+#: build/admin.js:40
 #, js-format
 msgid "%d Monat · IP gehasht · CSV"
 msgid_plural "%d Monate · IP gehasht · CSV"
 msgstr[0] "%d kuukausi · IP tiivisteenä · CSV"
 msgstr[1] "%d kuukautta · IP tiivisteenä · CSV"
 
-#: build/admin.js:34
+#: build/admin.js:40
 msgid "Aufbewahren"
 msgstr "Säilytys"
 
-#: build/admin.js:34
+#: build/admin.js:40
 msgid "Danach löscht ein täglicher Job die Einträge."
 msgstr "Sen jälkeen päivittäinen ajo poistaa merkinnät."
 
-#: build/admin.js:34
+#: build/admin.js:40
 msgid "Gespeichert werden Consent-ID, Zeit, Wahl, Version, Sprache, Ort der Entscheidung, Browser-Familie und die IP-Adresse als SHA-256 mit täglich neuem Salz – nie die IP selbst."
 msgstr "Tallennetaan suostumustunnus, aika, valinta, versio, kieli, päätöksen paikka, selainperhe ja IP-osoite SHA-256-tiivisteenä päivittäin vaihtuvalla suolalla – ei koskaan itse IP-osoitetta."
 
-#: build/admin.js:34
+#: build/admin.js:40
 msgid "Alles als CSV"
 msgstr "Kaikki CSV-muodossa"
 
-#: build/admin.js:34
+#: build/admin.js:40
 msgid "günstig"
 msgstr "edullinen"
 
-#: build/admin.js:34
+#: build/admin.js:40
 msgid "stark"
 msgstr "vahva"
 
-#: build/admin.js:34
+#: build/admin.js:40
 msgid "Einfaches im Browser"
 msgstr "Yksinkertaiset tehtävät selaimessa"
 
-#: build/admin.js:34
+#: build/admin.js:40
 msgid "KI-Anbieter"
 msgstr "Tekoälypalvelu"
 
-#: build/admin.js:34
+#: build/admin.js:40
 msgid "WordPress verwaltet ihn unter Einstellungen › Konnektoren – ein API Key für alle Plugins."
 msgstr "WordPress hallinnoi sitä kohdassa Asetukset › Connectors – yksi API-avain kaikille lisäosille."
 
-#: build/admin.js:34
+#: build/admin.js:40
 msgid "Ab WordPress 7.0."
 msgstr "WordPress 7.0:sta alkaen."
 
-#: build/admin.js:34
+#: build/admin.js:40
 msgid "keiner"
 msgstr "ei mitään"
 
-#: build/admin.js:34
+#: build/admin.js:40
 msgid "Konnektoren"
 msgstr "Connectors"
 
-#: build/admin.js:34
+#: build/admin.js:40
 msgid "Empfohlen: Vercel AI Gateway – 5 $ im Monat gratis, ein API Key für die Modelle aller Anbieter."
 msgstr "Suositus: Vercel AI Gateway – 5 $ kuukaudessa ilmaiseksi, yksi API-avain kaikkien palveluntarjoajien malleihin."
 
-#: build/admin.js:34
+#: build/admin.js:40
 msgid "Plugin installieren"
 msgstr "Asenna lisäosa"
 
-#: build/admin.js:34
+#: build/admin.js:40
 msgid "Modell"
 msgstr "Malli"
 
-#: build/admin.js:34
+#: build/admin.js:40
 msgid "Günstig reicht für alles hier: eine Einrichtung kostet etwa 4 Cent."
 msgstr "Edullinen riittää kaikkeen täällä: yksi käyttöönotto maksaa noin 4 senttiä."
 
-#: build/admin.js:34
+#: build/admin.js:40
 msgid "Günstig"
 msgstr "Edullinen"
 
-#: build/admin.js:34
+#: build/admin.js:40
 msgid "Stark"
 msgstr "Vahva"
 
-#: build/admin.js:34
+#: build/admin.js:40
 msgid "Eigenes"
 msgstr "Oma"
 
-#: build/admin.js:34
+#: build/admin.js:40
 msgid "Modell-ID"
 msgstr "Mallin tunnus"
 
-#: build/admin.js:34
+#: build/admin.js:40
 msgid "Einfache Aufgaben im Browser"
 msgstr "Yksinkertaiset tehtävät selaimessa"
 
-#: build/admin.js:34
+#: build/admin.js:40
 msgid "Dein Browser hat ein eingebautes Modell: Übersetzen, Kürzen, Zuordnen und der Datenschutz-Absatz laufen dort, nichts verlässt den Rechner."
 msgstr "Selaimessasi on sisäänrakennettu malli: kääntäminen, lyhentäminen, liittäminen ja tietosuojakappale hoituvat siellä, mikään ei poistu tietokoneelta."
 
-#: build/admin.js:34
+#: build/admin.js:40
 msgid "Dieser Browser hat kein eingebautes Modell (Chrome ab 148, Edge)."
 msgstr "Tässä selaimessa ei ole sisäänrakennettua mallia (Chrome 148 tai uudempi, Edge)."
 
 #. translators: 1: tokens, 2: last model
-#: build/admin.js:34
+#: build/admin.js:40
 #, js-format
 msgid "Diesen Monat: %1$s Tokens · zuletzt %2$s"
 msgstr "Tässä kuussa: %1$s tokenia · viimeksi %2$s"
 
-#: build/admin.js:34
+#: build/admin.js:40
 msgid "wie deine Website"
 msgstr "kuten sivustosi"
 
-#: build/admin.js:34
+#: build/admin.js:40
 msgid "Der Dialog spricht die Sprache der Seite: mit Polylang oder WPML jede Sprache der Website, sonst die von WordPress. Texte und Übersetzungen bearbeitest du unter Dialog."
 msgstr "Dialogi puhuu sivun kieltä: Polylangin tai WPML:n kanssa jokaista sivuston kieltä, muuten WordPressin kieltä. Tekstejä ja käännöksiä muokkaat kohdassa Dialogi."
 
-#: build/admin.js:34
+#: build/admin.js:40
 msgid "Sprachen deiner Website"
 msgstr "Sivustosi kielet"
 
-#: build/admin.js:34
+#: build/admin.js:40
 msgid "Texte und Sprachen"
 msgstr "Tekstit ja kielet"
 
-#: build/admin.js:34
+#: build/admin.js:40
 msgid "Website lesen"
 msgstr "Lue sivusto"
 
-#: build/admin.js:34
+#: build/admin.js:40
 msgid "jede Woche"
 msgstr "joka viikko"
 
-#: build/admin.js:34
+#: build/admin.js:40
 msgid "nur von Hand"
 msgstr "vain käsin"
 
 #. translators: %s: time
-#: build/admin.js:34
+#: build/admin.js:40
 #, js-format
 msgid "zuletzt %s"
 msgstr "viimeksi %s"
 
 #. translators: %d: pages
-#: build/admin.js:35
+#: build/admin.js:41
 #, js-format
 msgid "%d Seite"
 msgid_plural "%d Seiten"
 msgstr[0] "%d sivu"
 msgstr[1] "%d sivua"
 
-#: build/admin.js:35
+#: build/admin.js:41
 msgid "Jede Woche neu lesen"
 msgstr "Lue uudelleen joka viikko"
 
-#: build/admin.js:35
+#: build/admin.js:41
 msgid "Neue Skripte erscheinen unter Dienste › Zu prüfen."
 msgstr "Uudet skriptit ilmestyvät kohtaan Palvelut › Tarkistettavaa."
 
-#: build/admin.js:38
+#: build/admin.js:44
 msgid "Ausschalten? Skripte laufen dann wieder ohne Einwilligung. Das Protokoll bleibt."
 msgstr "Poistetaanko käytöstä? Skriptit toimivat silloin taas ilman suostumusta. Loki säilyy."
 
-#: build/admin.js:38
+#: build/admin.js:44
 msgid "Dialog ausschalten"
 msgstr "Poista dialogi käytöstä"
 
-#: build/admin.js:38
+#: build/admin.js:44
 msgid "Skripte laufen dann wieder ohne Einwilligung. Das Protokoll bleibt."
 msgstr "Skriptit toimivat silloin taas ilman suostumusta. Loki säilyy."
 
-#: build/admin.js:38
+#: build/admin.js:44
 msgid "Zum Einschalten"
 msgstr "Käyttöönottoon"
 
-#: build/admin.js:38
+#: build/admin.js:44
 msgid "Der Dialog ist noch aus."
 msgstr "Dialogi on vielä pois päältä."
 
-#: build/admin.js:38
+#: build/admin.js:44
 msgid "Speichert …"
 msgstr "Tallennetaan …"
 
 #. translators: %d: version
-#: build/admin.js:39
+#: build/admin.js:45
 #, js-format
 msgid "Live · Version %d"
 msgstr "Käytössä · versio %d"
 
-#: build/admin.js:39
+#: build/admin.js:45
 msgid "Auf der Website ansehen"
 msgstr "Näytä sivustolla"
 
-#: build/admin.js:39
+#: build/admin.js:45
 msgid "Noch nicht live"
 msgstr "Ei vielä käytössä"
 
@@ -2471,68 +2470,68 @@ msgid "widerruf"
 msgstr "peruutus"
 
 #: includes/class-config.php:776
-#: build/admin.js:35
+#: build/admin.js:41
 msgid "In dieser Datei sind keine Einstellungen von Cookie Dialog."
 msgstr "Tässä tiedostossa ei ole Cookie Dialogin asetuksia."
 
-#: includes/class-rest.php:186
+#: includes/class-rest.php:188
 msgid "Importiert"
 msgstr "Tuotu"
 
 #. translators: %s: the host the file comes from, e.g. staging.example.com
-#: includes/class-rest.php:194
+#: includes/class-rest.php:196
 #, php-format
 msgid "Einstellungen von %s importiert"
 msgstr "Asetukset tuotu sivustolta %s"
 
-#: includes/class-rest.php:195
+#: includes/class-rest.php:197
 msgid "Einstellungen importiert"
 msgstr "Asetukset tuotu"
 
-#: build/admin.js:35
+#: build/admin.js:41
 msgid "Export und Import"
 msgstr "Vienti ja tuonti"
 
-#: build/admin.js:35
+#: build/admin.js:41
 msgid "Die Einstellungen als Datei, etwa von Staging auf Live"
 msgstr "Asetukset tiedostona, esimerkiksi testiympäristöstä tuotantoon"
 
-#: build/admin.js:35
+#: build/admin.js:41
 msgid "Exportieren"
 msgstr "Vie"
 
-#: build/admin.js:35
+#: build/admin.js:41
 msgid "Dialog, Texte, Dienste und Einstellungen als JSON-Datei – ohne Protokoll."
 msgstr "Dialogi, tekstit, palvelut ja asetukset JSON-tiedostona – ilman lokia."
 
-#: build/admin.js:35
+#: build/admin.js:41
 msgid "Datei laden"
 msgstr "Lataa tiedosto"
 
-#: build/admin.js:35
+#: build/admin.js:41
 msgid "Importieren"
 msgstr "Tuo"
 
-#: build/admin.js:35
+#: build/admin.js:41
 msgid "Ersetzt Dialog, Texte, Dienste und Einstellungen. Ob der Dialog an ist und das Protokoll bleiben; Datenschutzerklärung und Impressum werden über ihre Adresse zugeordnet."
 msgstr "Korvaa dialogin, tekstit, palvelut ja asetukset. Dialogin käyttötila ja loki säilyvät; tietosuojaseloste ja julkaisutiedot yhdistetään osoitteensa perusteella."
 
-#: build/admin.js:35
+#: build/admin.js:41
 msgid "Datei wählen …"
 msgstr "Valitse tiedosto …"
 
 #. translators: %s: host, e.g. staging.example.com
-#: build/admin.js:36
+#: build/admin.js:42
 #, js-format
 msgid "von %s"
 msgstr "sivustolta %s"
 
-#: build/admin.js:37
+#: build/admin.js:43
 msgid "Der Dialog ist an: Ändert sich, was Besucher lesen, gilt eine neue Version."
 msgstr "Dialogi on käytössä: jos kävijöiden lukema muuttuu, voimaan tulee uusi versio."
 
 #. translators: %s: file name
-#: build/admin.js:38
+#: build/admin.js:44
 #, js-format
 msgid "%s übernommen."
 msgstr "%s tuotu."
@@ -2554,76 +2553,76 @@ msgstr "kuin uusi kävijä – mitään ei tallenneta"
 msgid "https://engenty.ai/wordpress-plugins/cookie-dialog"
 msgstr "https://engenty.ai/wordpress-plugins/cookie-dialog"
 
-#: build/admin.js:26
+#: build/admin.js:32
 msgid "„engenty Cookie Dialog“ im Dialog nennen"
 msgstr "Mainitse ”engenty Cookie Dialog” dialogissa"
 
-#: includes/class-rest.php:169
+#: includes/class-rest.php:171
 msgid "Diese Prüfung gibt es gerade nicht."
 msgstr "Tätä tarkistusta ei juuri nyt ole."
 
 #. translators: %s: host
-#: build/admin.js:16
+#: build/admin.js:22
 #, js-format
 msgid "Warum bekommt %s die IP-Adresse?"
 msgstr "Miksi %s saa IP-osoitteen?"
 
-#: build/admin.js:16
+#: build/admin.js:22
 msgid "Was ist noch zu tun?"
 msgstr "Mitä on vielä tehtävä?"
 
 #. translators: %s: host
-#: build/admin.js:19
+#: build/admin.js:25
 #, js-format
 msgid "Was ist %s?"
 msgstr "Mikä on %s?"
 
 #. translators: %s: service name
-#: build/admin.js:20
-#: build/admin.js:22
+#: build/admin.js:26
+#: build/admin.js:28
 #, js-format
 msgid "Wofür nutzen wir %s?"
 msgstr "Mihin käytämme palvelua %s?"
 
-#: build/admin.js:20
+#: build/admin.js:26
 msgid "Wie viele haben diese Woche abgelehnt?"
 msgstr "Moniko kieltäytyi tällä viikolla?"
 
 #. translators: %s: language
-#: build/admin.js:21
+#: build/admin.js:27
 #, js-format
 msgid "Übersetze auf %s"
 msgstr "Käännä kielelle %s"
 
-#: build/admin.js:21
+#: build/admin.js:27
 msgid "Schreib den Cookie-Absatz für die Datenschutzerklärung"
 msgstr "Kirjoita evästekappale tietosuojaselosteeseen"
 
-#: build/admin.js:21
+#: build/admin.js:27
 msgid "Schreib per du"
 msgstr "Kirjoita sinutellen"
 
-#: build/admin.js:22
+#: build/admin.js:28
 msgid "Heller Dialog"
 msgstr "Vaalea dialogi"
 
-#: build/admin.js:23
+#: build/admin.js:29
 msgid "Ignorieren"
 msgstr "Ohita"
 
 #. translators: %d: ignored checks
-#: build/admin.js:24
+#: build/admin.js:30
 #, js-format
 msgid "%d Prüfung ignoriert"
 msgid_plural "%d Prüfungen ignoriert"
 msgstr[0] "%d tarkistus ohitettu"
 msgstr[1] "%d tarkistusta ohitettu"
 
-#: build/admin.js:24
+#: build/admin.js:30
 msgid "Sie meldet sich wieder, sobald sie etwas anderes findet."
 msgstr "Se ilmoittaa taas, kun se löytää jotain muuta."
 
-#: build/admin.js:24
+#: build/admin.js:30
 msgid "Wieder zeigen"
 msgstr "Näytä uudelleen"
 
@@ -2682,3 +2681,246 @@ msgstr "Hanki engenty.goose"
 #: build/admin.js:3
 msgid "Wer Plugins verwalten darf, kann engenty.goose dazuholen."
 msgstr "Se, joka saa hallita lisäosia, voi lisätä engenty.goosen."
+
+#. translators: %d: number of services
+#: includes/class-checks.php:196
+#, php-format
+msgid "%d Dienst übernehmen"
+msgid_plural "%d Dienste übernehmen"
+msgstr[0] "Ota käyttöön %d palvelu"
+msgstr[1] "Ota käyttöön %d palvelua"
+
+#. translators: %s: container ID
+#: includes/class-checks.php:205
+#, php-format
+msgid "Tag Manager %s lädt vor der Einwilligung"
+msgstr "Tag Manager %s latautuu ennen suostumusta"
+
+#. translators: %s: container ID
+#: includes/class-checks.php:207
+#, php-format
+msgid "Tag Manager %s"
+msgstr "Tag Manager %s"
+
+#. translators: %s: plugin, theme or post
+#: includes/class-checks.php:214
+#, php-format
+msgid "Der Dialog lädt ihn schon – entferne die zweite Einbindung (%s), sonst lädt er zweimal und vor der Einwilligung."
+msgstr "Dialogi lataa sen jo – poista toinen upotus (%s), muuten se latautuu kahdesti ja ennen suostumusta."
+
+#. translators: %s: plugin, theme or post
+#: includes/class-checks.php:214
+msgid "Theme oder Plugin"
+msgstr "teema tai lisäosa"
+
+#. translators: %s: plugin, theme or post
+#: includes/class-checks.php:218
+#, php-format
+msgid "Eingebunden von: %s."
+msgstr "Upottanut: %s."
+
+#. translators: %s: services
+#: includes/class-checks.php:222
+#, php-format
+msgid "Im Container, aber nicht im Dialog: %s."
+msgstr "Säilössä mutta ei dialogissa: %s."
+
+#: includes/class-checks.php:639
+#: includes/class-rest.php:287
+msgid "Eine Container-ID sieht so aus: GTM-XXXXXXX."
+msgstr "Säilön tunnus näyttää tältä: GTM-XXXXXXX."
+
+#. translators: %s: container ID
+#: includes/class-checks.php:658
+#, php-format
+msgid "Cookie Dialog lädt %s jetzt mit Consent Mode."
+msgstr "Cookie Dialog lataa nyt %s:n Consent Moden kanssa."
+
+#. translators: %s: services
+#: includes/class-checks.php:660
+#, php-format
+msgid "Dazu: %s."
+msgstr "Lisäksi: %s."
+
+#. translators: %s: plugin, theme or post
+#: includes/class-checks.php:663
+#, php-format
+msgid "Entferne die bisherige Einbindung (%s), sonst lädt er zweimal."
+msgstr "Poista aiempi upotus (%s), muuten se latautuu kahdesti."
+
+#: includes/class-checks.php:664
+msgid "Entferne die bisherige Einbindung, sonst lädt er zweimal."
+msgstr "Poista aiempi upotus, muuten se latautuu kahdesti."
+
+#. translators: %s: services
+#: includes/class-checks.php:675
+#, php-format
+msgid "Hinzugefügt: %s."
+msgstr "Lisätty: %s."
+
+#: includes/class-checks.php:676
+msgid "Alle Dienste des Containers sind schon im Dialog."
+msgstr "Kaikki säilön palvelut ovat jo dialogissa."
+
+#. translators: %s: plugin
+#: includes/class-checks.php:724
+#, php-format
+msgid "Plugin %s"
+msgstr "lisäosa %s"
+
+#. translators: %s: option
+#: includes/class-checks.php:726
+#, php-format
+msgid "ein Plugin (Einstellung %s)"
+msgstr "jokin lisäosa (asetus %s)"
+
+#. translators: 1: theme, 2: file or Customizer
+#: includes/class-checks.php:729
+#, php-format
+msgid "Theme %1$s (%2$s)"
+msgstr "teema %1$s (%2$s)"
+
+#. translators: 1: post type, 2: title
+#: includes/class-checks.php:732
+#, php-format
+msgid "%1$s „%2$s“"
+msgstr "%1$s ”%2$s”"
+
+#: includes/class-checks.php:734
+#: build/admin.js:3
+msgid "Theme oder ein Plugin"
+msgstr "teema tai jokin lisäosa"
+
+#: includes/class-gtm.php:81
+msgid "Tag Manager kennt diesen Container nicht – oder er ist noch nicht veröffentlicht."
+msgstr "Tag Manager ei tunne tätä säilöä – tai sitä ei ole vielä julkaistu."
+
+#: includes/class-gtm.php:129
+msgid "Den Container konnte ich nicht lesen."
+msgstr "En voinut lukea säilöä."
+
+#: includes/class-gtm.php:226
+msgid "Google hat Universal Analytics eingestellt – die Tags messen nichts mehr und können weg."
+msgstr "Google on lopettanut Universal Analyticsin – nämä tagit eivät enää mittaa mitään ja ne voi poistaa."
+
+#: includes/class-gtm.php:240
+msgid "Noch nicht gelesen."
+msgstr "Ei vielä luettu."
+
+#. translators: %d: number of tags
+#: includes/class-gtm.php:254
+#, php-format
+msgid "%d eigenes Tag"
+msgid_plural "%d eigene Tags"
+msgstr[0] "%d oma tagi"
+msgstr[1] "%d omaa tagia"
+
+#. translators: %s: what the container holds
+#: includes/class-gtm.php:258
+#, php-format
+msgid "Im Container: %s."
+msgstr "Säilössä: %s."
+
+#: includes/class-gtm.php:259
+msgid "Der Container hat keine aktiven Tags."
+msgstr "Säilössä ei ole aktiivisia tageja."
+
+#: includes/class-gtm.php:365
+msgid "Customizer"
+msgstr "Mukauttaja"
+
+#. translators: 1: container, 2: services
+#: includes/class-gtm.php:556
+#, php-format
+msgid "Aus %1$s: %2$s"
+msgstr "Säilöstä %1$s: %2$s"
+
+#: build/admin.js:3
+msgid "Lädt der Dialog"
+msgstr "Dialogi lataa"
+
+#. translators: %s: plugin, theme or post
+#: build/admin.js:4
+#, js-format
+msgid "Lädt der Dialog – und zusätzlich: %s"
+msgstr "Dialogi lataa – ja lisäksi: %s"
+
+#. translators: %s: plugin, theme or post
+#: build/admin.js:5
+#, js-format
+msgid "Eingebunden von: %s"
+msgstr "Upottanut: %s"
+
+#: build/admin.js:5
+#: build/admin.js:9
+#: build/admin.js:31
+msgid "Google Tag Manager"
+msgstr "Google Tag Manager"
+
+#: build/admin.js:5
+msgid "lädt vor der Einwilligung"
+msgstr "latautuu ennen suostumusta"
+
+#: build/admin.js:5
+msgid "nicht im Dialog"
+msgstr "ei dialogissa"
+
+#. translators: %s: cookie names
+#: build/admin.js:6
+#, js-format
+msgid "Cookies: %s"
+msgstr "Evästeet: %s"
+
+#: build/admin.js:6
+msgid "keine Cookies"
+msgstr "ei evästeitä"
+
+#. translators: %d: number of tags
+#: build/admin.js:7
+#, js-format
+msgid "%d Tag"
+msgid_plural "%d Tags"
+msgstr[0] "%d tagi"
+msgstr[1] "%d tagia"
+
+#: build/admin.js:7
+msgid "Eigene Tags"
+msgstr "Omat tagit"
+
+#. translators: %d: number of tags
+#: build/admin.js:8
+#, js-format
+msgid "%d Tag, das ich keinem Dienst zuordnen kann – prüfe es im Tag Manager."
+msgid_plural "%d Tags, die ich keinem Dienst zuordnen kann – prüfe sie im Tag Manager."
+msgstr[0] "%d tagi, jota en osaa liittää mihinkään palveluun – tarkista se Tag Managerissa."
+msgstr[1] "%d tagia, joita en osaa liittää mihinkään palveluun – tarkista ne Tag Managerissa."
+
+#: build/admin.js:8
+msgid "„Übernehmen“: der Dialog lädt den Container mit Consent Mode, die Tags warten auf die Einwilligung. Nimm ihn danach dort heraus, wo er bisher eingebunden ist."
+msgstr "”Ota käyttöön”: dialogi lataa säilön Consent Moden kanssa, ja tagit odottavat suostumusta. Poista se sen jälkeen sieltä, minne se oli aiemmin upotettu."
+
+#. translators: %s: time
+#: build/admin.js:9
+#, js-format
+msgid "Gelesen %s aus dem veröffentlichten Container."
+msgstr "Luettu %s julkaistusta säilöstä."
+
+#: build/admin.js:9
+msgid "Auf der Website nicht gefunden. Mit der Container-ID lädt ihn der Dialog mit Consent Mode – und liest, welche Dienste und Cookies er mitbringt."
+msgstr "Ei löytynyt sivustolta. Säilön tunnuksella dialogi lataa sen Consent Moden kanssa – ja lukee, mitä palveluja ja evästeitä se tuo mukanaan."
+
+#: build/admin.js:9
+msgid "Container-ID"
+msgstr "Säilön tunnus"
+
+#: build/admin.js:9
+msgid "Einbinden"
+msgstr "Upota"
+
+#: build/admin.js:31
+msgid "Welche Container die Website lädt, wer sie einbindet und was sie mitbringen."
+msgstr "Mitä säilöjä sivusto lataa, kuka ne upottaa ja mitä ne tuovat mukanaan."
+
+#: build/admin.js:39
+msgid "Vom Plugin geladen, nach dem Standard. Bindet ihn schon das Theme oder ein anderes Plugin ein, zeigt Start, wo – und was er enthält."
+msgstr "Lisäosan lataama, oletuksen jälkeen. Jos teema tai jokin toinen lisäosa jo upottaa sen, Aloitus näyttää missä – ja mitä se sisältää."
