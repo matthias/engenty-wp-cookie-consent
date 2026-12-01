@@ -37,6 +37,14 @@ add_filter( 'cookie_dialog_library', fn( $presets ) => $presets ); // add or cor
 add_filter( 'cookie_dialog_active', fn( $on ) => $on );             // no dialog on a page
 ```
 
+```css
+/* The dialog sits in a shadow root; its buttons and the settings link are exposed as parts. */
+#cookie-dialog::part(button) { border-radius: 0; text-transform: uppercase; }
+#cookie-dialog::part(button-filled) { background: #9e792a; }   /* accept, or every button with "same" */
+#cookie-dialog::part(button-outlined) { color: #9e792a; }      /* only necessary, save the choice */
+#cookie-dialog::part(link) { color: #9e792a; }                 /* settings */
+```
+
 ## Develop
 
 ```bash

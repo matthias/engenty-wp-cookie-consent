@@ -968,30 +968,39 @@ class CookieDialog {
 	 * or every button outlined.
 	 * @param main Whether it is the button the style fills (accept, on both layers).
 	 */
-	btn( main: boolean ): string {
+	btn( main: boolean ): { class: string; part: string } {
 		const { buttons } = this.c.design;
 		const filled = buttons === 'same' || ( buttons === 'accept' && main );
-		return filled ? 'cd-btn' : 'cd-btn cd-btn--sec';
+		// `part` lets a theme style the buttons from outside the shadow root:
+		// #cookie-dialog::part(button), ::part(button-filled), ::part(button-outlined).
+		return filled
+			? { class: 'cd-btn', part: 'button button-filled' }
+			: { class: 'cd-btn cd-btn--sec', part: 'button button-outlined' };
 	}
 
 	layer1(): HTMLElement {
 		const accept = this.el(
 			'button',
-			{ type: 'button', class: this.btn( true ), 'data-act': 'all' },
+			{ type: 'button', ...this.btn( true ), 'data-act': 'all' },
 			[ this.t( 'accept' ) ]
 		);
 		const reject = this.el(
 			'button',
 			{
 				type: 'button',
-				class: this.btn( false ),
+				...this.btn( false ),
 				'data-act': 'necessary',
 			},
 			[ this.t( 'reject' ) ]
 		);
 		const settings = this.el(
 			'button',
-			{ type: 'button', class: 'cd-link', 'data-act': 'settings' },
+			{
+				type: 'button',
+				class: 'cd-link',
+				part: 'link',
+				'data-act': 'settings',
+			},
 			[ this.t( 'settings' ) ]
 		);
 		this.editable( accept, 'accept' );
@@ -1273,7 +1282,7 @@ class CookieDialog {
 							'button',
 							{
 								type: 'button',
-								class: this.btn( true ),
+								...this.btn( true ),
 								'data-act': 'all',
 							},
 							[ t( 'accept' ) ]
@@ -1282,7 +1291,7 @@ class CookieDialog {
 							'button',
 							{
 								type: 'button',
-								class: this.btn( false ),
+								...this.btn( false ),
 								'data-act': 'necessary',
 							},
 							[ t( 'reject' ) ]
@@ -1292,7 +1301,7 @@ class CookieDialog {
 								'button',
 								{
 									type: 'button',
-									class: this.btn( false ),
+									...this.btn( false ),
 									'data-act': 'save',
 								},
 								[ t( 'save' ) ]
