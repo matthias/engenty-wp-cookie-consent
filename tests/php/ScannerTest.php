@@ -85,4 +85,15 @@ class ScannerTest extends Cookie_Dialog_TestCase {
 		$this->assertEqualsWithDelta( 21.0, Cookie_Dialog_Checks::contrast( '#000000', '#ffffff' ), 0.01 );
 		$this->assertLessThan( 4.5, Cookie_Dialog_Checks::contrast( '#999999', '#ffffff' ) );
 	}
+
+	public function test_only_pages_of_this_site_are_read() {
+		$home = home_url( '/' );
+		$host = (string) wp_parse_url( $home, PHP_URL_HOST );
+
+		$this->assertTrue( Cookie_Dialog_Scanner::own_page( $home ) );
+		$this->assertTrue( Cookie_Dialog_Scanner::own_page( '/kontakt/' ) );
+		$this->assertFalse( Cookie_Dialog_Scanner::own_page( 'https://jobs.' . $host . '/' ), 'A subdomain is a site of its own.' );
+		$this->assertFalse( Cookie_Dialog_Scanner::own_page( 'https://example.org/' ) );
+		$this->assertFalse( Cookie_Dialog_Scanner::own_page( home_url( '/docs/karten.pdf' ) ) );
+	}
 }

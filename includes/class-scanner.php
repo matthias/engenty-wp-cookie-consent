@@ -102,8 +102,26 @@ class Cookie_Dialog_Scanner {
 				}
 			}
 		}
-		$urls = array_values( array_unique( array_filter( array_map( 'strval', $urls ) ) ) );
+		$urls = array_values( array_unique( array_filter( array_map( 'strval', $urls ), array( __CLASS__, 'own_page' ) ) ) );
 		return array_slice( $urls, 0, max( 1, (int) $limit ) );
+	}
+
+	/**
+	 * Whether a URL is a page of this site: its own host (a menu may link to a subdomain with a site
+	 * of its own – a job portal sets its own cookies), and no file such as a PDF.
+	 *
+	 * @param string $url URL.
+	 * @return bool
+	 */
+	public static function own_page( $url ) {
+		$url  = Cookie_Dialog_Config::absolute( (string) $url );
+		$host = strtolower( (string) wp_parse_url( $url, PHP_URL_HOST ) );
+		$home = strtolower( (string) wp_parse_url( home_url(), PHP_URL_HOST ) );
+		if ( '' === $host || $host !== $home ) {
+			return false;
+		}
+		$path = (string) wp_parse_url( $url, PHP_URL_PATH );
+		return ! preg_match( '/\.(pdf|zip|docx?|xlsx?|pptx?|jpe?g|png|gif|webp|svg|mp[34]|mov|ics|xml|txt|csv)$/i', $path );
 	}
 
 	/**
