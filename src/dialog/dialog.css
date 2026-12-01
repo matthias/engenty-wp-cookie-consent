@@ -15,7 +15,11 @@
 	--cd-mute: color-mix(in srgb, var(--cd-fg) 68%, var(--cd-bg));
 	--cd-line: color-mix(in srgb, var(--cd-fg) 13%, var(--cd-bg));
 	--cd-soft: color-mix(in srgb, var(--cd-fg) 4%, var(--cd-bg));
+	/* Plain integers, no calc(): Firefox computes calc() z-index as a float, so near 2^31
+	   calc(2147483000 - 1) becomes 2147483008 and the backdrop covers the dialog. */
 	--cd-z: 2147483000;
+	--cd-z-backdrop: 2147482999;
+	--cd-z-fab: 2147482998;
 	font-size: 16px;
 	line-height: 1.5;
 	letter-spacing: normal;
@@ -133,7 +137,7 @@
 :host .cd--small.cd--first { width: 320px; padding: 18px; font-size: 13px; box-shadow: 0 0 0 1px rgba(0, 0, 0, .08), 0 10px 30px rgba(20, 24, 18, .16); }
 :host .cd--small .cd-text { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
 
-:host .cd-backdrop { position: fixed; inset: 0; z-index: calc(var(--cd-z) - 1); background: rgba(20, 24, 18, .45); }
+:host .cd-backdrop { position: fixed; inset: 0; z-index: var(--cd-z-backdrop); background: rgba(20, 24, 18, .45); }
 
 :host .cd-logo { margin-bottom: 10px; }
 :host .cd-logo img { display: block; max-height: 32px; max-width: 160px; width: auto; }
@@ -279,7 +283,7 @@
 
 :host .cd-fab {
 	position: fixed;
-	z-index: calc(var(--cd-z) - 2);
+	z-index: var(--cd-z-fab);
 	bottom: 20px;
 	width: 48px;
 	height: 48px;
