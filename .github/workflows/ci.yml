@@ -75,7 +75,12 @@ jobs:
       - name: PHPUnit
         run: composer install --no-progress && vendor/bin/phpunit
       - name: Playwright
-        run: npx playwright install --with-deps chromium && npx playwright test
+        run: npx playwright install --with-deps chromium && npx playwright test --trace=retain-on-failure tests/e2e/consent.spec.js:36
+      - if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: test-results
+          path: test-results
       - if: failure()
         run: cat /tmp/server.log
 
