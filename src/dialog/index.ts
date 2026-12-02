@@ -525,8 +525,12 @@ class CookieDialog {
 		this.fabShow();
 	}
 
-	/** Held scripts in their order (each external one loaded before the next runs), images, placeholders. */
-	release() {
+	/**
+	 * Held scripts in their order (each external one loaded before the next runs), images, placeholders.
+	 * With `once`: only the scripts held for that service, for this page (a placeholder loaded once).
+	 * @param once
+	 */
+	release( once = '' ) {
 		const held = Array.from(
 			document.querySelectorAll< HTMLScriptElement >(
 				'script[type="text/plain"][data-cookie-service], script[type="text/plain"][data-cookie-category]'
@@ -534,10 +538,12 @@ class CookieDialog {
 		).filter(
 			( el ) =>
 				! this.released.has( el ) &&
-				this.allowed(
-					el.dataset.cookieService || '',
-					el.dataset.cookieCategory
-				)
+				( once
+					? el.dataset.cookieService === once
+					: this.allowed(
+							el.dataset.cookieService || '',
+							el.dataset.cookieCategory
+					  ) )
 		);
 		const next = ( i: number ) => {
 			if ( i >= held.length ) {
@@ -573,6 +579,9 @@ class CookieDialog {
 			}
 		};
 		next( 0 );
+		if ( once ) {
+			return;
+		}
 
 		document
 			.querySelectorAll< HTMLImageElement >( 'img[data-cookie-src]' )
@@ -618,6 +627,13 @@ class CookieDialog {
 			old.replaceWith( el );
 		} );
 		ph.replaceWith( frag );
+		// Loaded once: the scripts the page holds for this service elsewhere (e.g. a feed's own script
+		// in the footer) run too, for this page. With consent, release() already runs them.
+		const id = ph.dataset.cookieService || '';
+		const service = this.c.services.find( ( s ) => s.id === id );
+		if ( id && ! this.allowed( id, service?.cat ) ) {
+			this.release( id );
+		}
 	}
 
 	/** Iframes a script adds later, for a service that waits, become placeholders. */
