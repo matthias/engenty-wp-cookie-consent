@@ -65,6 +65,13 @@ jobs:
           for i in $(seq 1 30); do curl -fsS -o /dev/null $WP_URL/ && break; sleep 1; done
       - name: Smoke test
         run: sh bin/smoke.sh
+      - name: Debug page
+        run: |
+          wp --path=$WP_PATH core version
+          wp --path=$WP_PATH plugin list
+          wp --path=$WP_PATH eval 'echo COOKIE_DIALOG_URL, "\n", COOKIE_DIALOG_DIR, "\n";'
+          ls -la $WP_PATH/wp-content/plugins/ build/ || true
+          curl -fsS $WP_URL/ | grep -n -i 'cookie-dialog\|<script\|stylesheet' | cut -c1-300
       - name: PHPUnit
         run: composer install --no-progress && vendor/bin/phpunit
       - name: Playwright
