@@ -19,7 +19,14 @@ sed "s#{SQLITE_IMPLEMENTATION_FOLDER_PATH}#$WP_PATH/wp-content/plugins/sqlite-da
 $WP core is-installed 2>/dev/null || $WP core install --url="$WP_URL" --title="Atelier Grün" --admin_user=admin --admin_password=admin --admin_email=a@example.com --skip-email --quiet
 $WP language core install de_DE --activate --quiet || true
 $WP rewrite structure '/%postname%/' --quiet
-ln -sfn "$PLUGIN" "$WP_PATH/wp-content/plugins/cookie-dialog"
+# A link locally (edits show at once); a copy in CI, where PHP's built-in server answers files
+# reached through a link outside its document root with 404.
+if [ -n "${CI:-}" ]; then
+	rm -rf "$WP_PATH/wp-content/plugins/cookie-dialog"
+	rsync -a --exclude node_modules --exclude .git "$PLUGIN/" "$WP_PATH/wp-content/plugins/cookie-dialog/"
+else
+	ln -sfn "$PLUGIN" "$WP_PATH/wp-content/plugins/cookie-dialog"
+fi
 mkdir -p "$WP_PATH/wp-content/mu-plugins"
 cp "$PLUGIN/tests/e2e/fixtures/demo.php" "$WP_PATH/wp-content/mu-plugins/atelier-demo.php"
 $WP plugin activate cookie-dialog --quiet
